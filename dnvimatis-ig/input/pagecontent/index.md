@@ -1,10 +1,10 @@
 ### Tittel
 
-Introduksjonstekst (husk at dette er en mal, og ALL tekst må endres - dette er kun et eksempel)
+DNV Imatis FHIR R4 implementation guide
 
-### Mål
+### Goal
 
-Målet med denne implementasjonsguiden er å gi en standardisert måte å representere og utveksle helsedata på ved hjelp av HL7 FHIR. Guiden beskriver hvordan ulike FHIR-profiler og ressurser kan brukes for å oppnå interoperabilitet mellom helsesystemer.
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas tempor metus vel orci ultrices, eget dictum purus faucibus. In hac habitasse platea dictumst. Cras a felis varius, imperdiet urna et, cursus nulla. Fusce diam sapien, feugiat ut mauris at, rutrum pharetra lacus. In sit amet orci nisl. Donec id purus at lectus tincidunt pellentesque vel quis lorem. Integer vel condimentum enim. Aliquam dapibus erat vitae est accumsan, at mollis elit dapibus. Mauris id lectus venenatis, vulputate velit quis, porta orci.
 
 ### Omfang
 
