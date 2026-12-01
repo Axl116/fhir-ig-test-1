@@ -1,35 +1,24 @@
-### Tittel
+# DNV Imatis FHIR Implementation Guide
 
-DNV Imatis FHIR R4 implementation guide
+This guide defines portable FHIR R4 profiles, extensions, terminology, and examples used across DNV Imatis solution areas. The definitions are authored in FHIR Shorthand (FSH) and retain their established resource-level canonical URLs.
 
-### Goal
+## Scope
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas tempor metus vel orci ultrices, eget dictum purus faucibus. In hac habitasse platea dictumst. Cras a felis varius, imperdiet urna et, cursus nulla. Fusce diam sapien, feugiat ut mauris at, rutrum pharetra lacus. In sit amet orci nisl. Donec id purus at lectus tincidunt pellentesque vel quis lorem. Integer vel condimentum enim. Aliquam dapibus erat vitae est accumsan, at mollis elit dapibus. Mauris id lectus venenatis, vulputate velit quis, porta orci.
+The guide covers patient identity, admission, check-in, clinical data, nurse call, and task workflows. It describes the FHIR resource constraints and terminology used to exchange those records. It does not define application behavior, transport routing, or the test-only .NET validation utility.
 
-### Omfang
+## Canonical identities
 
-Denne implementasjonsguiden dekker følgende områder:
+The implementation guide package ID is `fhir.dnvimatis.com`, and its guide canonical is `http://fhir.dnvimatis.com/fhir/ig`. These identify the guide package; they are intentionally distinct from the existing resource canonicals under `http://dnvimatis.com/fhir/`.
 
-- Pasientadministrasjon
-- Kliniske observasjoner
-- Medisinsk historikk
-- Behandlingsplaner
-- Laboratorieresultater
+Profiles and extensions retain their source canonical URLs. Do not change a resource URL as a consequence of moving its FSH source or changing the guide package identity.
 
-### Brukstilfeller
+## FHIR and terminology dependencies
 
-#### Pasientregistrering
+The guide targets FHIR R4 `4.0.1`, with `hl7.fhir.no.basis` `2.2.2` and `hl7.terminology.r4` `6.2.0`. SUSHI compiles the FSH definitions and examples; a successful SUSHI build is not a substitute for full Implementation Guide Publisher or terminology validation.
 
-Denne guiden beskriver hvordan pasienter kan registreres i et helsesystem ved hjelp av FHIR `Patient`-ressursen. Eksempler inkluderer opprettelse, oppdatering og sletting av pasientdata.
+## In this guide
 
-#### Kliniske observasjoner
-
-Guiden viser hvordan kliniske observasjoner som blodtrykk, puls og temperatur kan representeres ved hjelp av FHIR `Observation`-ressursen.
-
-### Figur
-
-Eksempel på en figur laget med PlantUML.
-
-<img src="test.svg" width="40%" />
-
-
+- [Profiles and terminology](profiles.html) lists the resource constraints, extensions, and workflow codes.
+- [Examples](examples.html) explains the positive and negative FSH examples and their synthetic data.
+- [Validation and runtime behavior](validation.html) separates portable FHIR constraints from runtime-only checks and transport behavior.
+- [Migration notes](migration.html) records source coverage and known translation limitations.
