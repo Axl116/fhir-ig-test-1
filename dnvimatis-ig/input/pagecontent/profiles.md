@@ -27,6 +27,8 @@ The guide defines 20 resource profiles, 30 extensions, one CodeSystem, and one V
 
 The `checkin-visit-status` CodeSystem defines the workflow codes used by the `checkin-visit-status` ValueSet. Both are authored in FSH, with separate source files despite sharing a logical resource ID.
 
+Task input type patterns require a coding from the corresponding code system while leaving code values and additional codings open.
+
 ## FSH aliases
 
 `input/fsh/aliases.fsh` declares aliases for exact URL values found in the source registry and definitions. Alias status comments distinguish registry entries from a URL encountered in a definition but absent from the registry. A FSH alias is only a shorthand for a URL; it is not a profile, terminology resource, or endorsement.
