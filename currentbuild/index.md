@@ -57,7 +57,7 @@ Eksempel på en figur laget med PlantUML.
   "name" : "DNVImatis",
   "title" : "DNV Imatis Implementation Guide",
   "status" : "draft",
-  "date" : "2026-12-01T13:56:59+00:00",
+  "date" : "2026-12-01T14:04:53+00:00",
   "publisher" : "DNV Imatis",
   "contact" : [{
     "name" : "DNV Imatis",

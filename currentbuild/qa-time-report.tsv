@@ -1,9 +1,9 @@
 Source File	Size	loadResources	load	generateSnapshots	load-configure	scan	loadDepInfo	loadInfo	checkR4R4B	generateNarratives	validate	loadLists	checkConformanceResources	checkConformanceResources2	checkConformanceResources3	generateLogicalMaps	validateExpressions	scanForUsageStats	checkURLsUnique	processProvenanceDetails	generate1	generate2	generateLogicals	makeDependencies	generateExampleZip	generateValidationPack	scanProfilesForR5	scanExamplesForR5
-/fsh-generated/resources/ImplementationGuide-fhir.dnvimatis.com.json	2327	-	0	0	0	0	0	0	10	59	0	0	0	0	0	0	0	0	0	0	29	42	0	0	0	2	0	1
-fsh-generated/resources/Patient-Pasient-1.json	1279	3	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	15	0	0	0	0	0	0
-fsh-generated/resources/StructureDefinition-dnvimatis-observation-bloodsample.json	2288	4	0	65	0	0	0	0	1	365	0	0	0	0	0	0	0	2	0	0	59	1046	0	0	0	9	0	0
-fsh-generated/resources/StructureDefinition-dnvimatis-patient.json	836	1	0	74	0	0	0	0	0	54	0	0	1	0	0	0	0	1	0	0	59	742	0	0	0	14	0	2
-/fsh-generated/includes/fsh-link-references.md	186	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+/fsh-generated/resources/ImplementationGuide-fhir.dnvimatis.com.json	2327	-	0	0	0	0	0	0	6	44	0	0	0	0	0	0	0	1	0	0	25	33	0	0	0	2	0	0
+fsh-generated/resources/Patient-Pasient-1.json	1279	3	0	0	1	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	2	13	0	0	0	0	0	0
+fsh-generated/resources/StructureDefinition-dnvimatis-observation-bloodsample.json	2288	2	0	47	0	0	0	0	0	97	0	0	0	0	0	0	0	1	0	0	42	793	0	0	0	7	0	1
+fsh-generated/resources/StructureDefinition-dnvimatis-patient.json	836	1	0	50	1	0	0	0	0	47	0	0	1	0	0	0	0	1	0	0	39	660	0	0	0	9	0	2
+/fsh-generated/includes/fsh-link-references.md	186	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
 /fsh-generated/includes/menu.xml	1089	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
 /input/pagecontent/index.md	1264	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
 /template/config	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0	0	0	0	0	0
@@ -11,4 +11,4 @@ fsh-generated/resources/StructureDefinition-dnvimatis-patient.json	836	1	0	74	0	
 /input/images	0	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
 /input/images/test.puml	389	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
 /input/images/test.svg	8294	-	-	-	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
-/temp/pages/_includes/artifacts.xml	2533	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	1	0	0	0	0	0	0
+/temp/pages/_includes/artifacts.xml	2533	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	-	0	0	0	0	0	0	0
