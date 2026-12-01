@@ -1,0 +1,21 @@
+# fhir.dnvimatis.com#0.1.0: DNV Imatis Implementation Guide
+
+## Pages
+
+* [Home](index.md)
+* [Artifacts Summary](artifacts.md)
+
+## Resources
+
+### Resource Profiles
+
+* [Blodprøve](StructureDefinition-dnvimatis-observation-bloodsample.md)
+* [Pasient](StructureDefinition-dnvimatis-patient.md)
+
+### ImplementationGuides
+
+* [DNV Imatis Implementation Guide](index.md)
+
+### Examples
+
+* [Pasient-1 (Patient)](Patient-Pasient-1.md)
