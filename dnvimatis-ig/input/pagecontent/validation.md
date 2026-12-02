@@ -4,6 +4,8 @@
 
 Profiles, extensions, terminology, and FSH examples in this guide describe portable FHIR R4 content. SUSHI checks that the FSH can be compiled against the configured dependencies. Full conformance review should also use the Implementation Guide Publisher and an appropriate terminology service; SUSHI success alone does not establish semantic or terminology validity.
 
+The CI workflow runs SUSHI as a compile gate. It does not treat every FSH instance as a valid exchange payload: negative fixtures intentionally violate guide-level constraints, while inline instances are embedded in their containing example rather than exported separately.
+
 ## Runtime-only Bundle validation
 
 The source .NET Bundle validator is a test utility, not part of this guide's FHIR package and not production runtime behavior. It expects a Bundle with entries, checks that requested resource-type/profile selectors match packaged profiles, and applies `meta.profile` to a validation copy while retaining the Bundle and its references. The captured production JSON is not modified.
