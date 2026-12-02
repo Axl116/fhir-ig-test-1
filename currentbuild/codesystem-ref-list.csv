@@ -1,1 +1,2 @@
 URL,Version,Status,OIDs,Name,Title,Description,Used
+http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status,0.1.0,draft,,DnvCheckinVisitStatusCodeSystem,DNV Imatis Check-in Visit Status code system,"Defines the DNV Imatis workflow codes used by this FHIR guide.","ValueSet/checkin-visit-status"

@@ -1,0 +1,16 @@
+{
+  "resourceType" : "Communication",
+  "id" : "nursecall-communication-invalid-external-code-wrong-type-communi",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Communication nursecall-communication-invalid-external-code-wrong-type-communi</b></p><a name=\"nursecall-communication-invalid-external-code-wrong-type-communi\"> </a><a name=\"hcnursecall-communication-invalid-external-code-wrong-type-communi\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-nursecall-communication.html\">DNV Imatis Nurse Call Communication profile</a></p></div><p><b>DNV Imatis Communication External Alarm Code extension</b>: 1000</p><p><b>status</b>: In Progress</p></div>"
+  },
+  "extension" : [{
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCode",
+    "valueInteger" : 1000
+  }],
+  "status" : "in-progress"
+}

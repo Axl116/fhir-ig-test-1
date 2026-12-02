@@ -1,0 +1,44 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Communication/nursecall-communication-valid-api-search-readback-communication> a fhir:Communication ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "nursecall-communication-valid-api-search-readback-communication"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Communication nursecall-communication-valid-api-search-readback-communication</b></p><a name=\"nursecall-communication-valid-api-search-readback-communication\"> </a><a name=\"hcnursecall-communication-valid-api-search-readback-communication\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-nursecall-communication.html\">DNV Imatis Nurse Call Communication profile</a></p></div><p><b>DNV Imatis Communication Alarm Value extension</b>: 200</p><p><b>DNV Imatis Communication Alarm Priority extension</b>: 5</p><p><b>identifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/communication-internalid</code>/EXAMPLE-001</p><p><b>status</b>: Completed</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmValue" ] ;
+     fhir:Extension.valueInteger [ fhir:value "200"^^xsd:integer ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmPriority" ] ;
+     fhir:Extension.valueInteger [ fhir:value "5"^^xsd:integer ]
+  ] ;
+  fhir:Communication.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/communication-internalid" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ] ;
+  fhir:Communication.status [ fhir:value "completed"] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Communication/nursecall-communication-valid-api-search-readback-communication.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

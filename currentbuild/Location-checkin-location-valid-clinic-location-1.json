@@ -1,0 +1,26 @@
+{
+  "resourceType" : "Location",
+  "id" : "checkin-location-valid-clinic-location-1",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/checkin-location"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Location checkin-location-valid-clinic-location-1</b></p><a name=\"checkin-location-valid-clinic-location-1\"> </a><a name=\"hccheckin-location-valid-clinic-location-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-location.html\">DNV Imatis Check-in Location profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Synthetic example (https://dnvimatis.com/fhir/NamingSystem/point-of-care#EXAMPLE-001)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Whether this describes a specific location, or a class of locations\">Mode:</td><td colspan=\"3\">Instance</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Additional details about the location that could be displayed as further information to identify it\">Description:</td><td colspan=\"3\">Synthetic outpatient clinic</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Other Ids (see the one above)\">Other Ids:</td><td colspan=\"3\"><ul><li><code>http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid</code>/EXAMPLE-002</li><li><code>http://dnvimatis.com/fhir/identifiers/hl7-message-derived</code>/EXAMPLE-003</li></ul></td></tr></table></div>"
+  },
+  "identifier" : [{
+    "system" : "https://dnvimatis.com/fhir/NamingSystem/point-of-care",
+    "value" : "EXAMPLE-001"
+  },
+  {
+    "system" : "http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid",
+    "value" : "EXAMPLE-002"
+  },
+  {
+    "system" : "http://dnvimatis.com/fhir/identifiers/hl7-message-derived",
+    "value" : "EXAMPLE-003"
+  }],
+  "name" : "Synthetic example",
+  "description" : "Synthetic outpatient clinic",
+  "mode" : "instance"
+}

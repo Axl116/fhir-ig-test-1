@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Device xmlns="http://hl7.org/fhir">
+  <id value="nursecall-device-valid-centrak-sync-device-1"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-device"/>
+  </meta>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Device nursecall-device-valid-centrak-sync-device-1</b></p><a name="nursecall-device-valid-centrak-sync-device-1"> </a><a name="hcnursecall-device-valid-centrak-sync-device-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-nursecall-device.html">DNV Imatis Nurse Call Device profile</a></p></div><p><b>DNV Imatis Device External Id extension</b>: 1001</p><p><b>DNV Imatis Device Default Location Item Id extension</b>: 2001</p><p><b>DNV Imatis Origin extension</b>: https://centrak.example.invalid</p><p><b>DNV Imatis Location Item External Id extension</b>: synthetic-reader-1</p><p><b>identifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/device-signature</code>/EXAMPLE-001, <code>http://dnvimatis.com/fhir/CodeSystem/device-itemid</code>/EXAMPLE-002</p><p><b>status</b>: Active</p><p><b>manufacturer</b>: CenTrak</p><p><b>serialNumber</b>: synthetic-serial-1</p><h3>DeviceNames</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Name</b></td><td><b>Type</b></td></tr><tr><td style="display: none">*</td><td>Synthetic example</td><td>User Friendly name</td></tr></table><p><b>type</b>: <span title="Codes:{http://snomed.info/sct 39869006}, {http://dnvimatis.com/fhir/CodeSystem/device-type 4001}">Synthetic configured type</span></p></div>
+  </text>
+  <extension url="http://dnvimatis.com/fhir/StructureDefinition/device-ExternalId">
+    <valueString value="1001"/>
+  </extension>
+  <extension url="http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId">
+    <valueString value="2001"/>
+  </extension>
+  <extension url="http://dnvimatis.com/fhir/StructureDefinition/origin">
+    <valueString value="https://centrak.example.invalid"/>
+  </extension>
+  <extension url="http://dnvimatis.com/fhir/StructureDefinition/location-itemExternalId">
+    <valueString value="synthetic-reader-1"/>
+  </extension>
+  <identifier>
+    <system value="http://dnvimatis.com/fhir/CodeSystem/device-signature"/>
+    <value value="EXAMPLE-001"/>
+  </identifier>
+  <identifier>
+    <system value="http://dnvimatis.com/fhir/CodeSystem/device-itemid"/>
+    <value value="EXAMPLE-002"/>
+  </identifier>
+  <status value="active"/>
+  <manufacturer value="CenTrak"/>
+  <serialNumber value="synthetic-serial-1"/>
+  <deviceName>
+    <name value="Synthetic example"/>
+    <type value="user-friendly-name"/>
+  </deviceName>
+  <type>
+    <coding>
+      <system value="http://snomed.info/sct"/>
+      <code value="39869006"/>
+    </coding>
+    <coding>
+      <system value="http://dnvimatis.com/fhir/CodeSystem/device-type"/>
+      <code value="4001"/>
+      <display value="Synthetic configured type"/>
+    </coding>
+  </type>
+</Device>

@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="checkin-appointment-valid-booking-with-service-bundle-1"/>
+  <identifier>
+    <value value="EXAMPLE-007"/>
+  </identifier>
+  <type value="message"/>
+  <timestamp value="2026-01-15T08:00:00Z"/>
+  <entry>
+    <fullUrl value="urn:uuid:194de13d-5c13-50ff-ad67-17a05226ac91"/>
+    <resource>
+      <MessageHeader>
+        <id value="checkin-appointment-valid-booking-with-service-messageheader-2"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="MessageHeader_checkin-appointment-valid-booking-with-service-messageheader-2"> </a><p class="res-header-id"><b>Generated Narrative: MessageHeader checkin-appointment-valid-booking-with-service-messageheader-2</b></p><a name="checkin-appointment-valid-booking-with-service-messageheader-2"> </a><a name="hccheckin-appointment-valid-booking-with-service-messageheader-2"> </a><p><b>event</b>: <a href="http://terminology.hl7.org/6.2.0/CodeSystem-v2-0003.html#v2-0003-S12">eventType: S12</a> (SIU/ACK - Notification of new appointment booking)</p><h3>Sources</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Endpoint</b></td></tr><tr><td style="display: none">*</td><td><a href="https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&amp;canonical=urn:example:source-system">urn:example:source-system</a></td></tr></table><p><b>focus</b>: <a href="Bundle-checkin-appointment-valid-booking-with-service-bundle-1.html#urn-uuid-b6eecf20-95b2-5e30-96ab-8f3416c26594">Appointment: identifier = Placer Identifier: EXAMPLE-005,Filler Identifier: EXAMPLE-006; status = booked; priority = 3; start = 2026-01-15 09:00:00+0000; end = 2026-01-15 10:00:00+0000; minutesDuration = 60; comment = Synthetic appointment note</a></p></div>
+        </text>
+        <eventCoding>
+          <system value="http://terminology.hl7.org/CodeSystem/v2-0003"/>
+          <code value="S12"/>
+        </eventCoding>
+        <source>
+          <endpoint value="urn:example:source-system"/>
+        </source>
+        <focus>
+          <reference value="urn:uuid:b6eecf20-95b2-5e30-96ab-8f3416c26594"/>
+        </focus>
+      </MessageHeader>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:45cadd0e-3b4c-56d4-b48e-f8892f894b2b"/>
+    <resource>
+      <Patient>
+        <id value="checkin-appointment-valid-booking-with-service-patient-3"/>
+        <meta>
+          <profile value="http://dnvimatis.com/fhir/StructureDefinition/patient-identity"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Patient_checkin-appointment-valid-booking-with-service-patient-3"> </a><p class="res-header-id"><b>Generated Narrative: Patient checkin-appointment-valid-booking-with-service-patient-3</b></p><a name="checkin-appointment-valid-booking-with-service-patient-3"> </a><a name="hccheckin-appointment-valid-booking-with-service-patient-3"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-patient-identity.html">DNV Imatis Patient Identity profile</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Synthetic Example  (no stated gender), DoB Unknown ( http://dnvimatis.com/fhir/CodeSystem/patient-mrnumber#EXAMPLE-001)</p><hr/></div>
+        </text>
+        <identifier>
+          <system value="http://dnvimatis.com/fhir/CodeSystem/patient-mrnumber"/>
+          <value value="EXAMPLE-001"/>
+        </identifier>
+        <name>
+          <family value="Example"/>
+          <given value="Synthetic"/>
+        </name>
+      </Patient>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:3a928a23-c39a-5cbc-a5b7-85b83eb79e3f"/>
+    <resource>
+      <Practitioner>
+        <id value="checkin-appointment-valid-booking-with-service-practitioner-4"/>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Practitioner_checkin-appointment-valid-booking-with-service-practitioner-4"> </a><p class="res-header-id"><b>Generated Narrative: Practitioner checkin-appointment-valid-booking-with-service-practitioner-4</b></p><a name="checkin-appointment-valid-booking-with-service-practitioner-4"> </a><a name="hccheckin-appointment-valid-booking-with-service-practitioner-4"> </a><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Synthetic Example (http://example.com/v2-to-fhir-converter/Identifier/SYNTHETIC-STAFF#EXAMPLE-002)</p><hr/></div>
+        </text>
+        <identifier>
+          <system value="http://example.com/v2-to-fhir-converter/Identifier/SYNTHETIC-STAFF"/>
+          <value value="EXAMPLE-002"/>
+        </identifier>
+        <name>
+          <family value="Example"/>
+          <given value="Synthetic"/>
+        </name>
+      </Practitioner>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:a06eddac-2fef-5c15-988b-357c12ff317e"/>
+    <resource>
+      <Location>
+        <id value="checkin-appointment-valid-booking-with-service-location-5"/>
+        <meta>
+          <profile value="http://dnvimatis.com/fhir/StructureDefinition/checkin-location"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Location_checkin-appointment-valid-booking-with-service-location-5"> </a><p class="res-header-id"><b>Generated Narrative: Location checkin-appointment-valid-booking-with-service-location-5</b></p><a name="checkin-appointment-valid-booking-with-service-location-5"> </a><a name="hccheckin-appointment-valid-booking-with-service-location-5"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-checkin-location.html">DNV Imatis Check-in Location profile</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Synthetic example (https://dnvimatis.com/fhir/NamingSystem/point-of-care#EXAMPLE-003)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Whether this describes a specific location, or a class of locations">Mode:</td><td colspan="3">Instance</td></tr><tr><td style="background-color: #f3f5da" title="Additional details about the location that could be displayed as further information to identify it">Description:</td><td colspan="3">Synthetic outpatient clinic</td></tr></table></div>
+        </text>
+        <identifier>
+          <system value="https://dnvimatis.com/fhir/NamingSystem/point-of-care"/>
+          <value value="EXAMPLE-003"/>
+        </identifier>
+        <name value="Synthetic example"/>
+        <description value="Synthetic outpatient clinic"/>
+        <mode value="instance"/>
+      </Location>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:a2ebcf54-cebb-5200-9fcb-71aa18a2cc36"/>
+    <resource>
+      <Location>
+        <id value="checkin-appointment-valid-booking-with-service-location-6"/>
+        <meta>
+          <profile value="http://dnvimatis.com/fhir/StructureDefinition/checkin-location"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Location_checkin-appointment-valid-booking-with-service-location-6"> </a><p class="res-header-id"><b>Generated Narrative: Location checkin-appointment-valid-booking-with-service-location-6</b></p><a name="checkin-appointment-valid-booking-with-service-location-6"> </a><a name="hccheckin-appointment-valid-booking-with-service-location-6"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-checkin-location.html">DNV Imatis Check-in Location profile</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Synthetic example</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="The physical form of the location (e.g. building, room, vehicle, road)">Form:</td><td colspan="3"><span title="Codes:{http://terminology.hl7.org/CodeSystem/location-physical-type ro}">Room</span></td></tr><tr><td style="background-color: #f3f5da" title="Another location this one is physically a part of">Part Of:</td><td colspan="3"><a href="Bundle-checkin-appointment-valid-booking-with-service-bundle-1.html#urn-uuid-a06eddac-2fef-5c15-988b-357c12ff317e">Synthetic example (https://dnvimatis.com/fhir/NamingSystem/point-of-care#EXAMPLE-003)</a></td></tr></table></div>
+        </text>
+        <name value="Synthetic example"/>
+        <physicalType>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/location-physical-type"/>
+            <code value="ro"/>
+          </coding>
+        </physicalType>
+        <partOf>
+          <reference value="urn:uuid:a06eddac-2fef-5c15-988b-357c12ff317e"/>
+        </partOf>
+      </Location>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:e23c6d43-7f28-5462-b9ff-219766ebf700"/>
+    <resource>
+      <ServiceRequest>
+        <id value="checkin-appointment-valid-booking-with-service-servicerequest-7"/>
+        <meta>
+          <profile value="http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="ServiceRequest_checkin-appointment-valid-booking-with-service-servicerequest-7"> </a><p class="res-header-id"><b>Generated Narrative: ServiceRequest checkin-appointment-valid-booking-with-service-servicerequest-7</b></p><a name="checkin-appointment-valid-booking-with-service-servicerequest-7"> </a><a name="hccheckin-appointment-valid-booking-with-service-servicerequest-7"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-checkin-service-request.html">DNV Imatis Check-in Service Request profile</a></p></div><p><b>identifier</b>: <code>http://dnvimatis.com/fhir/identifiers/hl7-message-derived</code>/EXAMPLE-004</p><p><b>status</b>: Draft</p><p><b>intent</b>: Filler Order</p><p><b>code</b>: <span title="Codes:{http://example.com/v2-to-fhir-converter/CodeSystem/SSN SYNTHETIC-SERVICE}">Synthetic consultation</span></p><p><b>subject</b>: <a href="Bundle-checkin-appointment-valid-booking-with-service-bundle-1.html#urn-uuid-45cadd0e-3b4c-56d4-b48e-f8892f894b2b">Synthetic Example  (no stated gender), DoB Unknown ( http://dnvimatis.com/fhir/CodeSystem/patient-mrnumber#EXAMPLE-001)</a></p><p><b>occurrence</b>: 2026-01-15 09:30:00+0000 --&gt; (ongoing)</p><p><b>performer</b>: <a href="Bundle-checkin-appointment-valid-booking-with-service-bundle-1.html#urn-uuid-3a928a23-c39a-5cbc-a5b7-85b83eb79e3f">Synthetic Example (http://example.com/v2-to-fhir-converter/Identifier/SYNTHETIC-STAFF#EXAMPLE-002)</a></p><p><b>locationReference</b>: <a href="Bundle-checkin-appointment-valid-booking-with-service-bundle-1.html#urn-uuid-a2ebcf54-cebb-5200-9fcb-71aa18a2cc36">Synthetic example</a></p><p><b>note</b>: By urn:uuid:3a928a23-c39a-5cbc-a5b7-85b83eb79e3f @2026-01-15 08:00:00+0000</p><blockquote><div><p>Synthetic service note</p>
+</div></blockquote></div>
+        </text>
+        <identifier>
+          <system value="http://dnvimatis.com/fhir/identifiers/hl7-message-derived"/>
+          <value value="EXAMPLE-004"/>
+        </identifier>
+        <status value="draft"/>
+        <intent value="filler-order"/>
+        <code>
+          <coding>
+            <system value="http://example.com/v2-to-fhir-converter/CodeSystem/SSN"/>
+            <code value="SYNTHETIC-SERVICE"/>
+            <display value="Synthetic consultation"/>
+          </coding>
+        </code>
+        <subject>
+          <reference value="urn:uuid:45cadd0e-3b4c-56d4-b48e-f8892f894b2b"/>
+        </subject>
+        <occurrencePeriod>
+          <start value="2026-01-15T09:30:00Z"/>
+        </occurrencePeriod>
+        <performer>
+          <reference value="urn:uuid:3a928a23-c39a-5cbc-a5b7-85b83eb79e3f"/>
+        </performer>
+        <locationReference>
+          <reference value="urn:uuid:a2ebcf54-cebb-5200-9fcb-71aa18a2cc36"/>
+        </locationReference>
+        <note>
+          <authorReference>
+            <reference value="urn:uuid:3a928a23-c39a-5cbc-a5b7-85b83eb79e3f"/>
+          </authorReference>
+          <time value="2026-01-15T08:00:00Z"/>
+          <text value="Synthetic service note"/>
+        </note>
+      </ServiceRequest>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:b6eecf20-95b2-5e30-96ab-8f3416c26594"/>
+    <resource>
+      <Appointment>
+        <id value="checkin-appointment-valid-booking-with-service-appointment-8"/>
+        <meta>
+          <profile value="http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Appointment_checkin-appointment-valid-booking-with-service-appointment-8"> </a><p class="res-header-id"><b>Generated Narrative: Appointment checkin-appointment-valid-booking-with-service-appointment-8</b></p><a name="checkin-appointment-valid-booking-with-service-appointment-8"> </a><a name="hccheckin-appointment-valid-booking-with-service-appointment-8"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-checkin-appointment.html">DNV Imatis Check-in Appointment profile</a></p></div><p><b>identifier</b>: Placer Identifier/EXAMPLE-005, Filler Identifier/EXAMPLE-006</p><p><b>status</b>: Booked</p><p><b>priority</b>: 3</p><p><b>start</b>: 2026-01-15 09:00:00+0000</p><p><b>end</b>: 2026-01-15 10:00:00+0000</p><p><b>minutesDuration</b>: 60</p><p><b>comment</b>: Synthetic appointment note</p><p><b>basedOn</b>: <a href="Bundle-checkin-appointment-valid-booking-with-service-bundle-1.html#urn-uuid-e23c6d43-7f28-5462-b9ff-219766ebf700">ServiceRequest Synthetic consultation</a></p><blockquote><p><b>participant</b></p><p><b>actor</b>: <a href="Bundle-checkin-appointment-valid-booking-with-service-bundle-1.html#urn-uuid-45cadd0e-3b4c-56d4-b48e-f8892f894b2b">Synthetic Example  (no stated gender), DoB Unknown ( http://dnvimatis.com/fhir/CodeSystem/patient-mrnumber#EXAMPLE-001)</a></p><p><b>status</b>: Accepted</p></blockquote><blockquote><p><b>participant</b></p><p><b>actor</b>: <a href="Bundle-checkin-appointment-valid-booking-with-service-bundle-1.html#urn-uuid-3a928a23-c39a-5cbc-a5b7-85b83eb79e3f">Synthetic Example (http://example.com/v2-to-fhir-converter/Identifier/SYNTHETIC-STAFF#EXAMPLE-002)</a></p><p><b>status</b>: Tentative</p><p><b>period</b>: 2026-01-15 09:30:00+0000 --&gt; (ongoing)</p></blockquote><blockquote><p><b>participant</b></p><p><b>actor</b>: <a href="Bundle-checkin-appointment-valid-booking-with-service-bundle-1.html#urn-uuid-a2ebcf54-cebb-5200-9fcb-71aa18a2cc36">Synthetic example</a></p><p><b>status</b>: Tentative</p></blockquote></div>
+        </text>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="PLAC"/>
+            </coding>
+          </type>
+          <system value="http://example.com/v2-to-fhir-converter/Identifier/SYNTHETIC-SCHEDULER"/>
+          <value value="EXAMPLE-005"/>
+        </identifier>
+        <identifier>
+          <type>
+            <coding>
+              <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+              <code value="FILL"/>
+            </coding>
+          </type>
+          <system value="http://example.com/v2-to-fhir-converter/Identifier/SYNTHETIC-SCHEDULER"/>
+          <value value="EXAMPLE-006"/>
+        </identifier>
+        <status value="booked"/>
+        <priority value="3"/>
+        <start value="2026-01-15T09:00:00Z"/>
+        <end value="2026-01-15T10:00:00Z"/>
+        <minutesDuration value="60"/>
+        <comment value="Synthetic appointment note"/>
+        <basedOn>
+          <reference value="urn:uuid:e23c6d43-7f28-5462-b9ff-219766ebf700"/>
+        </basedOn>
+        <participant>
+          <actor>
+            <reference value="urn:uuid:45cadd0e-3b4c-56d4-b48e-f8892f894b2b"/>
+          </actor>
+          <status value="accepted"/>
+        </participant>
+        <participant>
+          <actor>
+            <reference value="urn:uuid:3a928a23-c39a-5cbc-a5b7-85b83eb79e3f"/>
+          </actor>
+          <status value="tentative"/>
+          <period>
+            <start value="2026-01-15T09:30:00Z"/>
+          </period>
+        </participant>
+        <participant>
+          <actor>
+            <reference value="urn:uuid:a2ebcf54-cebb-5200-9fcb-71aa18a2cc36"/>
+          </actor>
+          <status value="tentative"/>
+        </participant>
+      </Appointment>
+    </resource>
+  </entry>
+</Bundle>

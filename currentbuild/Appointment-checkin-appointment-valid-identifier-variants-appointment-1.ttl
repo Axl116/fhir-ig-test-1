@@ -1,0 +1,64 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-valid-identifier-variants-appointment-1> a fhir:Appointment ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "checkin-appointment-valid-identifier-variants-appointment-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Appointment checkin-appointment-valid-identifier-variants-appointment-1</b></p><a name=\"checkin-appointment-valid-identifier-variants-appointment-1\"> </a><a name=\"hccheckin-appointment-valid-identifier-variants-appointment-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-appointment.html\">DNV Imatis Check-in Appointment profile</a></p></div><p><b>identifier</b>: Placer Identifier/EXAMPLE-001, Filler Identifier/EXAMPLE-002, <code>http://dnvimatis.com/fhir/identifiers/hl7-message-derived</code>/EXAMPLE-003</p><p><b>status</b>: Proposed</p><h3>Participants</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Actor</b></td><td><b>Status</b></td></tr><tr><td style=\"display: none\">*</td><td>Synthetic patient</td><td>Needs Action</td></tr></table></div>"
+  ] ;
+  fhir:Appointment.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "PLAC" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "urn:oid:1.2.3.4.5" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "FILL" ]
+       ]
+     ] ;
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/appointment-externalid" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-002" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/identifiers/hl7-message-derived" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-003" ]
+  ] ;
+  fhir:Appointment.status [ fhir:value "proposed"] ;
+  fhir:Appointment.participant [
+     fhir:index 0 ;
+     fhir:Appointment.participant.actor [
+       fhir:Reference.display [ fhir:value "Synthetic patient" ]
+     ] ;
+     fhir:Appointment.participant.status [ fhir:value "needs-action" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-valid-identifier-variants-appointment-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

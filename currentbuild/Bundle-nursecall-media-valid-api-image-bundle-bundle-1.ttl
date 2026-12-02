@@ -1,0 +1,89 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-media-valid-api-image-bundle-bundle-1> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "nursecall-media-valid-api-image-bundle-bundle-1"] ;
+  fhir:Bundle.type [ fhir:value "collection"] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:bf7dd184-d262-5b1f-8ca8-4c6ae788cf4b" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:bf7dd184-d262-5b1f-8ca8-4c6ae788cf4b>
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:eae24750-c1b5-5259-b320-4fb8ad26435a" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:eae24750-c1b5-5259-b320-4fb8ad26435a>
+  ] .
+
+<urn:uuid:bf7dd184-d262-5b1f-8ca8-4c6ae788cf4b> a fhir:Communication ;
+  fhir:Resource.id [ fhir:value "nursecall-media-valid-api-image-bundle-communication-2"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Communication_nursecall-media-valid-api-image-bundle-communication-2\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Communication nursecall-media-valid-api-image-bundle-communication-2</b></p><a name=\"nursecall-media-valid-api-image-bundle-communication-2\"> </a><a name=\"hcnursecall-media-valid-api-image-bundle-communication-2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-nursecall-communication.html\">DNV Imatis Nurse Call Communication profile</a></p></div><p><b>DNV Imatis Communication Internal Alarm Code extension</b>: 10010</p><p><b>DNV Imatis Communication Internal Alarm Text extension</b>: Synthetic internal text</p><p><b>DNV Imatis Communication External Alarm Text extension</b>: Synthetic external text</p><p><b>identifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/communication-internalid</code>/EXAMPLE-001</p><p><b>status</b>: In Progress</p><p><b>category</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/communication-category alert}\">Alert</span></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmCode" ] ;
+     fhir:Extension.valueString [ fhir:value "10010" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmText" ] ;
+     fhir:Extension.valueString [ fhir:value "Synthetic internal text" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmText" ] ;
+     fhir:Extension.valueString [ fhir:value "Synthetic external text" ]
+  ] ;
+  fhir:Communication.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/communication-internalid" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ] ;
+  fhir:Communication.status [ fhir:value "in-progress"] ;
+  fhir:Communication.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/communication-category" ] ;
+       fhir:Coding.code [ fhir:value "alert" ]
+     ]
+  ] .
+
+<urn:uuid:eae24750-c1b5-5259-b320-4fb8ad26435a> a fhir:Media ;
+  fhir:Resource.id [ fhir:value "nursecall-media-valid-api-image-bundle-media-3"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-media" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-media>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Media_nursecall-media-valid-api-image-bundle-media-3\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Media nursecall-media-valid-api-image-bundle-media-3</b></p><a name=\"nursecall-media-valid-api-image-bundle-media-3\"> </a><a name=\"hcnursecall-media-valid-api-image-bundle-media-3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-nursecall-media.html\">DNV Imatis Nurse Call Media profile</a></p></div><p><b>status</b>: Completed</p><h3>Contents</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>ContentType</b></td><td><b>Data</b></td><td><b>Title</b></td></tr><tr><td style=\"display: none\">*</td><td>image/png</td><td><code>iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==</code></td><td>Synthetic API image without Cogvis correlation fields</td></tr></table></div>"
+  ] ;
+  fhir:Media.status [ fhir:value "completed"] ;
+  fhir:Media.content [
+     fhir:Attachment.contentType [ fhir:value "image/png" ] ;
+     fhir:Attachment.data [ fhir:value "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="^^xsd:base64Binary ] ;
+     fhir:Attachment.title [ fhir:value "Synthetic API image without Cogvis correlation fields" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-media-valid-api-image-bundle-bundle-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,46 @@
+{
+  "resourceType" : "Task",
+  "id" : "tasks-task-valid-create-with-location-type-task-1",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/Task"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Task tasks-task-valid-create-with-location-type-task-1</b></p><a name=\"tasks-task-valid-create-with-location-type-task-1\"> </a><a name=\"hctasks-task-valid-create-with-location-type-task-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-Task.html\">DNV Imatis Task profile</a></p></div><p><b>DNV Imatis Task External Status extension</b>: SUBMITTED</p><p><b>DNV Imatis Task Category Name extension</b>: Bed</p><p><b>identifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/task-externaltaskid</code>/EXAMPLE-002</p><p><b>groupIdentifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/task-sourcesystem</code>/SyntheticTaskProducer</p><p><b>status</b>: Requested</p><p><b>intent</b>: order</p><p><b>priority</b>: Routine</p><p><b>description</b>: Synthetic housekeeping task using Location fallback</p><p><b>location</b>: <a href=\"#hctasks-task-valid-create-with-location-type-task-1/tasks-task-valid-create-with-location-type-location-2\">Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemnodeid#EXAMPLE-001)</a></p><hr/><blockquote><p class=\"res-header-id\"><b>Generated Narrative: Location #tasks-task-valid-create-with-location-type-location-2</b></p><a name=\"tasks-task-valid-create-with-location-type-task-1/tasks-task-valid-create-with-location-type-location-2\"> </a><a name=\"hctasks-task-valid-create-with-location-type-task-1/tasks-task-valid-create-with-location-type-location-2\"> </a><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemnodeid#EXAMPLE-001)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.\"><a href=\"StructureDefinition-location-housekeepingtasktype.html\">DNV Imatis Location Housekeepingtasktype extension</a></td><td colspan=\"3\">Housekeeping</td></tr></table></blockquote></div>"
+  },
+  "contained" : [{
+    "resourceType" : "Location",
+    "id" : "tasks-task-valid-create-with-location-type-location-2",
+    "extension" : [{
+      "url" : "http://dnvimatis.com/fhir/StructureDefinition/location-housekeepingtasktype",
+      "valueString" : "Housekeeping"
+    }],
+    "identifier" : [{
+      "system" : "http://dnvimatis.com/fhir/CodeSystem/location-itemnodeid",
+      "value" : "EXAMPLE-001"
+    }]
+  }],
+  "extension" : [{
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus",
+    "valueString" : "SUBMITTED"
+  },
+  {
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-CategoryName",
+    "valueString" : "Bed"
+  }],
+  "identifier" : [{
+    "system" : "http://dnvimatis.com/fhir/CodeSystem/task-externaltaskid",
+    "value" : "EXAMPLE-002"
+  }],
+  "groupIdentifier" : {
+    "system" : "http://dnvimatis.com/fhir/CodeSystem/task-sourcesystem",
+    "value" : "SyntheticTaskProducer"
+  },
+  "status" : "requested",
+  "intent" : "order",
+  "priority" : "routine",
+  "description" : "Synthetic housekeeping task using Location fallback",
+  "location" : {
+    "reference" : "#tasks-task-valid-create-with-location-type-location-2"
+  }
+}

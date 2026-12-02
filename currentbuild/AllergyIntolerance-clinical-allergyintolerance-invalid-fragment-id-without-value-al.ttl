@@ -1,0 +1,43 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al> a fhir:AllergyIntolerance ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "clinical-allergyintolerance-invalid-fragment-id-without-value-al"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: AllergyIntolerance clinical-allergyintolerance-invalid-fragment-id-without-value-al</b></p><a name=\"clinical-allergyintolerance-invalid-fragment-id-without-value-al\"> </a><a name=\"hcclinical-allergyintolerance-invalid-fragment-id-without-value-al\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-allergy-intolerance.html\">DNV Imatis Clinical Allergy Intolerance profile</a></p></div><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-fragmentid</code>/(no value)</p><p><b>clinicalStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical active}\">Active</span></p><p><b>patient</b>: Synthetic patient</p></div>"
+  ] ;
+  fhir:AllergyIntolerance.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://dips.no/fhir/namingsystem/dips-fragmentid" ]
+  ] ;
+  fhir:AllergyIntolerance.clinicalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical" ] ;
+       fhir:Coding.code [ fhir:value "active" ]
+     ]
+  ] ;
+  fhir:AllergyIntolerance.patient [
+     fhir:Reference.display [ fhir:value "Synthetic patient" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

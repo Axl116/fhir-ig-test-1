@@ -1,0 +1,14 @@
+{
+  "resourceType" : "Contract",
+  "id" : "clinical-contract-invalid-critical-info-id-without-value-contrac",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/clinical-contract"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Contract clinical-contract-invalid-critical-info-id-without-value-contrac</b></p><a name=\"clinical-contract-invalid-critical-info-id-without-value-contrac\"> </a><a name=\"hcclinical-contract-invalid-critical-info-id-without-value-contrac\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-contract.html\">DNV Imatis Clinical Contract profile</a></p></div><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-criticalinfoid</code>/(no value)</p></div>"
+  },
+  "identifier" : [{
+    "system" : "http://dips.no/fhir/namingsystem/dips-criticalinfoid"
+  }]
+}

@@ -1,0 +1,32 @@
+{
+  "resourceType" : "Observation",
+  "id" : "clinical-observation-valid-text-result-observation-1",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/clinical-observation"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation clinical-observation-valid-text-result-observation-1</b></p><a name=\"clinical-observation-valid-text-result-observation-1\"> </a><a name=\"hcclinical-observation-valid-text-result-observation-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-observation.html\">DNV Imatis Clinical Observation profile</a></p></div><p><b>status</b>: Final</p><p><b>code</b>: <span title=\"Codes:{http://www.imd-soft.com/CodingSystem/Parameters 8291}\">8291</span></p><p><b>subject</b>: Identifier: <code>http://hso.metavision.no/CodingSystem/Patients/MRNumber</code>/EXAMPLE-001</p><p><b>effective</b>: 2026-01-15 10:00:00+0100</p><p><b>performer</b>: Identifier: <code>http://hso.paga.no/pagaid</code>/EXAMPLE-002</p><p><b>value</b>: Synthetic triage text; not a clinical assessment</p></div>"
+  },
+  "status" : "final",
+  "code" : {
+    "coding" : [{
+      "system" : "http://www.imd-soft.com/CodingSystem/Parameters",
+      "code" : "8291"
+    }]
+  },
+  "subject" : {
+    "identifier" : {
+      "system" : "http://hso.metavision.no/CodingSystem/Patients/MRNumber",
+      "value" : "EXAMPLE-001"
+    }
+  },
+  "effectiveDateTime" : "2026-01-15T10:00:00+01:00",
+  "performer" : [{
+    "identifier" : {
+      "system" : "http://hso.paga.no/pagaid",
+      "value" : "EXAMPLE-002"
+    }
+  }],
+  "valueString" : "Synthetic triage text; not a clinical assessment"
+}

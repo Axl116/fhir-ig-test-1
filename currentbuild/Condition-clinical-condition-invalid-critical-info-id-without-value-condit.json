@@ -1,0 +1,17 @@
+{
+  "resourceType" : "Condition",
+  "id" : "clinical-condition-invalid-critical-info-id-without-value-condit",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/clinical-condition"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Condition clinical-condition-invalid-critical-info-id-without-value-condit</b></p><a name=\"clinical-condition-invalid-critical-info-id-without-value-condit\"> </a><a name=\"hcclinical-condition-invalid-critical-info-id-without-value-condit\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-condition.html\">DNV Imatis Clinical Condition profile</a></p></div><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-criticalinfoid</code>/(no value)</p><p><b>subject</b>: Synthetic patient</p></div>"
+  },
+  "identifier" : [{
+    "system" : "http://dips.no/fhir/namingsystem/dips-criticalinfoid"
+  }],
+  "subject" : {
+    "display" : "Synthetic patient"
+  }
+}

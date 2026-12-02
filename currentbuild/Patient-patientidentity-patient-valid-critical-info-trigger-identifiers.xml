@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Patient xmlns="http://hl7.org/fhir">
+  <id value="patientidentity-patient-valid-critical-info-trigger-identifiers"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/patient-identity"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Patient patientidentity-patient-valid-critical-info-trigger-identifiers</b></p><a name="patientidentity-patient-valid-critical-info-trigger-identifiers"> </a><a name="hcpatientidentity-patient-valid-critical-info-trigger-identifiers"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-patient-identity.html">DNV Imatis Patient Identity profile</a></p></div><p style="border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.1#Foedselsnummer#EXAMPLE-001)</p><hr/><table class="grid"><tr><td style="background-color: #f3f5da" title="Other Id (see the one above)">Other Id:</td><td colspan="3">FellesHjelpenummer/EXAMPLE-002</td></tr></table></div>
+  </text>
+  <identifier>
+    <system value="urn:oid:2.16.578.1.12.4.1.4.1"/>
+    <value value="EXAMPLE-001"/>
+  </identifier>
+  <identifier>
+    <system value="urn:oid:2.16.578.1.12.4.1.4.3"/>
+    <value value="EXAMPLE-002"/>
+  </identifier>
+</Patient>

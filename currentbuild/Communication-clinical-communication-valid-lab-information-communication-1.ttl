@@ -1,0 +1,71 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Communication/clinical-communication-valid-lab-information-communication-1> a fhir:Communication ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "clinical-communication-valid-lab-information-communication-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-communication" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-communication>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Communication clinical-communication-valid-lab-information-communication-1</b></p><a name=\"clinical-communication-valid-lab-information-communication-1\"> </a><a name=\"hcclinical-communication-valid-lab-information-communication-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-communication.html\">DNV Imatis Clinical Communication profile</a></p></div><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Classification</b>: [not stated]:  (Synthetic lab classification)</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate</b>: 2026-01-15 09:00:00+0000</p><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-criticalinfoid</code>/EXAMPLE-001</p><p><b>status</b>: Completed</p><p><b>category</b>: <span title=\"Codes:\">Synthetic lab category</span></p><p><b>subject</b>: Identifier: FellesHjelpenummer/EXAMPLE-002</p><p><b>topic</b>: <span title=\"Codes:\">Synthetic clinical topic</span></p><p><b>sent</b>: 2026-01-15 10:00:00+0100</p><p><b>sender</b>: Synthetic laboratory</p><h3>Payloads</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Content[x]</b></td></tr><tr><td style=\"display: none\">*</td><td>Synthetic clinical information, not a NurseCall alarm.</td></tr></table><p><b>note</b>: </p><blockquote><div><p>Synthetic lab note.</p>\n</div></blockquote></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Classification" ] ;
+     fhir:Extension.valueCoding [
+       fhir:Coding.display [ fhir:value "Synthetic lab classification" ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate" ] ;
+     fhir:Extension.valueDateTime [ fhir:value "2026-01-15T09:00:00Z"^^xsd:dateTime ]
+  ] ;
+  fhir:Communication.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://dips.no/fhir/namingsystem/dips-criticalinfoid" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ] ;
+  fhir:Communication.status [ fhir:value "completed"] ;
+  fhir:Communication.category [
+     fhir:index 0 ;
+     fhir:CodeableConcept.text [ fhir:value "Synthetic lab category" ]
+  ] ;
+  fhir:Communication.subject [
+     fhir:Reference.identifier [
+       fhir:Identifier.system [ fhir:value "urn:oid:2.16.578.1.12.4.1.4.3" ] ;
+       fhir:Identifier.value [ fhir:value "EXAMPLE-002" ]
+     ]
+  ] ;
+  fhir:Communication.topic [
+     fhir:CodeableConcept.text [ fhir:value "Synthetic clinical topic" ]
+  ] ;
+  fhir:Communication.sent [ fhir:value "2026-01-15T10:00:00+01:00"^^xsd:dateTime] ;
+  fhir:Communication.sender [
+     fhir:Reference.display [ fhir:value "Synthetic laboratory" ]
+  ] ;
+  fhir:Communication.payload [
+     fhir:index 0 ;
+     fhir:Communication.payload.contentString [ fhir:value "Synthetic clinical information, not a NurseCall alarm." ]
+  ] ;
+  fhir:Communication.note [
+     fhir:index 0 ;
+     fhir:Annotation.text [ fhir:value "Synthetic lab note." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Communication/clinical-communication-valid-lab-information-communication-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

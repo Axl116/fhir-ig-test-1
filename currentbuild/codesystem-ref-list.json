@@ -1,3 +1,13 @@
 {
-  "codeSystems" : []
+  "codeSystems" : [{
+    "url" : "http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "DnvCheckinVisitStatusCodeSystem",
+    "title" : "DNV Imatis Check-in Visit Status code system",
+    "description" : "Defines the DNV Imatis workflow codes used by this FHIR guide.",
+    "uses" : {
+    },
+    "ValueSet-checkin-visit-status.html" : "DNV Imatis Check-in Visit Status value set"
+  }]
 }

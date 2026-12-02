@@ -1,1 +1,2 @@
 URL,Version,Status,OIDs,Name,Title,Description,Uses,Used,Sources
+http://dnvimatis.com/fhir/ValueSet/checkin-visit-status,0.1.0,draft,,DnvCheckinVisitStatusValueSet,DNV Imatis Check-in Visit Status value set,"Includes the codes defined by the associated DNV Imatis code system.",,"Internal"

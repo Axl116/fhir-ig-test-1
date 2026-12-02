@@ -1,0 +1,49 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-valid-no-data-placeholder-observation-1> a fhir:Observation ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "clinical-observation-valid-no-data-placeholder-observation-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-observation" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-observation>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Observation clinical-observation-valid-no-data-placeholder-observation-1</b></p><a name=\"clinical-observation-valid-no-data-placeholder-observation-1\"> </a><a name=\"hcclinical-observation-valid-no-data-placeholder-observation-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-observation.html\">DNV Imatis Clinical Observation profile</a></p></div><p><b>status</b>: Unknown</p><p><b>code</b>: <span title=\"Codes:{http://dnvimatis.com/fhir/CodeSystem/observation-type not-found}\">No observations found</span></p><p><b>subject</b>: Identifier: <code>http://dnvimatis.com/fhir/CodeSystem/patient-mrnumber</code>/EXAMPLE-001</p><p><b>note</b>: </p><blockquote><div><p>This record indicates that no scoring data was available from the external system.</p>\n</div></blockquote></div>"
+  ] ;
+  fhir:Observation.status [ fhir:value "unknown"] ;
+  fhir:Observation.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/observation-type" ] ;
+       fhir:Coding.code [ fhir:value "not-found" ] ;
+       fhir:Coding.display [ fhir:value "No observations found" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "No observations found" ]
+  ] ;
+  fhir:Observation.subject [
+     fhir:Reference.identifier [
+       fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/patient-mrnumber" ] ;
+       fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+     ]
+  ] ;
+  fhir:Observation.note [
+     fhir:index 0 ;
+     fhir:Annotation.text [ fhir:value "This record indicates that no scoring data was available from the external system." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-valid-no-data-placeholder-observation-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

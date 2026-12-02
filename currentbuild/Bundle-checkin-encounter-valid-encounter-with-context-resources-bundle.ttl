@@ -1,0 +1,168 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-encounter-with-context-resources-bundle> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-valid-encounter-with-context-resources-bundle"] ;
+  fhir:Bundle.type [ fhir:value "collection"] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:fe85bb4e-3d86-5d4c-b5b9-4fffe3fc52cf" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:fe85bb4e-3d86-5d4c-b5b9-4fffe3fc52cf>
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:329a7100-e00e-564a-b486-ca5d0db61348" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:329a7100-e00e-564a-b486-ca5d0db61348>
+  ], [
+     fhir:index 2 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:483b6997-d253-59fb-8d6b-10ab384a9081" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:483b6997-d253-59fb-8d6b-10ab384a9081>
+  ], [
+     fhir:index 3 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:3ac6ddf2-b898-593e-85b6-d17171fecb7a" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:3ac6ddf2-b898-593e-85b6-d17171fecb7a>
+  ], [
+     fhir:index 4 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:26faf813-00f7-561d-8da0-2e9ce06c1cff" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:26faf813-00f7-561d-8da0-2e9ce06c1cff>
+  ] .
+
+<urn:uuid:fe85bb4e-3d86-5d4c-b5b9-4fffe3fc52cf> a fhir:Patient ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-valid-encounter-with-context-resources-patient"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_checkin-encounter-valid-encounter-with-context-resources-patient\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Patient checkin-encounter-valid-encounter-with-context-resources-patient</b></p><a name=\"checkin-encounter-valid-encounter-with-context-resources-patient\"> </a><a name=\"hccheckin-encounter-valid-encounter-with-context-resources-patient\"> </a><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.246.10.999.1.1#EXAMPLE-001)</p><hr/></div>"
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:oid:1.2.246.10.999.1.1" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ] .
+
+<urn:uuid:329a7100-e00e-564a-b486-ca5d0db61348> a fhir:Location ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-valid-encounter-with-context-resources-locatio"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-location" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-location>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Location_checkin-encounter-valid-encounter-with-context-resources-locatio\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Location checkin-encounter-valid-encounter-with-context-resources-locatio</b></p><a name=\"checkin-encounter-valid-encounter-with-context-resources-locatio\"> </a><a name=\"hccheckin-encounter-valid-encounter-with-context-resources-locatio\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-location.html\">DNV Imatis Check-in Location profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Synthetic example</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The status of the location\">Status:</td><td>Active</td><td style=\"background-color: #f3f5da\" title=\"The physical form of the location (e.g. building, room, vehicle, road)\">Form:</td><td><span title=\"Codes:{http://terminology.hl7.org/CodeSystem/location-physical-type bu}\">Building</span></td></tr></table></div>"
+  ] ;
+  fhir:Location.status [ fhir:value "active"] ;
+  fhir:Location.name [ fhir:value "Synthetic example"] ;
+  fhir:Location.physicalType [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/location-physical-type" ] ;
+       fhir:Coding.code [ fhir:value "bu" ]
+     ]
+  ] .
+
+<urn:uuid:483b6997-d253-59fb-8d6b-10ab384a9081> a fhir:Practitioner ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-valid-encounter-with-context-resources-practit"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Practitioner_checkin-encounter-valid-encounter-with-context-resources-practit\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Practitioner checkin-encounter-valid-encounter-with-context-resources-practit</b></p><a name=\"checkin-encounter-valid-encounter-with-context-resources-practit\"> </a><a name=\"hccheckin-encounter-valid-encounter-with-context-resources-practit\"> </a><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Example</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Record is active\">Active:</td><td colspan=\"3\">true</td></tr></table></div>"
+  ] ;
+  fhir:Practitioner.active [ fhir:value "true"^^xsd:boolean] ;
+  fhir:Practitioner.name [
+     fhir:index 0 ;
+     fhir:HumanName.family [ fhir:value "Example" ]
+  ] .
+
+<urn:uuid:3ac6ddf2-b898-593e-85b6-d17171fecb7a> a fhir:ServiceRequest ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-valid-encounter-with-context-resources-service"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"ServiceRequest_checkin-encounter-valid-encounter-with-context-resources-service\"> </a><p class=\"res-header-id\"><b>Generated Narrative: ServiceRequest checkin-encounter-valid-encounter-with-context-resources-service</b></p><a name=\"checkin-encounter-valid-encounter-with-context-resources-service\"> </a><a name=\"hccheckin-encounter-valid-encounter-with-context-resources-service\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-service-request.html\">DNV Imatis Check-in Service Request profile</a></p></div><p><b>status</b>: Active</p><p><b>intent</b>: Order</p><p><b>code</b>: <span title=\"Codes:\">Outpatient consultation</span></p><p><b>subject</b>: <a href=\"Bundle-checkin-encounter-valid-encounter-with-context-resources-bundle.html#urn-uuid-fe85bb4e-3d86-5d4c-b5b9-4fffe3fc52cf\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.246.10.999.1.1#EXAMPLE-001)</a></p><p><b>encounter</b>: <a href=\"Bundle-checkin-encounter-valid-encounter-with-context-resources-bundle.html#urn-uuid-26faf813-00f7-561d-8da0-2e9ce06c1cff\">Encounter: extension = Check-in allowed (DNV Imatis Check-in Visit Status code system#checkin-allowed); status = planned; class = ambulatory (ActCode#AMB)</a></p><p><b>occurrence</b>: 2026-11-16 13:00:00+0200</p><p><b>performer</b>: <a href=\"Bundle-checkin-encounter-valid-encounter-with-context-resources-bundle.html#urn-uuid-483b6997-d253-59fb-8d6b-10ab384a9081\">Example</a></p><p><b>locationReference</b>: <a href=\"Bundle-checkin-encounter-valid-encounter-with-context-resources-bundle.html#urn-uuid-329a7100-e00e-564a-b486-ca5d0db61348\">Synthetic example</a></p></div>"
+  ] ;
+  fhir:ServiceRequest.status [ fhir:value "active"] ;
+  fhir:ServiceRequest.intent [ fhir:value "order"] ;
+  fhir:ServiceRequest.code [
+     fhir:CodeableConcept.text [ fhir:value "Outpatient consultation" ]
+  ] ;
+  fhir:ServiceRequest.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:fe85bb4e-3d86-5d4c-b5b9-4fffe3fc52cf" ]
+  ] ;
+  fhir:ServiceRequest.encounter [
+     fhir:Reference.reference [ fhir:value "urn:uuid:26faf813-00f7-561d-8da0-2e9ce06c1cff" ]
+  ] ;
+  fhir:ServiceRequest.occurrenceDateTime [ fhir:value "2026-11-16T13:00:00+02:00"^^xsd:dateTime] ;
+  fhir:ServiceRequest.performer [
+     fhir:index 0 ;
+     fhir:Reference.reference [ fhir:value "urn:uuid:483b6997-d253-59fb-8d6b-10ab384a9081" ]
+  ] ;
+  fhir:ServiceRequest.locationReference [
+     fhir:index 0 ;
+     fhir:Reference.reference [ fhir:value "urn:uuid:329a7100-e00e-564a-b486-ca5d0db61348" ]
+  ] .
+
+<urn:uuid:26faf813-00f7-561d-8da0-2e9ce06c1cff> a fhir:Encounter ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-valid-encounter-with-context-resources-encount"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_checkin-encounter-valid-encounter-with-context-resources-encount\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-valid-encounter-with-context-resources-encount</b></p><a name=\"checkin-encounter-valid-encounter-with-context-resources-encount\"> </a><a name=\"hccheckin-encounter-valid-encounter-with-context-resources-encount\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-checkin-allowed\">DNV Imatis Check-in Visit Status code system: checkin-allowed</a> (Check-in allowed)</p><p><b>status</b>: Planned</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"Bundle-checkin-encounter-valid-encounter-with-context-resources-bundle.html#urn-uuid-fe85bb4e-3d86-5d4c-b5b9-4fffe3fc52cf\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.246.10.999.1.1#EXAMPLE-001)</a></p><p><b>basedOn</b>: <a href=\"Bundle-checkin-encounter-valid-encounter-with-context-resources-bundle.html#urn-uuid-3ac6ddf2-b898-593e-85b6-d17171fecb7a\">ServiceRequest Outpatient consultation</a></p><h3>Participants</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Individual</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"Bundle-checkin-encounter-valid-encounter-with-context-resources-bundle.html#urn-uuid-483b6997-d253-59fb-8d6b-10ab384a9081\">Example</a></td></tr></table><h3>Locations</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Location</b></td><td><b>Status</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"Bundle-checkin-encounter-valid-encounter-with-context-resources-bundle.html#urn-uuid-329a7100-e00e-564a-b486-ca5d0db61348\">Synthetic example</a></td><td>Planned</td></tr></table></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status" ] ;
+     fhir:Extension.valueCoding [
+       fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status" ] ;
+       fhir:Coding.code [ fhir:value "checkin-allowed" ]
+     ]
+  ] ;
+  fhir:Encounter.status [ fhir:value "planned"] ;
+  fhir:Encounter.class [
+     fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+     fhir:Coding.code [ fhir:value "AMB" ]
+  ] ;
+  fhir:Encounter.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:fe85bb4e-3d86-5d4c-b5b9-4fffe3fc52cf" ]
+  ] ;
+  fhir:Encounter.basedOn [
+     fhir:index 0 ;
+     fhir:Reference.reference [ fhir:value "urn:uuid:3ac6ddf2-b898-593e-85b6-d17171fecb7a" ]
+  ] ;
+  fhir:Encounter.participant [
+     fhir:index 0 ;
+     fhir:Encounter.participant.individual [
+       fhir:Reference.reference [ fhir:value "urn:uuid:483b6997-d253-59fb-8d6b-10ab384a9081" ]
+     ]
+  ] ;
+  fhir:Encounter.location [
+     fhir:index 0 ;
+     fhir:Encounter.location.location [
+       fhir:Reference.reference [ fhir:value "urn:uuid:329a7100-e00e-564a-b486-ca5d0db61348" ]
+     ] ;
+     fhir:Encounter.location.status [ fhir:value "planned" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-encounter-with-context-resources-bundle.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

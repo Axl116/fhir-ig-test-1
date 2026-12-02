@@ -43,8 +43,8 @@
 	  <script src="assets/js/prism.js"></script>
     <script type="text/javascript" src="assets/js/mermaid.js"></script>
     <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
-    <style type="text/css">h2{--heading-prefix:"2"}
-    h3,h4,h5,h6{--heading-prefix:"2.0"}</style>
+    <style type="text/css">h2{--heading-prefix:"6"}
+    h3,h4,h5,h6{--heading-prefix:"6.0"}</style>
     <div id="segment-header" class="segment">  <!-- segment-header -->
       <div class="container">  <!-- container -->
 
@@ -104,6 +104,18 @@
     <a href="index.html">Home</a>
   </li>
   <li>
+    <a href="profiles.html">Profiles</a>
+  </li>
+  <li>
+    <a href="examples.html">Examples</a>
+  </li>
+  <li>
+    <a href="validation.html">Validation</a>
+  </li>
+  <li>
+    <a href="migration.html">Migration notes</a>
+  </li>
+  <li>
     <a href="artifacts.html">Artifacts</a>
   </li>
   <li>
@@ -156,7 +168,16 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
          <a href="#1">Structures: Resource Profiles</a>
       </li>
       <li>
-         <a href="#2">Example: Example Instances</a>
+         <a href="#2">Structures: Extension Definitions</a>
+      </li>
+      <li>
+         <a href="#3">Terminology: Value Sets</a>
+      </li>
+      <li>
+         <a href="#4">Terminology: Code Systems</a>
+      </li>
+      <li>
+         <a href="#5">Example: Example Instances</a>
       </li>
    </ul>
 </div>
@@ -172,25 +193,498 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <tbody>
          <tr>
             <td style="column-width:30%">
-               <a href="StructureDefinition-dnvimatis-observation-bloodsample.html"
-                  title="StructureDefinition/dnvimatis-observation-bloodsample">Blodprøve</a>
+               <a href="StructureDefinition-admission-encounter.html"
+                  title="StructureDefinition/admission-encounter">DNV Imatis Admission Encounter profile</a>
             </td>
             <td>
-<p>Profil for vanlige blodprøver</p>
+<p>FHIR R4 Encounter profile. Its portable constraints are defined by the rules below.</p>
 </td>
          </tr>
          <tr>
             <td style="column-width:30%">
-               <a href="StructureDefinition-dnvimatis-patient.html"
-                  title="StructureDefinition/dnvimatis-patient">Pasient</a>
+               <a href="StructureDefinition-admission-location.html"
+                  title="StructureDefinition/admission-location">DNV Imatis Admission Location profile</a>
             </td>
             <td>
-<p>Informasjon om pasienten, basert på no-basis.</p>
+<p>FHIR R4 Location profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-checkin-appointment.html"
+                  title="StructureDefinition/checkin-appointment">DNV Imatis Check-in Appointment profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Appointment profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-checkin-encounter.html"
+                  title="StructureDefinition/checkin-encounter">DNV Imatis Check-in Encounter profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Encounter profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-checkin-location.html"
+                  title="StructureDefinition/checkin-location">DNV Imatis Check-in Location profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Location profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-checkin-service-request.html"
+                  title="StructureDefinition/checkin-service-request">DNV Imatis Check-in Service Request profile</a>
+            </td>
+            <td>
+<p>FHIR R4 ServiceRequest profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-clinical-allergy-intolerance.html"
+                  title="StructureDefinition/clinical-allergy-intolerance">DNV Imatis Clinical Allergy Intolerance profile</a>
+            </td>
+            <td>
+<p>FHIR R4 AllergyIntolerance profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-clinical-communication.html"
+                  title="StructureDefinition/clinical-communication">DNV Imatis Clinical Communication profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Communication profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-clinical-condition.html"
+                  title="StructureDefinition/clinical-condition">DNV Imatis Clinical Condition profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Condition profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-clinical-contract.html"
+                  title="StructureDefinition/clinical-contract">DNV Imatis Clinical Contract profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Contract profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-clinical-device.html"
+                  title="StructureDefinition/clinical-device">DNV Imatis Clinical Device profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Device profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-clinical-observation.html"
+                  title="StructureDefinition/clinical-observation">DNV Imatis Clinical Observation profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Observation profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-clinical-procedure.html"
+                  title="StructureDefinition/clinical-procedure">DNV Imatis Clinical Procedure profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Procedure profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-Condition-Healthy.html"
+                  title="StructureDefinition/Condition-Healthy">DNV Imatis Condition Healthy profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Condition profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-nursecall-communication.html"
+                  title="StructureDefinition/nursecall-communication">DNV Imatis Nurse Call Communication profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Communication profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-nursecall-device.html"
+                  title="StructureDefinition/nursecall-device">DNV Imatis Nurse Call Device profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Device profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-nursecall-location.html"
+                  title="StructureDefinition/nursecall-location">DNV Imatis Nurse Call Location profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Location profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-nursecall-media.html"
+                  title="StructureDefinition/nursecall-media">DNV Imatis Nurse Call Media profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Media profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-patient-identity.html"
+                  title="StructureDefinition/patient-identity">DNV Imatis Patient Identity profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Patient profile. Its portable constraints are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-Task.html" title="StructureDefinition/Task">DNV Imatis Task profile</a>
+            </td>
+            <td>
+<p>FHIR R4 Task profile. Its portable constraints are defined by the rules below.</p>
 </td>
          </tr>
       </tbody>
    </table>
    <a name="2"> </a>
+   <h3>Structures: Extension Definitions </h3>
+    <p>These define constraints on FHIR data types for systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-checkin-visit-status.html"
+                  title="StructureDefinition/checkin-visit-status">DNV Imatis Check-in Visit Status extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-communication-AlarmPriority.html"
+                  title="StructureDefinition/communication-AlarmPriority">DNV Imatis Communication Alarm Priority extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-communication-AlarmValue.html"
+                  title="StructureDefinition/communication-AlarmValue">DNV Imatis Communication Alarm Value extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-communication-ExternalAlarmCodeText.html"
+                  title="StructureDefinition/communication-ExternalAlarmCodeText">DNV Imatis Communication External Alarm Code Text extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-communication-ExternalAlarmCode.html"
+                  title="StructureDefinition/communication-ExternalAlarmCode">DNV Imatis Communication External Alarm Code extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-communication-ExternalAlarmText.html"
+                  title="StructureDefinition/communication-ExternalAlarmText">DNV Imatis Communication External Alarm Text extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-communication-InternalAlarmCode.html"
+                  title="StructureDefinition/communication-InternalAlarmCode">DNV Imatis Communication Internal Alarm Code extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-communication-InternalAlarmText.html"
+                  title="StructureDefinition/communication-InternalAlarmText">DNV Imatis Communication Internal Alarm Text extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-device-DefaultLocationItemId.html"
+                  title="StructureDefinition/device-DefaultLocationItemId">DNV Imatis Device Default Location Item Id extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-device-ExternalId.html"
+                  title="StructureDefinition/device-ExternalId">DNV Imatis Device External Id extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-device-LogicalLocationPrevious.html"
+                  title="StructureDefinition/device-LogicalLocationPrevious">DNV Imatis Device Logical Location Previous extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-device-LogicalLocation.html"
+                  title="StructureDefinition/device-LogicalLocation">DNV Imatis Device Logical Location extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-device-LogicalZoneLocationPrevious.html"
+                  title="StructureDefinition/device-LogicalZoneLocationPrevious">DNV Imatis Device Logical Zone Location Previous extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-device-LogicalZoneLocation.html"
+                  title="StructureDefinition/device-LogicalZoneLocation">DNV Imatis Device Logical Zone Location extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-encounter-intensiveCareTransferPlanned.html"
+                  title="StructureDefinition/encounter-intensiveCareTransferPlanned">DNV Imatis Encounter Intensive Care Transfer Planned extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-encounter-note.html"
+                  title="StructureDefinition/encounter-note">DNV Imatis Encounter Note extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-encounter-requiresCompanion.html"
+                  title="StructureDefinition/encounter-requiresCompanion">DNV Imatis Encounter Requires Companion extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-encounter-visitdescription.html"
+                  title="StructureDefinition/encounter-visitdescription">DNV Imatis Encounter Visitdescription extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-location-housekeepingtasktype.html"
+                  title="StructureDefinition/location-housekeepingtasktype">DNV Imatis Location Housekeepingtasktype extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-location-itemExternalId.html"
+                  title="StructureDefinition/location-itemExternalId">DNV Imatis Location Item External Id extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-location-source-lowercase.html"
+                  title="StructureDefinition/location-source-lowercase">DNV Imatis Location Source Lowercase extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-location-Source.html"
+                  title="StructureDefinition/location-Source">DNV Imatis Location Source extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-media-CommunicationExternalId.html"
+                  title="StructureDefinition/media-CommunicationExternalId">DNV Imatis Media Communication External Id extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-media-VisualizationId.html"
+                  title="StructureDefinition/media-VisualizationId">DNV Imatis Media Visualization Id extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-origin.html"
+                  title="StructureDefinition/origin">DNV Imatis Origin extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-patient-note.html"
+                  title="StructureDefinition/patient-note">DNV Imatis Patient Note extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-task-CategoryName.html"
+                  title="StructureDefinition/task-CategoryName">DNV Imatis Task Category Name extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-task-ExternalStatus.html"
+                  title="StructureDefinition/task-ExternalStatus">DNV Imatis Task External Status extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-task-InfectionStatus.html"
+                  title="StructureDefinition/task-InfectionStatus">DNV Imatis Task Infection Status extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="StructureDefinition-task-TypeName.html"
+                  title="StructureDefinition/task-TypeName">DNV Imatis Task Type Name extension</a>
+            </td>
+            <td>
+<p>FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="3"> </a>
+   <h3>Terminology: Value Sets </h3>
+    <p>These define sets of codes used by systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ValueSet-checkin-visit-status.html"
+                  title="ValueSet/checkin-visit-status">DNV Imatis Check-in Visit Status value set</a>
+            </td>
+            <td>
+<p>Includes the codes defined by the associated DNV Imatis code system.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="4"> </a>
+   <h3>Terminology: Code Systems </h3>
+    <p>These define new code systems used by systems conforming to this implementation guide.</p>
+<table class="grid">
+      <col style="width:20%"/>
+      <tbody>
+         <tr>
+            <td style="column-width:30%">
+               <a href="CodeSystem-checkin-visit-status.html"
+                  title="CodeSystem/checkin-visit-status">DNV Imatis Check-in Visit Status code system</a>
+            </td>
+            <td>
+<p>Defines the DNV Imatis workflow codes used by this FHIR guide.</p>
+</td>
+         </tr>
+      </tbody>
+   </table>
+   <a name="5"> </a>
    <h3>Example: Example Instances </h3>
     <p>These are example instances that show what data produced and consumed by systems conforming with this implementation guide might look like.</p>
 <table class="grid">
@@ -198,10 +692,794 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
       <tbody>
          <tr>
             <td style="column-width:30%">
-               <a href="Patient-Pasient-1.html" title="Patient/Pasient-1">Pasient-1</a>
+               <a href="Encounter-admission-encounter-invalid-companion-as-boolean-encounter-1.html"
+                  title="Encounter/admission-encounter-invalid-companion-as-boolean-encounter-1">AdmissionEncounterinvalidcompanionasbooleanEncounter1</a>
             </td>
             <td>
-<p>Eksempel på norsk pasient med fødselsnummer, navn og kontaktinformasjon</p>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-admission-encounter-invalid-note-type-as-string-encounter-1.html"
+                  title="Encounter/admission-encounter-invalid-note-type-as-string-encounter-1">AdmissionEncounterinvalidnotetypeasstringEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-admission-encounter-invalid-repeated-visit-description-encounter.html"
+                  title="Encounter/admission-encounter-invalid-repeated-visit-description-encounter">AdmissionEncounterinvalidrepeatedvisitdescriptionEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-admission-encounter-invalid-visit-number-without-value-encounter.html"
+                  title="Encounter/admission-encounter-invalid-visit-number-without-value-encounter">AdmissionEncounterinvalidvisitnumberwithoutvalueEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-admission-encounter-valid-a01-admission-pilot-bundle-1.html"
+                  title="Bundle/admission-encounter-valid-a01-admission-pilot-bundle-1">AdmissionEncountervalida01admissionpilotBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-admission-encounter-valid-admission-discharge-a03-bundle-1.html"
+                  title="Bundle/admission-encounter-valid-admission-discharge-a03-bundle-1">AdmissionEncountervalidadmissiondischargea03Bundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-admission-encounter-valid-admission-transfer-a02-bundle-1.html"
+                  title="Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1">AdmissionEncountervalidadmissiontransfera02Bundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-admission-encounter-valid-admission-with-location-bundle-1.html"
+                  title="Bundle/admission-encounter-valid-admission-with-location-bundle-1">AdmissionEncountervalidadmissionwithlocationBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-admission-encounter-valid-discharge-encounter-1.html"
+                  title="Encounter/admission-encounter-valid-discharge-encounter-1">AdmissionEncountervaliddischargeEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-admission-encounter-valid-lifecare-occupancy-snapshot-bundle-1.html"
+                  title="Bundle/admission-encounter-valid-lifecare-occupancy-snapshot-bundle-1">AdmissionEncountervalidlifecareoccupancysnapshotBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-admission-encounter-valid-preadmission-encounter-1.html"
+                  title="Encounter/admission-encounter-valid-preadmission-encounter-1">AdmissionEncountervalidpreadmissionEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-admission-encounter-valid-same-patient-multiple-encounters-bundl.html"
+                  title="Bundle/admission-encounter-valid-same-patient-multiple-encounters-bundl">AdmissionEncountervalidsamepatientmultipleencountersBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-admission-linkage-valid-patient-merge-a40-bundle-1.html"
+                  title="Bundle/admission-linkage-valid-patient-merge-a40-bundle-1">AdmissionLinkagevalidpatientmergea40Bundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Location-admission-location-invalid-external-id-without-value-location-1.html"
+                  title="Location/admission-location-invalid-external-id-without-value-location-1">AdmissionLocationinvalidexternalidwithoutvalueLocation1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-admission-task-valid-cleaning-completed-location-task-bundle-1.html"
+                  title="Bundle/admission-task-valid-cleaning-completed-location-task-bundle-1">AdmissionTaskvalidcleaningcompletedlocationtaskBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Appointment-checkin-appointment-invalid-duplicate-visit-status-appointment-1.html"
+                  title="Appointment/checkin-appointment-invalid-duplicate-visit-status-appointment-1">CheckInAppointmentinvalidduplicatevisitstatusAppointment1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Appointment-checkin-appointment-invalid-external-id-without-value-appointmen.html"
+                  title="Appointment/checkin-appointment-invalid-external-id-without-value-appointmen">CheckInAppointmentinvalidexternalidwithoutvalueAppointment1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Appointment-checkin-appointment-invalid-filler-id-without-value-appointment.html"
+                  title="Appointment/checkin-appointment-invalid-filler-id-without-value-appointment">CheckInAppointmentinvalidfilleridwithoutvalueAppointment1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Appointment-checkin-appointment-valid-appointment-only-with-visit-status-app.html"
+                  title="Appointment/checkin-appointment-valid-appointment-only-with-visit-status-app">CheckInAppointmentvalidappointmentonlywithvisitstatusAppointment1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-checkin-appointment-valid-booking-with-service-bundle-1.html"
+                  title="Bundle/checkin-appointment-valid-booking-with-service-bundle-1">CheckInAppointmentvalidbookingwithserviceBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Appointment-checkin-appointment-valid-cancellation-status-only-appointment-1.html"
+                  title="Appointment/checkin-appointment-valid-cancellation-status-only-appointment-1">CheckInAppointmentvalidcancellationstatusonlyAppointment1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Appointment-checkin-appointment-valid-identifier-variants-appointment-1.html"
+                  title="Appointment/checkin-appointment-valid-identifier-variants-appointment-1">CheckInAppointmentvalididentifiervariantsAppointment1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-checkin-encounter-invalid-duplicate-visit-status-encounter-1.html"
+                  title="Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1">CheckInEncounterinvalidduplicatevisitstatusEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-checkin-encounter-invalid-encounter-inpatient-class-encounter-1.html"
+                  title="Encounter/checkin-encounter-invalid-encounter-inpatient-class-encounter-1">CheckInEncounterinvalidencounterinpatientclassEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-checkin-encounter-invalid-encounter-missing-subject-encounter-1.html"
+                  title="Encounter/checkin-encounter-invalid-encounter-missing-subject-encounter-1">CheckInEncounterinvalidencountermissingsubjectEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-checkin-encounter-invalid-encounter-unknown-visit-status-code-en.html"
+                  title="Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en">CheckInEncounterinvalidencounterunknownvisitstatuscodeEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-checkin-encounter-invalid-encounter-visit-status-wrong-type-enco.html"
+                  title="Encounter/checkin-encounter-invalid-encounter-visit-status-wrong-type-enco">CheckInEncounterinvalidencountervisitstatuswrongtypeEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-checkin-encounter-valid-current-status-code-cases-bundle-1.html"
+                  title="Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1">CheckInEncountervalidcurrentstatuscodecasesBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-checkin-encounter-valid-encounter-linked-appointment-bundle-1.html"
+                  title="Bundle/checkin-encounter-valid-encounter-linked-appointment-bundle-1">CheckInEncountervalidencounterlinkedappointmentBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-checkin-encounter-valid-encounter-only-with-patient-bundle-1.html"
+                  title="Bundle/checkin-encounter-valid-encounter-only-with-patient-bundle-1">CheckInEncountervalidencounteronlywithpatientBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-checkin-encounter-valid-encounter-with-context-resources-bundle.html"
+                  title="Bundle/checkin-encounter-valid-encounter-with-context-resources-bundle">CheckInEncountervalidencounterwithcontextresourcesBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-checkin-encounter-valid-encounter-with-referenced-patient-encoun.html"
+                  title="Encounter/checkin-encounter-valid-encounter-with-referenced-patient-encoun">CheckInEncountervalidencounterwithreferencedpatientEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Encounter-checkin-encounter-valid-waiting-between-care-activities-encounte.html"
+                  title="Encounter/checkin-encounter-valid-waiting-between-care-activities-encounte">CheckInEncountervalidwaitingbetweencareactivitiesEncounter1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Location-checkin-location-invalid-external-id-without-value-location-1.html"
+                  title="Location/checkin-location-invalid-external-id-without-value-location-1">CheckInLocationinvalidexternalidwithoutvalueLocation1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Location-checkin-location-invalid-point-of-care-without-value-location-1.html"
+                  title="Location/checkin-location-invalid-point-of-care-without-value-location-1">CheckInLocationinvalidpointofcarewithoutvalueLocation1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Location-checkin-location-valid-clinic-location-1.html"
+                  title="Location/checkin-location-valid-clinic-location-1">CheckInLocationvalidclinicLocation1</a>
+            </td>
+            <td>
+<p>Synthetic outpatient clinic</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="ServiceRequest-checkin-servicerequest-valid-scheduled-service-servicerequest-1.html"
+                  title="ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1">CheckInServiceRequestvalidscheduledserviceServiceRequest1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="AllergyIntolerance-clinical-allergyintolerance-invalid-fragment-id-without-value-al.html"
+                  title="AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al">ClinicalAllergyIntoleranceinvalidfragmentidwithoutvalueAllergyIntolerance1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="AllergyIntolerance-clinical-allergyintolerance-valid-adverse-reaction-allergyintole.html"
+                  title="AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole">ClinicalAllergyIntolerancevalidadversereactionAllergyIntolerance1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Communication-clinical-communication-valid-lab-information-communication-1.html"
+                  title="Communication/clinical-communication-valid-lab-information-communication-1">ClinicalCommunicationvalidlabinformationCommunication1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Condition-clinical-conditionhealthy-valid-patient-context-condition-1.html"
+                  title="Condition/clinical-conditionhealthy-valid-patient-context-condition-1">ClinicalConditionHealthyvalidpatientcontextCondition1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Condition-clinical-condition-invalid-audit-id-as-integer-condition-1.html"
+                  title="Condition/clinical-condition-invalid-audit-id-as-integer-condition-1">ClinicalConditioninvalidauditidasintegerCondition1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Condition-clinical-condition-invalid-audit-name-as-string-condition-1.html"
+                  title="Condition/clinical-condition-invalid-audit-name-as-string-condition-1">ClinicalConditioninvalidauditnameasstringCondition1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Condition-clinical-condition-invalid-audit-time-as-string-condition-1.html"
+                  title="Condition/clinical-condition-invalid-audit-time-as-string-condition-1">ClinicalConditioninvalidaudittimeasstringCondition1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Condition-clinical-condition-invalid-critical-info-id-without-value-condit.html"
+                  title="Condition/clinical-condition-invalid-critical-info-id-without-value-condit">ClinicalConditioninvalidcriticalinfoidwithoutvalueCondition1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Condition-clinical-condition-invalid-warning-as-string-condition-1.html"
+                  title="Condition/clinical-condition-invalid-warning-as-string-condition-1">ClinicalConditioninvalidwarningasstringCondition1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Condition-clinical-condition-valid-critical-information-condition-1.html"
+                  title="Condition/clinical-condition-valid-critical-information-condition-1">ClinicalConditionvalidcriticalinformationCondition1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-clinical-condition-valid-single-patient-resource-collection-bund.html"
+                  title="Bundle/clinical-condition-valid-single-patient-resource-collection-bund">ClinicalConditionvalidsinglepatientresourcecollectionBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Contract-clinical-contract-invalid-critical-info-id-without-value-contrac.html"
+                  title="Contract/clinical-contract-invalid-critical-info-id-without-value-contrac">ClinicalContractinvalidcriticalinfoidwithoutvalueContract1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Contract-clinical-contract-valid-advance-directive-contract-1.html"
+                  title="Contract/clinical-contract-valid-advance-directive-contract-1">ClinicalContractvalidadvancedirectiveContract1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Device-clinical-device-invalid-critical-info-id-without-value-device-1.html"
+                  title="Device/clinical-device-invalid-critical-info-id-without-value-device-1">ClinicalDeviceinvalidcriticalinfoidwithoutvalueDevice1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Device-clinical-device-invalid-responsible-as-string-device-1.html"
+                  title="Device/clinical-device-invalid-responsible-as-string-device-1">ClinicalDeviceinvalidresponsibleasstringDevice1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Device-clinical-device-valid-implant-device-1.html"
+                  title="Device/clinical-device-valid-implant-device-1">ClinicalDevicevalidimplantDevice1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Observation-clinical-observation-invalid-external-id-without-value-observati.html"
+                  title="Observation/clinical-observation-invalid-external-id-without-value-observati">ClinicalObservationinvalidexternalidwithoutvalueObservation1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Observation-clinical-observation-valid-no-data-placeholder-observation-1.html"
+                  title="Observation/clinical-observation-valid-no-data-placeholder-observation-1">ClinicalObservationvalidnodataplaceholderObservation1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Observation-clinical-observation-valid-score-with-components-observation-1.html"
+                  title="Observation/clinical-observation-valid-score-with-components-observation-1">ClinicalObservationvalidscorewithcomponentsObservation1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Observation-clinical-observation-valid-text-result-observation-1.html"
+                  title="Observation/clinical-observation-valid-text-result-observation-1">ClinicalObservationvalidtextresultObservation1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Procedure-clinical-procedure-invalid-severity-as-boolean-procedure-1.html"
+                  title="Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1">ClinicalProcedureinvalidseverityasbooleanProcedure1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Procedure-clinical-procedure-valid-treatment-procedure-1.html"
+                  title="Procedure/clinical-procedure-valid-treatment-procedure-1">ClinicalProcedurevalidtreatmentProcedure1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Communication-nursecall-communication-invalid-alarm-priority-wrong-type-commun.html"
+                  title="Communication/nursecall-communication-invalid-alarm-priority-wrong-type-commun">NurseCallCommunicationinvalidalarmprioritywrongtypeCommunication1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Communication-nursecall-communication-invalid-external-code-wrong-type-communi.html"
+                  title="Communication/nursecall-communication-invalid-external-code-wrong-type-communi">NurseCallCommunicationinvalidexternalcodewrongtypeCommunication1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-nursecall-communication-valid-alert-with-media-bundle-1.html"
+                  title="Bundle/nursecall-communication-valid-alert-with-media-bundle-1">NurseCallCommunicationvalidalertwithmediaBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Communication-nursecall-communication-valid-api-search-readback-communication.html"
+                  title="Communication/nursecall-communication-valid-api-search-readback-communication">NurseCallCommunicationvalidapisearchreadbackCommunication1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Device-nursecall-device-invalid-duplicate-default-location-device-1.html"
+                  title="Device/nursecall-device-invalid-duplicate-default-location-device-1">NurseCallDeviceinvalidduplicatedefaultlocationDevice1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Device-nursecall-device-invalid-logical-location-wrong-type-device-1.html"
+                  title="Device/nursecall-device-invalid-logical-location-wrong-type-device-1">NurseCallDeviceinvalidlogicallocationwrongtypeDevice1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Device-nursecall-device-valid-centrak-sync-device-1.html"
+                  title="Device/nursecall-device-valid-centrak-sync-device-1">NurseCallDevicevalidcentraksyncDevice1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.html"
+                  title="Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1">NurseCallDevicevalidmoveandzonechangesBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Location-nursecall-location-invalid-external-id-without-value-location-1.html"
+                  title="Location/nursecall-location-invalid-external-id-without-value-location-1">NurseCallLocationinvalidexternalidwithoutvalueLocation1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Location-nursecall-location-valid-api-location-location-1.html"
+                  title="Location/nursecall-location-valid-api-location-location-1">NurseCallLocationvalidapilocationLocation1</a>
+            </td>
+            <td>
+<p>Synthetic physical position</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Media-nursecall-media-invalid-visualization-id-wrong-type-media-1.html"
+                  title="Media/nursecall-media-invalid-visualization-id-wrong-type-media-1">NurseCallMediainvalidvisualizationidwrongtypeMedia1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Bundle-nursecall-media-valid-api-image-bundle-bundle-1.html"
+                  title="Bundle/nursecall-media-valid-api-image-bundle-bundle-1">NurseCallMediavalidapiimagebundleBundle1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-patientidentity-patient-invalid-mrnumber-without-value-patient-1.html"
+                  title="Patient/patientidentity-patient-invalid-mrnumber-without-value-patient-1">PatientIdentityPatientinvalidmrnumberwithoutvaluePatient1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-patientidentity-patient-invalid-national-identity-without-value.html"
+                  title="Patient/patientidentity-patient-invalid-national-identity-without-value">PatientIdentityPatientinvalidnationalidentitywithoutvaluePatient1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-patientidentity-patient-invalid-repeated-note-comment-patient-1.html"
+                  title="Patient/patientidentity-patient-invalid-repeated-note-comment-patient-1">PatientIdentityPatientinvalidrepeatednotecommentPatient1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-patientidentity-patient-invalid-temporary-identity-without-value.html"
+                  title="Patient/patientidentity-patient-invalid-temporary-identity-without-value">PatientIdentityPatientinvalidtemporaryidentitywithoutvaluePatient1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-patientidentity-patient-valid-critical-info-trigger-identifiers.html"
+                  title="Patient/patientidentity-patient-valid-critical-info-trigger-identifiers">PatientIdentityPatientvalidcriticalinfotriggeridentifiersPatient1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Patient-patientidentity-patient-valid-patient-notes-patient-1.html"
+                  title="Patient/patientidentity-patient-valid-patient-notes-patient-1">PatientIdentityPatientvalidpatientnotesPatient1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-invalid-duplicate-category-name-task-1.html"
+                  title="Task/tasks-task-invalid-duplicate-category-name-task-1">TasksTaskinvalidduplicatecategorynameTask1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-invalid-identifier-without-value-task-1.html"
+                  title="Task/tasks-task-invalid-identifier-without-value-task-1">TasksTaskinvalididentifierwithoutvalueTask1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-invalid-wrong-extension-type-task-1.html"
+                  title="Task/tasks-task-invalid-wrong-extension-type-task-1">TasksTaskinvalidwrongextensiontypeTask1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-invalid-wrong-input-type-task-1.html"
+                  title="Task/tasks-task-invalid-wrong-input-type-task-1">TasksTaskinvalidwronginputtypeTask1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-invalid-wrong-type-name-value-task-1.html"
+                  title="Task/tasks-task-invalid-wrong-type-name-value-task-1">TasksTaskinvalidwrongtypenamevalueTask1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-valid-complete-existing-task-task-1.html"
+                  title="Task/tasks-task-valid-complete-existing-task-task-1">TasksTaskvalidcompleteexistingtaskTask1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-valid-create-with-location-type-task-1.html"
+                  title="Task/tasks-task-valid-create-with-location-type-task-1">TasksTaskvalidcreatewithlocationtypeTask1</a>
+            </td>
+            <td>
+<p>Synthetic housekeeping task using Location fallback</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-valid-create-with-type-name-task-1.html"
+                  title="Task/tasks-task-valid-create-with-type-name-task-1">TasksTaskvalidcreatewithtypenameTask1</a>
+            </td>
+            <td>
+<p>Synthetic housekeeping task</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-valid-minimal-task-1.html"
+                  title="Task/tasks-task-valid-minimal-task-1">TasksTaskvalidminimalTask1</a>
+            </td>
+            <td>
+
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-valid-readback-with-all-inputs-task-1.html"
+                  title="Task/tasks-task-valid-readback-with-all-inputs-task-1">TasksTaskvalidreadbackwithallinputsTask1</a>
+            </td>
+            <td>
+<p>Synthetic patient transport task</p>
+</td>
+         </tr>
+         <tr>
+            <td style="column-width:30%">
+               <a href="Task-tasks-task-valid-with-observed-extensions-task-1.html"
+                  title="Task/tasks-task-valid-with-observed-extensions-task-1">TasksTaskvalidwithobservedextensionsTask1</a>
+            </td>
+            <td>
+
 </td>
          </tr>
       </tbody>
@@ -224,7 +1502,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.dnvimatis.com">DNV Imatis</a>.  Package fhir.dnvimatis.com#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Dec 1, 2026 14:04+0000">2026-12-01</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.dnvimatis.com">DNV Imatis</a>.  Package fhir.dnvimatis.com#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 2, 2026 07:25+0000">2026-12-02</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

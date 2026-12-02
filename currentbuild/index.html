@@ -104,6 +104,18 @@
     <a href="index.html">Home</a>
   </li>
   <li>
+    <a href="profiles.html">Profiles</a>
+  </li>
+  <li>
+    <a href="examples.html">Examples</a>
+  </li>
+  <li>
+    <a href="validation.html">Validation</a>
+  </li>
+  <li>
+    <a href="migration.html">Migration notes</a>
+  </li>
+  <li>
     <a href="artifacts.html">Artifacts</a>
   </li>
   <li>
@@ -172,7 +184,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
         
           Draft
           
-            as of 2026-12-01
+            as of 2026-12-02
           
         
       </td>
@@ -196,51 +208,35 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
 
     <p><!-- white space is critical inside of capture --></p>
-<div class="markdown-toc">
-<ul id="markdown-toc">
-  <li><a href="#tittel" id="markdown-toc-tittel">Tittel</a></li>
-  <li><a href="#goal" id="markdown-toc-goal">Goal</a></li>
-  <li><a href="#omfang" id="markdown-toc-omfang">Omfang</a></li>
-  <li><a href="#brukstilfeller" id="markdown-toc-brukstilfeller">Brukstilfeller</a></li>
-  <li><a href="#figur" id="markdown-toc-figur">Figur</a></li>
-</ul>
-
+<div>
+<!-- do not remove - needed to prevent Jekyll from adding a p tag to any non block level element in the markdown.-->
 </div>
-<h3 id="tittel">Tittel</h3>
+<h3 id="dnv-imatis-fhir-implementation-guide">DNV Imatis FHIR Implementation Guide</h3>
 
-<p>DNV Imatis FHIR R4 implementation guide</p>
+<p>This guide defines portable FHIR R4 profiles, extensions, terminology, and examples used across DNV Imatis solution areas. The definitions are authored in FHIR Shorthand (FSH) and retain their established resource-level canonical URLs.</p>
 
-<h3 id="goal">Goal</h3>
+<h4 id="scope">Scope</h4>
 
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas tempor metus vel orci ultrices, eget dictum purus faucibus. In hac habitasse platea dictumst. Cras a felis varius, imperdiet urna et, cursus nulla. Fusce diam sapien, feugiat ut mauris at, rutrum pharetra lacus. In sit amet orci nisl. Donec id purus at lectus tincidunt pellentesque vel quis lorem. Integer vel condimentum enim. Aliquam dapibus erat vitae est accumsan, at mollis elit dapibus. Mauris id lectus venenatis, vulputate velit quis, porta orci.</p>
+<p>The guide covers patient identity, admission, check-in, clinical data, nurse call, and task workflows. It describes the FHIR resource constraints and terminology used to exchange those records. It does not define application behavior, transport routing, or the test-only .NET validation utility.</p>
 
-<h3 id="omfang">Omfang</h3>
+<h4 id="canonical-identities">Canonical identities</h4>
 
-<p>Denne implementasjonsguiden dekker følgende områder:</p>
+<p>The implementation guide package ID is <code class="language-plaintext highlighter-rouge">fhir.dnvimatis.com</code>, and its guide canonical is <code class="language-plaintext highlighter-rouge">http://fhir.dnvimatis.com/fhir/ig</code>. These identify the guide package; they are intentionally distinct from the existing resource canonicals under <code class="language-plaintext highlighter-rouge">http://dnvimatis.com/fhir/</code>.</p>
+
+<p>Profiles and extensions retain their source canonical URLs. Do not change a resource URL as a consequence of moving its FSH source or changing the guide package identity.</p>
+
+<h4 id="fhir-and-terminology-dependencies">FHIR and terminology dependencies</h4>
+
+<p>The guide targets FHIR R4 <code class="language-plaintext highlighter-rouge">4.0.1</code>, with <code class="language-plaintext highlighter-rouge">hl7.fhir.no.basis</code> <code class="language-plaintext highlighter-rouge">2.2.2</code> and <code class="language-plaintext highlighter-rouge">hl7.terminology.r4</code> <code class="language-plaintext highlighter-rouge">6.2.0</code>. SUSHI compiles the FSH definitions and examples; a successful SUSHI build is not a substitute for full Implementation Guide Publisher or terminology validation.</p>
+
+<h4 id="in-this-guide">In this guide</h4>
 
 <ul>
-  <li>Pasientadministrasjon</li>
-  <li>Kliniske observasjoner</li>
-  <li>Medisinsk historikk</li>
-  <li>Behandlingsplaner</li>
-  <li>Laboratorieresultater</li>
+  <li><a href="profiles.html">Profiles and terminology</a> lists the resource constraints, extensions, and workflow codes.</li>
+  <li><a href="examples.html">Examples</a> explains the positive and negative FSH examples and their synthetic data.</li>
+  <li><a href="validation.html">Validation and runtime behavior</a> separates portable FHIR constraints from runtime-only checks and transport behavior.</li>
+  <li><a href="migration.html">Migration notes</a> records source coverage and known translation limitations.</li>
 </ul>
-
-<h3 id="brukstilfeller">Brukstilfeller</h3>
-
-<h4 id="pasientregistrering">Pasientregistrering</h4>
-
-<p>Denne guiden beskriver hvordan pasienter kan registreres i et helsesystem ved hjelp av FHIR <code class="language-plaintext highlighter-rouge">Patient</code>-ressursen. Eksempler inkluderer opprettelse, oppdatering og sletting av pasientdata.</p>
-
-<h4 id="kliniske-observasjoner">Kliniske observasjoner</h4>
-
-<p>Guiden viser hvordan kliniske observasjoner som blodtrykk, puls og temperatur kan representeres ved hjelp av FHIR <code class="language-plaintext highlighter-rouge">Observation</code>-ressursen.</p>
-
-<h3 id="figur">Figur</h3>
-
-<p>Eksempel på en figur laget med PlantUML.</p>
-
-<p><img src="test.svg" width="40%" /></p>
 
 
 
@@ -261,7 +257,7 @@ h6:before{color:silver;counter-increment:more-detail;content:var(--heading-prefi
 
       <div class="inner-wrapper">
         <p>
-          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.dnvimatis.com">DNV Imatis</a>.  Package fhir.dnvimatis.com#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Tue, Dec 1, 2026 14:04+0000">2026-12-01</span>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.dnvimatis.com">DNV Imatis</a>.  Package fhir.dnvimatis.com#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 2, 2026 07:25+0000">2026-12-02</span>
           <br/>
           <span style="color: var(--footer-highlight-text-color)">
                       Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |

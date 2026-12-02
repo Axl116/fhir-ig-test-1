@@ -1,0 +1,27 @@
+{
+  "resourceType" : "Appointment",
+  "id" : "checkin-appointment-invalid-filler-id-without-value-appointment",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Appointment checkin-appointment-invalid-filler-id-without-value-appointment</b></p><a name=\"checkin-appointment-invalid-filler-id-without-value-appointment\"> </a><a name=\"hccheckin-appointment-invalid-filler-id-without-value-appointment\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-appointment.html\">DNV Imatis Check-in Appointment profile</a></p></div><p><b>identifier</b>: Filler Identifier/(no value)</p><p><b>status</b>: Cancelled</p><h3>Participants</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Actor</b></td><td><b>Status</b></td></tr><tr><td style=\"display: none\">*</td><td>Synthetic patient</td><td>Accepted</td></tr></table></div>"
+  },
+  "identifier" : [{
+    "type" : {
+      "coding" : [{
+        "system" : "http://terminology.hl7.org/CodeSystem/v2-0203",
+        "code" : "FILL"
+      }]
+    },
+    "system" : "http://example.com/v2-to-fhir-converter/Identifier/SYNTHETIC-SCHEDULER"
+  }],
+  "status" : "cancelled",
+  "participant" : [{
+    "actor" : {
+      "display" : "Synthetic patient"
+    },
+    "status" : "accepted"
+  }]
+}

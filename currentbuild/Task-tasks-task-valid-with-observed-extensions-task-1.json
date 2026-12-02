@@ -1,0 +1,21 @@
+{
+  "resourceType" : "Task",
+  "id" : "tasks-task-valid-with-observed-extensions-task-1",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/Task"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\">Synthetic FHIR example.</div>"
+  },
+  "extension" : [{
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus",
+    "valueString" : "pending"
+  },
+  {
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-InfectionStatus",
+    "valueString" : "unknown"
+  }],
+  "status" : "requested",
+  "intent" : "order"
+}

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Bundle xmlns="http://hl7.org/fhir">
+  <id value="nursecall-media-valid-api-image-bundle-bundle-1"/>
+  <type value="collection"/>
+  <entry>
+    <fullUrl value="urn:uuid:bf7dd184-d262-5b1f-8ca8-4c6ae788cf4b"/>
+    <resource>
+      <Communication>
+        <id value="nursecall-media-valid-api-image-bundle-communication-2"/>
+        <meta>
+          <profile value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication"/>
+        </meta>
+        <text>
+          <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Communication_nursecall-media-valid-api-image-bundle-communication-2"> </a><p class="res-header-id"><b>Generated Narrative: Communication nursecall-media-valid-api-image-bundle-communication-2</b></p><a name="nursecall-media-valid-api-image-bundle-communication-2"> </a><a name="hcnursecall-media-valid-api-image-bundle-communication-2"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-nursecall-communication.html">DNV Imatis Nurse Call Communication profile</a></p></div><p><b>DNV Imatis Communication Internal Alarm Code extension</b>: 10010</p><p><b>DNV Imatis Communication Internal Alarm Text extension</b>: Synthetic internal text</p><p><b>DNV Imatis Communication External Alarm Text extension</b>: Synthetic external text</p><p><b>identifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/communication-internalid</code>/EXAMPLE-001</p><p><b>status</b>: In Progress</p><p><b>category</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/communication-category alert}">Alert</span></p></div>
+        </text>
+        <extension url="http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmCode">
+          <valueString value="10010"/>
+        </extension>
+        <extension url="http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmText">
+          <valueString value="Synthetic internal text"/>
+        </extension>
+        <extension url="http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmText">
+          <valueString value="Synthetic external text"/>
+        </extension>
+        <identifier>
+          <system value="http://dnvimatis.com/fhir/CodeSystem/communication-internalid"/>
+          <value value="EXAMPLE-001"/>
+        </identifier>
+        <status value="in-progress"/>
+        <category>
+          <coding>
+            <system value="http://terminology.hl7.org/CodeSystem/communication-category"/>
+            <code value="alert"/>
+          </coding>
+        </category>
+      </Communication>
+    </resource>
+  </entry>
+  <entry>
+    <fullUrl value="urn:uuid:eae24750-c1b5-5259-b320-4fb8ad26435a"/>
+    <resource>
+      <Media>
+        <id value="nursecall-media-valid-api-image-bundle-media-3"/>
+        <meta>
+          <profile value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-media"/>
+        </meta>
+        <text>
+          <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><a name="Media_nursecall-media-valid-api-image-bundle-media-3"> </a><p class="res-header-id"><b>Generated Narrative: Media nursecall-media-valid-api-image-bundle-media-3</b></p><a name="nursecall-media-valid-api-image-bundle-media-3"> </a><a name="hcnursecall-media-valid-api-image-bundle-media-3"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-nursecall-media.html">DNV Imatis Nurse Call Media profile</a></p></div><p><b>status</b>: Completed</p><h3>Contents</h3><table class="grid"><tr><td style="display: none">-</td><td><b>ContentType</b></td><td><b>Data</b></td><td><b>Title</b></td></tr><tr><td style="display: none">*</td><td>image/png</td><td><code>iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==</code></td><td>Synthetic API image without Cogvis correlation fields</td></tr></table></div>
+        </text>
+        <status value="completed"/>
+        <content>
+          <contentType value="image/png"/>
+          <data value="iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="/>
+          <title value="Synthetic API image without Cogvis correlation fields"/>
+        </content>
+      </Media>
+    </resource>
+  </entry>
+</Bundle>

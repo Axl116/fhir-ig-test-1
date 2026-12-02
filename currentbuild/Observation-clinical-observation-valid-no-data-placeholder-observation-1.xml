@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Observation xmlns="http://hl7.org/fhir">
+  <id value="clinical-observation-valid-no-data-placeholder-observation-1"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/clinical-observation"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Observation clinical-observation-valid-no-data-placeholder-observation-1</b></p><a name="clinical-observation-valid-no-data-placeholder-observation-1"> </a><a name="hcclinical-observation-valid-no-data-placeholder-observation-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-clinical-observation.html">DNV Imatis Clinical Observation profile</a></p></div><p><b>status</b>: Unknown</p><p><b>code</b>: <span title="Codes:{http://dnvimatis.com/fhir/CodeSystem/observation-type not-found}">No observations found</span></p><p><b>subject</b>: Identifier: <code>http://dnvimatis.com/fhir/CodeSystem/patient-mrnumber</code>/EXAMPLE-001</p><p><b>note</b>: </p><blockquote><div><p>This record indicates that no scoring data was available from the external system.</p>
+</div></blockquote></div>
+  </text>
+  <status value="unknown"/>
+  <code>
+    <coding>
+      <system value="http://dnvimatis.com/fhir/CodeSystem/observation-type"/>
+      <code value="not-found"/>
+      <display value="No observations found"/>
+    </coding>
+    <text value="No observations found"/>
+  </code>
+  <subject>
+    <identifier>
+      <system value="http://dnvimatis.com/fhir/CodeSystem/patient-mrnumber"/>
+      <value value="EXAMPLE-001"/>
+    </identifier>
+  </subject>
+  <note>
+    <text value="This record indicates that no scoring data was available from the external system."/>
+  </note>
+</Observation>

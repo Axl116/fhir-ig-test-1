@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Appointment xmlns="http://hl7.org/fhir">
+  <id value="checkin-appointment-valid-identifier-variants-appointment-1"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Appointment checkin-appointment-valid-identifier-variants-appointment-1</b></p><a name="checkin-appointment-valid-identifier-variants-appointment-1"> </a><a name="hccheckin-appointment-valid-identifier-variants-appointment-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-checkin-appointment.html">DNV Imatis Check-in Appointment profile</a></p></div><p><b>identifier</b>: Placer Identifier/EXAMPLE-001, Filler Identifier/EXAMPLE-002, <code>http://dnvimatis.com/fhir/identifiers/hl7-message-derived</code>/EXAMPLE-003</p><p><b>status</b>: Proposed</p><h3>Participants</h3><table class="grid"><tr><td style="display: none">-</td><td><b>Actor</b></td><td><b>Status</b></td></tr><tr><td style="display: none">*</td><td>Synthetic patient</td><td>Needs Action</td></tr></table></div>
+  </text>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="PLAC"/>
+      </coding>
+    </type>
+    <system value="urn:oid:1.2.3.4.5"/>
+    <value value="EXAMPLE-001"/>
+  </identifier>
+  <identifier>
+    <type>
+      <coding>
+        <system value="http://terminology.hl7.org/CodeSystem/v2-0203"/>
+        <code value="FILL"/>
+      </coding>
+    </type>
+    <system value="http://dnvimatis.com/fhir/CodeSystem/appointment-externalid"/>
+    <value value="EXAMPLE-002"/>
+  </identifier>
+  <identifier>
+    <system value="http://dnvimatis.com/fhir/identifiers/hl7-message-derived"/>
+    <value value="EXAMPLE-003"/>
+  </identifier>
+  <status value="proposed"/>
+  <participant>
+    <actor>
+      <display value="Synthetic patient"/>
+    </actor>
+    <status value="needs-action"/>
+  </participant>
+</Appointment>

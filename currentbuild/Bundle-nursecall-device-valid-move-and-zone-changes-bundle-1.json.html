@@ -1,0 +1,434 @@
+
+
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE HTML>
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml" lang="en">
+  <head>
+    <meta content="text/html;charset=utf-8" http-equiv="Content-Type"/>
+    <title>NurseCallDevicevalidmoveandzonechangesBundle1 - JSON Representation - DNV Imatis Implementation Guide v0.1.0</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="http://hl7.org/fhir"/>
+
+    <link href="fhir.css" rel="stylesheet"/>
+
+    <!-- Bootstrap core CSS -->
+    <link href="assets/css/bootstrap-fhir.css" rel="stylesheet"/>
+
+    <!-- Project extras -->
+    <link href="assets/css/project.css" rel="stylesheet"/>
+    <link href="assets/css/pygments-manni.css" rel="stylesheet"/>
+    <link href="assets/css/jquery-ui.css" rel="stylesheet"/>
+  	<link href="assets/css/prism.css" rel="stylesheet" />
+  	<link href="assets/css/cqf.css" rel="stylesheet" />
+    <!-- Placeholder for child template CSS declarations -->
+    <link href="assets/css/hl7.css" rel="stylesheet"/>
+    <link href="assets/css/fhir.css" rel="stylesheet"/>
+
+    <script type="text/javascript" src="fhir-table-scripts.js"> </script>
+
+    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!--[if lt IE 9]>
+    <script src="assets/js/html5shiv.js"></script>
+    <script src="assets/js/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Favicons -->
+    <link rel="apple-touch-icon-precomposed" sizes="144x144" href="assets/ico/icon-fhir-144.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="114x114" href="assets/ico/icon-fhir-114.png"/>
+    <link rel="apple-touch-icon-precomposed" sizes="72x72" href="assets/ico/icon-fhir-72.png"/>
+    <link rel="apple-touch-icon-precomposed" href="assets/ico/icon-fhir-57.png"/>
+    <link rel="shortcut icon" href="assets/ico/favicon.png"/>
+  </head>
+  <body onload="document.body.style.opacity='1'">
+
+	  <script src="assets/js/prism.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid.js"></script>
+    <script type="text/javascript" src="assets/js/mermaid-init.js"></script>
+    <style type="text/css">h2{--heading-prefix:"6.119"}
+    h3,h4,h5,h6{--heading-prefix:"6.119"}</style>
+    <div id="segment-header" class="segment">  <!-- segment-header -->
+      <div class="container">  <!-- container -->
+
+        <!-- Placeholder for child template header declarations -->
+
+            
+<div id="family-nav">
+	<a id="logo" no-external="true" href="http://hl7.org/fhir"> <img
+		alt="logo fhir" height="50" src="assets/images/fhir-logo-www.png" />
+	</a>
+</div>
+
+
+            
+<div id="hl7-nav">
+    <a id="hl7-logo" no-external="true" href="https://github.com/HL7Norway">
+        <img alt="visit the hl7 website" height="60" src="assets/images/HL7-norway-logo.png" />
+    </a>            
+</div>
+
+
+        <div id="ig-status">
+          <p><span style="font-size:12pt;font-weight:bold">DNV Imatis Implementation Guide</span>
+            <br/>
+            <span style="display:inline-block;">0.1.0 - ci-build
+
+
+
+  <img alt="Norway flag" src="assets/images/nor.svg" height="16" title="Norway"/>
+
+
+            </span>
+          </p>
+        </div>
+      </div> <!-- /container -->
+    </div>  <!-- /segment-header -->
+
+    <div id="segment-navbar" class="segment">  <!-- segment-navbar -->
+      <div id="stripe"> </div>
+      <div class="container">  <!-- container -->
+        <!-- HEADER CONTENT -->
+
+        <nav class="navbar navbar-inverse">
+          <!--status-bar-->
+          <div class="container">
+            <button data-target=".navbar-inverse-collapse" class="navbar-toggle" data-toggle="collapse" type="button">
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+              <span class="icon-bar"> </span>
+            </button>
+            <a class="navbar-brand hidden" href="http://hl7.org/fhir/R4/index.html">FHIR</a>
+            <div class="nav-collapse collapse navbar-inverse-collapse">
+              <!-- menu.xml  -->
+
+<ul xmlns="http://www.w3.org/1999/xhtml" class="nav navbar-nav">
+  <li>
+    <a href="index.html">Home</a>
+  </li>
+  <li>
+    <a href="profiles.html">Profiles</a>
+  </li>
+  <li>
+    <a href="examples.html">Examples</a>
+  </li>
+  <li>
+    <a href="validation.html">Validation</a>
+  </li>
+  <li>
+    <a href="migration.html">Migration notes</a>
+  </li>
+  <li>
+    <a href="artifacts.html">Artifacts</a>
+  </li>
+  <li>
+    <a href="toc.html">TOC</a>
+  </li>
+</ul>
+            </div>  <!-- /.nav-collapse -->
+          </div>  <!-- /.container -->
+        </nav>  <!-- /.navbar -->
+      <!-- /HEADER CONTENT -->
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-navbar -->
+    <!--status-bar-->
+
+    <div id="segment-breadcrumb" class="segment">  <!-- segment-breadcrumb -->
+      <div class="container">  <!-- container -->
+        <ul class="breadcrumb">
+          <li><a href='toc.html'><b>Table of Contents</b></a></li><li><a href='artifacts.html'><b>Artifacts Summary</b></a></li><li><b>NurseCallDevicevalidmoveandzonechangesBundle1</b></li>
+
+        </ul>
+      </div>  <!-- /container -->
+    </div>  <!-- /segment-breadcrumb -->
+
+    <a name="top"> </a>
+    <div id="segment-content" class="segment">  <!-- segment-content -->
+      <div class="container">  <!-- container -->
+        <div class="row">
+          <div class="inner-wrapper">
+
+<div style="counter-reset: section 8" class="col-12">
+<!--ReleaseHeader--><p id="publish-box">DNV Imatis Implementation Guide - Local Development build (v0.1.0) built by the FHIR (HL7® FHIR® Standard) Build Tools. See the <a href='http://fhir.dnvimatis.com/fhir/ig/history.html'>Directory of published versions</a></p><!--EndReleaseHeader-->
+
+
+
+
+
+
+
+
+
+<ul class="nav nav-tabs">
+
+  <li>
+    <a href="Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.html">Narrative Content</a>
+  </li>
+
+
+
+  
+    <li>
+      <a href="Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.xml.html">XML</a>
+    </li>
+  
+
+
+  
+    <li class="active">
+      <a href="#">JSON</a>
+    </li>
+  
+
+
+  
+    <li>
+      <a href="Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.ttl.html">TTL</a>
+    </li>
+  
+
+
+
+</ul>
+
+
+<a name="root"> </a>
+
+
+<h2 id="root">: NurseCallDevicevalidmoveandzonechangesBundle1 - JSON Representation</h2>
+
+
+<p><a href="Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.json" no-download="true">Raw json</a> | <a href="Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.json" download>Download</a></p>
+
+  <!-- insert intro if present -->
+  
+
+
+
+  <pre class="json" data-fhir="generated" style="white-space: pre; text-wrap: nowrap; width: auto;"><code class="language-json" style="white-space: pre; text-wrap: nowrap;">{
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle">resourceType</a>" : "Bundle",
+  "<a href="http://hl7.org/fhir/R4/resource.html#Bundle.id">id</a>" : "nursecall-device-valid-move-and-zone-changes-bundle-1",
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.type">type</a>" : "collection",
+  "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry">entry</a>" : [
+    {
+      "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:5ef36cf8-08f4-5d09-94f2-d5d0ad986ff5",
+      "<a href="http://hl7.org/fhir/R4/device.html#Device">resource</a>" : {
+        "<a href="http://hl7.org/fhir/R4/device.html">resourceType</a>" : "Device",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Device.id">id</a>" : "nursecall-device-valid-move-and-zone-changes-device-2",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Device.meta">meta</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
+            <a href="StructureDefinition-nursecall-device.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://dnvimatis.com/fhir/StructureDefinition/nursecall-device"
+          ]
+        },
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#Device.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "extensions",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Device_nursecall-device-valid-move-and-zone-changes-device-2\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Device nursecall-device-valid-move-and-zone-changes-device-2&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;nursecall-device-valid-move-and-zone-changes-device-2\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcnursecall-device-valid-move-and-zone-changes-device-2\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-nursecall-device.html\&quot;&gt;DNV Imatis Nurse Call Device profile&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p&gt;&lt;b&gt;DNV Imatis Device External Id extension&lt;/b&gt;: 1001&lt;/p&gt;&lt;p&gt;&lt;b&gt;DNV Imatis Device Default Location Item Id extension&lt;/b&gt;: 2001&lt;/p&gt;&lt;p&gt;&lt;b&gt;DNV Imatis Origin extension&lt;/b&gt;: https://centrak.example.invalid&lt;/p&gt;&lt;p&gt;&lt;b&gt;DNV Imatis Device Logical Location extension&lt;/b&gt;: &lt;a href=\&quot;Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.html#urn-uuid-153e1adf-e0a7-5420-bf5f-7bfb0225874b\&quot;&gt;Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-002)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;DNV Imatis Device Logical Location Previous extension&lt;/b&gt;: &lt;a href=\&quot;Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.html#urn-uuid-47bdce5f-4aec-5823-90e2-67555f96e7ec\&quot;&gt;Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-004)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;DNV Imatis Device Logical Zone Location extension&lt;/b&gt;: &lt;a href=\&quot;Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.html#urn-uuid-153e1adf-e0a7-5420-bf5f-7bfb0225874b\&quot;&gt;Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-002)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;DNV Imatis Device Logical Zone Location extension&lt;/b&gt;: &lt;a href=\&quot;Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.html#urn-uuid-fbd11c71-99c4-524c-8dc8-3be5d11763a1\&quot;&gt;Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-005)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;DNV Imatis Device Logical Zone Location Previous extension&lt;/b&gt;: &lt;a href=\&quot;Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.html#urn-uuid-47bdce5f-4aec-5823-90e2-67555f96e7ec\&quot;&gt;Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-004)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;DNV Imatis Device Logical Zone Location Previous extension&lt;/b&gt;: &lt;a href=\&quot;Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1.html#urn-uuid-3baaa8bf-c5e2-5ab6-a822-b7bb7ce6ae59\&quot;&gt;Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-006)&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;b&gt;identifier&lt;/b&gt;: &lt;code&gt;http://dnvimatis.com/fhir/CodeSystem/device-signature&lt;/code&gt;/EXAMPLE-001&lt;/p&gt;&lt;/div&gt;"
+        },
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#Device.extension">extension</a>" : [
+          {
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://dnvimatis.com/fhir/StructureDefinition/device-ExternalId",
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a>" : "1001"
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId",
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a>" : "2001"
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://dnvimatis.com/fhir/StructureDefinition/origin",
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueString</a>" : "https://centrak.example.invalid"
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocation",
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
+              "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "urn:uuid:153e1adf-e0a7-5420-bf5f-7bfb0225874b"
+            }
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocationPrevious",
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
+              "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "urn:uuid:47bdce5f-4aec-5823-90e2-67555f96e7ec"
+            }
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocation",
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
+              "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "urn:uuid:153e1adf-e0a7-5420-bf5f-7bfb0225874b"
+            }
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocation",
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
+              "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "urn:uuid:fbd11c71-99c4-524c-8dc8-3be5d11763a1"
+            }
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocationPrevious",
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
+              "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "urn:uuid:47bdce5f-4aec-5823-90e2-67555f96e7ec"
+            }
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.url">url</a>" : "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocationPrevious",
+            "<a href="http://hl7.org/fhir/R4/extensibility.html#Extension#Extension.value_x_">valueReference</a>" : {
+              "<a href="http://hl7.org/fhir/R4/references.html#Reference#Reference.reference">reference</a>" : "urn:uuid:3baaa8bf-c5e2-5ab6-a822-b7bb7ce6ae59"
+            }
+          }
+        ],
+        "<a href="http://hl7.org/fhir/R4/device.html#Device.identifier">identifier</a>" : [
+          {
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://dnvimatis.com/fhir/CodeSystem/device-signature",
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "EXAMPLE-001"
+          }
+        ]
+      }
+    },
+    {
+      "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:153e1adf-e0a7-5420-bf5f-7bfb0225874b",
+      "<a href="http://hl7.org/fhir/R4/location.html#Location">resource</a>" : {
+        "<a href="http://hl7.org/fhir/R4/location.html">resourceType</a>" : "Location",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Location.id">id</a>" : "nursecall-device-valid-move-and-zone-changes-location-3",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Location.meta">meta</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
+            <a href="StructureDefinition-nursecall-location.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://dnvimatis.com/fhir/StructureDefinition/nursecall-location"
+          ]
+        },
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#Location.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Location_nursecall-device-valid-move-and-zone-changes-location-3\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Location nursecall-device-valid-move-and-zone-changes-location-3&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;nursecall-device-valid-move-and-zone-changes-location-3\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcnursecall-device-valid-move-and-zone-changes-location-3\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-nursecall-location.html\&quot;&gt;DNV Imatis Nurse Call Location profile&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p style=\&quot;border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\&quot;&gt;Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-002)&lt;/p&gt;&lt;hr/&gt;&lt;table class=\&quot;grid\&quot;&gt;&lt;tr&gt;&lt;td style=\&quot;background-color: #f3f5da\&quot; title=\&quot;Other Id (see the one above)\&quot;&gt;Other Id:&lt;/td&gt;&lt;td colspan=\&quot;3\&quot;&gt;&lt;code&gt;http://dnvimatis.com/fhir/CodeSystem/location-itemid&lt;/code&gt;/EXAMPLE-003&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;&lt;/div&gt;"
+        },
+        "<a href="http://hl7.org/fhir/R4/location.html#Location.identifier">identifier</a>" : [
+          {
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid",
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "EXAMPLE-002"
+          },
+          {
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://dnvimatis.com/fhir/CodeSystem/location-itemid",
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "EXAMPLE-003"
+          }
+        ]
+      }
+    },
+    {
+      "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:47bdce5f-4aec-5823-90e2-67555f96e7ec",
+      "<a href="http://hl7.org/fhir/R4/location.html#Location">resource</a>" : {
+        "<a href="http://hl7.org/fhir/R4/location.html">resourceType</a>" : "Location",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Location.id">id</a>" : "nursecall-device-valid-move-and-zone-changes-location-4",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Location.meta">meta</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
+            <a href="StructureDefinition-nursecall-location.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://dnvimatis.com/fhir/StructureDefinition/nursecall-location"
+          ]
+        },
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#Location.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Location_nursecall-device-valid-move-and-zone-changes-location-4\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Location nursecall-device-valid-move-and-zone-changes-location-4&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;nursecall-device-valid-move-and-zone-changes-location-4\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcnursecall-device-valid-move-and-zone-changes-location-4\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-nursecall-location.html\&quot;&gt;DNV Imatis Nurse Call Location profile&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p style=\&quot;border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\&quot;&gt;Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-004)&lt;/p&gt;&lt;hr/&gt;&lt;/div&gt;"
+        },
+        "<a href="http://hl7.org/fhir/R4/location.html#Location.identifier">identifier</a>" : [
+          {
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid",
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "EXAMPLE-004"
+          }
+        ]
+      }
+    },
+    {
+      "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:fbd11c71-99c4-524c-8dc8-3be5d11763a1",
+      "<a href="http://hl7.org/fhir/R4/location.html#Location">resource</a>" : {
+        "<a href="http://hl7.org/fhir/R4/location.html">resourceType</a>" : "Location",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Location.id">id</a>" : "nursecall-device-valid-move-and-zone-changes-location-5",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Location.meta">meta</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
+            <a href="StructureDefinition-nursecall-location.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://dnvimatis.com/fhir/StructureDefinition/nursecall-location"
+          ]
+        },
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#Location.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Location_nursecall-device-valid-move-and-zone-changes-location-5\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Location nursecall-device-valid-move-and-zone-changes-location-5&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;nursecall-device-valid-move-and-zone-changes-location-5\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcnursecall-device-valid-move-and-zone-changes-location-5\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-nursecall-location.html\&quot;&gt;DNV Imatis Nurse Call Location profile&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p style=\&quot;border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\&quot;&gt;Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-005)&lt;/p&gt;&lt;hr/&gt;&lt;/div&gt;"
+        },
+        "<a href="http://hl7.org/fhir/R4/location.html#Location.identifier">identifier</a>" : [
+          {
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid",
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "EXAMPLE-005"
+          }
+        ]
+      }
+    },
+    {
+      "<a href="http://hl7.org/fhir/R4/bundle.html#Bundle.entry.fullUrl">fullUrl</a>" : "urn:uuid:3baaa8bf-c5e2-5ab6-a822-b7bb7ce6ae59",
+      "<a href="http://hl7.org/fhir/R4/location.html#Location">resource</a>" : {
+        "<a href="http://hl7.org/fhir/R4/location.html">resourceType</a>" : "Location",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Location.id">id</a>" : "nursecall-device-valid-move-and-zone-changes-location-6",
+        "<a href="http://hl7.org/fhir/R4/resource.html#Location.meta">meta</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Meta#Meta.profile">profile</a>" : [
+            <a href="StructureDefinition-nursecall-location.html" class="targetLink" aria-label="Link to the referenced resource (repeats the reference, can be ignored)">&#x1F517;</a> "http://dnvimatis.com/fhir/StructureDefinition/nursecall-location"
+          ]
+        },
+        "<a href="http://hl7.org/fhir/R4/domainresource.html#Location.text">text</a>" : {
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.status">status</a>" : "generated",
+          "<a href="http://hl7.org/fhir/R4/datatypes.html#Narrative#Narrative.div">div</a>" : "&lt;div xmlns=\&quot;http://www.w3.org/1999/xhtml\&quot;&gt;&lt;a name=\&quot;Location_nursecall-device-valid-move-and-zone-changes-location-6\&quot;&gt; &lt;/a&gt;&lt;p class=\&quot;res-header-id\&quot;&gt;&lt;b&gt;Generated Narrative: Location nursecall-device-valid-move-and-zone-changes-location-6&lt;/b&gt;&lt;/p&gt;&lt;a name=\&quot;nursecall-device-valid-move-and-zone-changes-location-6\&quot;&gt; &lt;/a&gt;&lt;a name=\&quot;hcnursecall-device-valid-move-and-zone-changes-location-6\&quot;&gt; &lt;/a&gt;&lt;div style=\&quot;display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\&quot;&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;/&gt;&lt;p style=\&quot;margin-bottom: 0px\&quot;&gt;Profile: &lt;a href=\&quot;StructureDefinition-nursecall-location.html\&quot;&gt;DNV Imatis Nurse Call Location profile&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;&lt;p style=\&quot;border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\&quot;&gt;Unnamed Location (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-006)&lt;/p&gt;&lt;hr/&gt;&lt;/div&gt;"
+        },
+        "<a href="http://hl7.org/fhir/R4/location.html#Location.identifier">identifier</a>" : [
+          {
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.system">system</a>" : "http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid",
+            "<a href="http://hl7.org/fhir/R4/datatypes.html#Identifier#Identifier.value">value</a>" : "EXAMPLE-006"
+          }
+        ]
+      }
+    }
+  ]
+}</code></pre>
+
+
+  <!-- insert notes if present -->
+  
+
+
+
+</div>
+        </div>  <!-- /inner-wrapper -->
+      </div>  <!-- /row -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-content -->
+
+  <script type="text/javascript" src="assets/js/jquery.js"> </script>     <!-- note keep space here, otherwise it will be transformed to empty tag -> fails -->
+  <script type="text/javascript" src="assets/js/jquery-ui.min.js"> </script>
+
+  <script type="text/javascript" src="assets/js/window-hash.js"> </script>
+  <a name="bottom"> </a>
+  <div id="segment-footer" igtool="footer" class="segment">  <!-- segment-footer -->
+    <div class="container">  <!-- container -->
+
+      <div class="inner-wrapper">
+        <p>
+          IG &#169; 2026+ <a style="color:var(--footer-hyperlink-text-color)" href="https://www.dnvimatis.com">DNV Imatis</a>.  Package fhir.dnvimatis.com#0.1.0 based on <a style="color: var(--footer-hyperlink-text-color)" href="http://hl7.org/fhir/R4/">FHIR 4.0.1</a>. Generated <span title="Wed, Dec 2, 2026 07:25+0000">2026-12-02</span>
+          <br/>
+          <span style="color: var(--footer-highlight-text-color)">
+                      Links: <a style="color: var(--footer-hyperlink-text-color)" href="toc.html">Table of Contents</a> |
+                 <a style="color: var(--footer-hyperlink-text-color)" href="qa.html">QA Report</a>
+                 
+                
+
+          </span>
+        </p>
+      </div>  <!-- /inner-wrapper -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-footer -->
+  
+  <div id="segment-post-footer" class="segment hidden">  <!-- segment-post-footer -->
+    <div class="container">  <!-- container -->
+    </div>  <!-- /container -->
+  </div>  <!-- /segment-post-footer -->
+
+  <!-- JS and analytics only. -->
+  <!-- Bootstrap core JavaScript
+  ================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+  <script type="text/javascript" src="assets/js/bootstrap.min.js"> </script>
+  <script type="text/javascript" src="assets/js/respond.min.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard.min.js"> </script>
+  <script type="text/javascript" src="assets/js/clipboard-btn.js"> </script>
+  <script type="text/javascript" src="assets/js/anchor-hover.js"> </script>
+  <!-- Analytics Below
+  ================================================== -->
+  </body>
+</html>
+

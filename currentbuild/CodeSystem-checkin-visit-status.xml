@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<CodeSystem xmlns="http://hl7.org/fhir">
+  <id value="checkin-visit-status"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: CodeSystem checkin-visit-status</b></p><a name="checkin-visit-status"> </a><a name="hccheckin-visit-status"> </a><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class="grid"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>URI</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>legacy-status-id</td><td>legacy-status-id</td><td>http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status/property/legacy-status-id</td><td>integer</td><td>Existing internal VisitStatusId integer. This mapping does not define status ordering or transitions.</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status</code> defines the following codes:</p><table class="codes"><tr><td style="white-space:nowrap"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>legacy-status-id</b></td></tr><tr><td style="white-space:nowrap">unknown<a name="checkin-visit-status-unknown"> </a></td><td>Unknown</td><td>The current detailed visit status is explicitly unknown.</td><td>0</td></tr><tr><td style="white-space:nowrap">checkin-allowed<a name="checkin-visit-status-checkin-allowed"> </a></td><td>Check-in allowed</td><td>The visit status permits check-in, subject to other applicable eligibility conditions.</td><td>1</td></tr><tr><td style="white-space:nowrap">checkin-not-allowed<a name="checkin-visit-status-checkin-not-allowed"> </a></td><td>Check-in not allowed</td><td>The visit status does not permit check-in. This does not by itself mean the visit is cancelled.</td><td>2</td></tr><tr><td style="white-space:nowrap">checked-in<a name="checkin-visit-status-checked-in"> </a></td><td>Checked in</td><td>Check-in has been recorded. This does not by itself establish physical arrival or that care has started.</td><td>3</td></tr><tr><td style="white-space:nowrap">called<a name="checkin-visit-status-called"> </a></td><td>Called</td><td>The patient has been called for this visit. This does not by itself establish that care has started.</td><td>4</td></tr><tr><td style="white-space:nowrap">waiting<a name="checkin-visit-status-waiting"> </a></td><td>Waiting</td><td>The patient is waiting for the next care activity, before care or between activities after care has started.</td><td>5</td></tr><tr><td style="white-space:nowrap">in<a name="checkin-visit-status-in"> </a></td><td>In care</td><td>Care has started for the represented visit; room entry alone is not sufficient.</td><td>6</td></tr><tr><td style="white-space:nowrap">dismissed<a name="checkin-visit-status-dismissed"> </a></td><td>Dismissed</td><td>The represented visit has ended. This does not automatically end a related visit or a wider course of care.</td><td>7</td></tr></table></div>
+  </text>
+  <url value="http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status"/>
+  <version value="0.1.0"/>
+  <name value="DnvCheckinVisitStatusCodeSystem"/>
+  <title value="DNV Imatis Check-in Visit Status code system"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T07:25:48+00:00"/>
+  <publisher value="DNV Imatis"/>
+  <contact>
+    <name value="DNV Imatis"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.dnvimatis.com"/>
+    </telecom>
+  </contact>
+  <description value="Defines the DNV Imatis workflow codes used by this FHIR guide."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="NO"/>
+      <display value="Norway"/>
+    </coding>
+  </jurisdiction>
+  <caseSensitive value="true"/>
+  <content value="complete"/>
+  <count value="8"/>
+  <property>
+    <code value="legacy-status-id"/>
+    <uri value="http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status/property/legacy-status-id"/>
+    <description value="Existing internal VisitStatusId integer. This mapping does not define status ordering or transitions."/>
+    <type value="integer"/>
+  </property>
+  <concept>
+    <code value="unknown"/>
+    <display value="Unknown"/>
+    <definition value="The current detailed visit status is explicitly unknown."/>
+    <property>
+      <code value="legacy-status-id"/>
+      <valueInteger value="0"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="checkin-allowed"/>
+    <display value="Check-in allowed"/>
+    <definition value="The visit status permits check-in, subject to other applicable eligibility conditions."/>
+    <property>
+      <code value="legacy-status-id"/>
+      <valueInteger value="1"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="checkin-not-allowed"/>
+    <display value="Check-in not allowed"/>
+    <definition value="The visit status does not permit check-in. This does not by itself mean the visit is cancelled."/>
+    <property>
+      <code value="legacy-status-id"/>
+      <valueInteger value="2"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="checked-in"/>
+    <display value="Checked in"/>
+    <definition value="Check-in has been recorded. This does not by itself establish physical arrival or that care has started."/>
+    <property>
+      <code value="legacy-status-id"/>
+      <valueInteger value="3"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="called"/>
+    <display value="Called"/>
+    <definition value="The patient has been called for this visit. This does not by itself establish that care has started."/>
+    <property>
+      <code value="legacy-status-id"/>
+      <valueInteger value="4"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="waiting"/>
+    <display value="Waiting"/>
+    <definition value="The patient is waiting for the next care activity, before care or between activities after care has started."/>
+    <property>
+      <code value="legacy-status-id"/>
+      <valueInteger value="5"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="in"/>
+    <display value="In care"/>
+    <definition value="Care has started for the represented visit; room entry alone is not sufficient."/>
+    <property>
+      <code value="legacy-status-id"/>
+      <valueInteger value="6"/>
+    </property>
+  </concept>
+  <concept>
+    <code value="dismissed"/>
+    <display value="Dismissed"/>
+    <definition value="The represented visit has ended. This does not automatically end a related visit or a wider course of care."/>
+    <property>
+      <code value="legacy-status-id"/>
+      <valueInteger value="7"/>
+    </property>
+  </concept>
+</CodeSystem>

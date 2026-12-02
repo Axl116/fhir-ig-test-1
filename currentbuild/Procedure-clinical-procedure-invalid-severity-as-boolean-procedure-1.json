@@ -1,0 +1,19 @@
+{
+  "resourceType" : "Procedure",
+  "id" : "clinical-procedure-invalid-severity-as-boolean-procedure-1",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Procedure clinical-procedure-invalid-severity-as-boolean-procedure-1</b></p><a name=\"clinical-procedure-invalid-severity-as-boolean-procedure-1\"> </a><a name=\"hcclinical-procedure-invalid-severity-as-boolean-procedure-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-procedure.html\">DNV Imatis Clinical Procedure profile</a></p></div><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity</b>: true</p><p><b>status</b>: In Progress</p><p><b>subject</b>: Synthetic patient</p></div>"
+  },
+  "extension" : [{
+    "url" : "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity",
+    "valueBoolean" : true
+  }],
+  "status" : "in-progress",
+  "subject" : {
+    "display" : "Synthetic patient"
+  }
+}

@@ -10,14 +10,14 @@
   fhir:Resource.id [ fhir:value "fhir.dnvimatis.com"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide fhir.dnvimatis.com</b></p><a name=\"fhir.dnvimatis.com\"> </a><a name=\"hcfhir.dnvimatis.com\"> </a><h2>DNVImatis</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com</pre><div><p>DNV Imatis FHIR R4 implementation guide test</p>\n</div></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide fhir.dnvimatis.com</b></p><a name=\"fhir.dnvimatis.com\"> </a><a name=\"hcfhir.dnvimatis.com\"> </a><h2>DNVImatis</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com</pre><div><p>FHIR R4 profiles, extensions, terminology, and examples for DNV Imatis solutions.</p>\n</div></div>"
   ] ;
   fhir:ImplementationGuide.url [ fhir:value "http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com"] ;
   fhir:ImplementationGuide.version [ fhir:value "0.1.0"] ;
   fhir:ImplementationGuide.name [ fhir:value "DNVImatis"] ;
   fhir:ImplementationGuide.title [ fhir:value "DNV Imatis Implementation Guide"] ;
   fhir:ImplementationGuide.status [ fhir:value "draft"] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-12-01T14:04:53+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-02T07:25:48+00:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "DNV Imatis"] ;
   fhir:ImplementationGuide.contact [
      fhir:index 0 ;
@@ -28,7 +28,7 @@
        fhir:ContactPoint.value [ fhir:value "https://www.dnvimatis.com" ]
      ]
   ] ;
-  fhir:ImplementationGuide.description [ fhir:value "DNV Imatis FHIR R4 implementation guide test"] ;
+  fhir:ImplementationGuide.description [ fhir:value "FHIR R4 profiles, extensions, terminology, and examples for DNV Imatis solutions."] ;
   fhir:ImplementationGuide.jurisdiction [
      fhir:index 0 ;
      fhir:CodeableConcept.coding [
@@ -46,20 +46,6 @@
   ] ;
   fhir:ImplementationGuide.dependsOn [
      fhir:index 0 ;
-     fhir:Element.id [ fhir:value "hl7tx" ] ;
-     fhir:Element.extension [
-       fhir:index 0 ;
-       fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment" ] ;
-       fhir:Extension.valueMarkdown [ fhir:value "Automatically added as a dependency - all IGs depend on HL7 Terminology" ]
-     ] ;
-     fhir:ImplementationGuide.dependsOn.uri [
-       fhir:value "http://terminology.hl7.org/ImplementationGuide/hl7.terminology" ;
-       fhir:link <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
-     ] ;
-     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.terminology.r4" ] ;
-     fhir:ImplementationGuide.dependsOn.version [ fhir:value "7.5.0" ]
-  ], [
-     fhir:index 1 ;
      fhir:Element.id [ fhir:value "hl7ext" ] ;
      fhir:Element.extension [
        fhir:index 0 ;
@@ -73,7 +59,7 @@
      fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.uv.extensions.r4" ] ;
      fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
   ], [
-     fhir:index 2 ;
+     fhir:index 1 ;
      fhir:Element.id [ fhir:value "hl7_fhir_no_basis" ] ;
      fhir:ImplementationGuide.dependsOn.uri [
        fhir:value "http://fhir.org/packages/hl7.fhir.no.basis/ImplementationGuide/hl7.fhir.no.basis" ;
@@ -81,6 +67,15 @@
      ] ;
      fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.no.basis" ] ;
      fhir:ImplementationGuide.dependsOn.version [ fhir:value "2.2.2" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Element.id [ fhir:value "hl7_terminology_r4" ] ;
+     fhir:ImplementationGuide.dependsOn.uri [
+       fhir:value "http://terminology.hl7.org/ImplementationGuide/hl7.terminology" ;
+       fhir:link <http://terminology.hl7.org/ImplementationGuide/hl7.terminology>
+     ] ;
+     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.terminology.r4" ] ;
+     fhir:ImplementationGuide.dependsOn.version [ fhir:value "6.2.0" ]
   ] ;
   fhir:ImplementationGuide.definition [
      fhir:Element.extension [
@@ -393,45 +388,2090 @@
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
-         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/dnvimatis-observation-bloodsample> ;
-         fhir:Reference.reference [ fhir:value "StructureDefinition/dnvimatis-observation-bloodsample" ]
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-invalid-companion-as-boolean-encounter-1> ;
+         fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-invalid-companion-as-boolean-encounter-1" ]
        ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Blodprøve" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Profil for vanlige blodprøver" ] ;
-       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncounterinvalidcompanionasbooleanEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/admission-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/admission-encounter>
+       ]
      ], [
        fhir:index 1 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-invalid-note-type-as-string-encounter-1> ;
+         fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-invalid-note-type-as-string-encounter-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncounterinvalidnotetypeasstringEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/admission-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/admission-encounter>
+       ]
+     ], [
+       fhir:index 2 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-invalid-repeated-visit-description-encounter> ;
+         fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-invalid-repeated-visit-description-encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncounterinvalidrepeatedvisitdescriptionEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/admission-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/admission-encounter>
+       ]
+     ], [
+       fhir:index 3 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-invalid-visit-number-without-value-encounter> ;
+         fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-invalid-visit-number-without-value-encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncounterinvalidvisitnumberwithoutvalueEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/admission-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/admission-encounter>
+       ]
+     ], [
+       fhir:index 4 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-a01-admission-pilot-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-a01-admission-pilot-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalida01admissionpilotBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 5 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-admission-discharge-a03-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-admission-discharge-a03-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidadmissiondischargea03Bundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 6 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidadmissiontransfera02Bundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 7 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-admission-with-location-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-admission-with-location-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidadmissionwithlocationBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 8 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-valid-discharge-encounter-1> ;
+         fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-valid-discharge-encounter-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervaliddischargeEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/admission-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/admission-encounter>
+       ]
+     ], [
+       fhir:index 9 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-lifecare-occupancy-snapshot-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-lifecare-occupancy-snapshot-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidlifecareoccupancysnapshotBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 10 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-valid-preadmission-encounter-1> ;
+         fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-valid-preadmission-encounter-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidpreadmissionEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/admission-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/admission-encounter>
+       ]
+     ], [
+       fhir:index 11 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-same-patient-multiple-encounters-bundl> ;
+         fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-same-patient-multiple-encounters-bundl" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidsamepatientmultipleencountersBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 12 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-linkage-valid-patient-merge-a40-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/admission-linkage-valid-patient-merge-a40-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionLinkagevalidpatientmergea40Bundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 13 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/admission-location-invalid-external-id-without-value-location-1> ;
+         fhir:Reference.reference [ fhir:value "Location/admission-location-invalid-external-id-without-value-location-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionLocationinvalidexternalidwithoutvalueLocation1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/admission-location" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/admission-location>
+       ]
+     ], [
+       fhir:index 14 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-task-valid-cleaning-completed-location-task-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/admission-task-valid-cleaning-completed-location-task-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionTaskvalidcleaningcompletedlocationtaskBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 15 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-invalid-duplicate-visit-status-appointment-1> ;
+         fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-invalid-duplicate-visit-status-appointment-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentinvalidduplicatevisitstatusAppointment1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment>
+       ]
+     ], [
+       fhir:index 16 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-invalid-external-id-without-value-appointmen> ;
+         fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-invalid-external-id-without-value-appointmen" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentinvalidexternalidwithoutvalueAppointment1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment>
+       ]
+     ], [
+       fhir:index 17 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-invalid-filler-id-without-value-appointment> ;
+         fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-invalid-filler-id-without-value-appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentinvalidfilleridwithoutvalueAppointment1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment>
+       ]
+     ], [
+       fhir:index 18 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-valid-appointment-only-with-visit-status-app> ;
+         fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-valid-appointment-only-with-visit-status-app" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentvalidappointmentonlywithvisitstatusAppointment1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment>
+       ]
+     ], [
+       fhir:index 19 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-appointment-valid-booking-with-service-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/checkin-appointment-valid-booking-with-service-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentvalidbookingwithserviceBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 20 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-valid-cancellation-status-only-appointment-1> ;
+         fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-valid-cancellation-status-only-appointment-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentvalidcancellationstatusonlyAppointment1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment>
+       ]
+     ], [
+       fhir:index 21 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-valid-identifier-variants-appointment-1> ;
+         fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-valid-identifier-variants-appointment-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentvalididentifiervariantsAppointment1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment>
+       ]
+     ], [
+       fhir:index 22 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1> ;
+         fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncounterinvalidduplicatevisitstatusEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter>
+       ]
+     ], [
+       fhir:index 23 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-encounter-inpatient-class-encounter-1> ;
+         fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-invalid-encounter-inpatient-class-encounter-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncounterinvalidencounterinpatientclassEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter>
+       ]
+     ], [
+       fhir:index 24 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-encounter-missing-subject-encounter-1> ;
+         fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-invalid-encounter-missing-subject-encounter-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncounterinvalidencountermissingsubjectEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter>
+       ]
+     ], [
+       fhir:index 25 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en> ;
+         fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncounterinvalidencounterunknownvisitstatuscodeEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter>
+       ]
+     ], [
+       fhir:index 26 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-encounter-visit-status-wrong-type-enco> ;
+         fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-invalid-encounter-visit-status-wrong-type-enco" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncounterinvalidencountervisitstatuswrongtypeEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter>
+       ]
+     ], [
+       fhir:index 27 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidcurrentstatuscodecasesBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 28 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-encounter-linked-appointment-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/checkin-encounter-valid-encounter-linked-appointment-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidencounterlinkedappointmentBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 29 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-encounter-only-with-patient-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/checkin-encounter-valid-encounter-only-with-patient-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidencounteronlywithpatientBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 30 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-encounter-with-context-resources-bundle> ;
+         fhir:Reference.reference [ fhir:value "Bundle/checkin-encounter-valid-encounter-with-context-resources-bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidencounterwithcontextresourcesBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 31 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-valid-encounter-with-referenced-patient-encoun> ;
+         fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-valid-encounter-with-referenced-patient-encoun" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidencounterwithreferencedpatientEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter>
+       ]
+     ], [
+       fhir:index 32 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-valid-waiting-between-care-activities-encounte> ;
+         fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-valid-waiting-between-care-activities-encounte" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidwaitingbetweencareactivitiesEncounter1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter>
+       ]
+     ], [
+       fhir:index 33 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/checkin-location-invalid-external-id-without-value-location-1> ;
+         fhir:Reference.reference [ fhir:value "Location/checkin-location-invalid-external-id-without-value-location-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInLocationinvalidexternalidwithoutvalueLocation1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-location" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-location>
+       ]
+     ], [
+       fhir:index 34 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/checkin-location-invalid-point-of-care-without-value-location-1> ;
+         fhir:Reference.reference [ fhir:value "Location/checkin-location-invalid-point-of-care-without-value-location-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInLocationinvalidpointofcarewithoutvalueLocation1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-location" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-location>
+       ]
+     ], [
+       fhir:index 35 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/checkin-location-valid-clinic-location-1> ;
+         fhir:Reference.reference [ fhir:value "Location/checkin-location-valid-clinic-location-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInLocationvalidclinicLocation1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Synthetic outpatient clinic" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-location" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-location>
+       ]
+     ], [
+       fhir:index 36 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ServiceRequest" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1> ;
+         fhir:Reference.reference [ fhir:value "ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInServiceRequestvalidscheduledserviceServiceRequest1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request>
+       ]
+     ], [
+       fhir:index 37 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "AllergyIntolerance" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al> ;
+         fhir:Reference.reference [ fhir:value "AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalAllergyIntoleranceinvalidfragmentidwithoutvalueAllergyIntolerance1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance>
+       ]
+     ], [
+       fhir:index 38 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "AllergyIntolerance" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole> ;
+         fhir:Reference.reference [ fhir:value "AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalAllergyIntolerancevalidadversereactionAllergyIntolerance1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance>
+       ]
+     ], [
+       fhir:index 39 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Communication" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Communication/clinical-communication-valid-lab-information-communication-1> ;
+         fhir:Reference.reference [ fhir:value "Communication/clinical-communication-valid-lab-information-communication-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalCommunicationvalidlabinformationCommunication1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-communication" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-communication>
+       ]
+     ], [
+       fhir:index 40 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-conditionhealthy-valid-patient-context-condition-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/clinical-conditionhealthy-valid-patient-context-condition-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditionHealthyvalidpatientcontextCondition1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Condition-Healthy" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Condition-Healthy>
+       ]
+     ], [
+       fhir:index 41 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-audit-id-as-integer-condition-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/clinical-condition-invalid-audit-id-as-integer-condition-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditioninvalidauditidasintegerCondition1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-condition" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-condition>
+       ]
+     ], [
+       fhir:index 42 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-audit-name-as-string-condition-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/clinical-condition-invalid-audit-name-as-string-condition-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditioninvalidauditnameasstringCondition1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-condition" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-condition>
+       ]
+     ], [
+       fhir:index 43 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-audit-time-as-string-condition-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/clinical-condition-invalid-audit-time-as-string-condition-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditioninvalidaudittimeasstringCondition1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-condition" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-condition>
+       ]
+     ], [
+       fhir:index 44 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-critical-info-id-without-value-condit> ;
+         fhir:Reference.reference [ fhir:value "Condition/clinical-condition-invalid-critical-info-id-without-value-condit" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditioninvalidcriticalinfoidwithoutvalueCondition1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-condition" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-condition>
+       ]
+     ], [
+       fhir:index 45 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-warning-as-string-condition-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/clinical-condition-invalid-warning-as-string-condition-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditioninvalidwarningasstringCondition1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-condition" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-condition>
+       ]
+     ], [
+       fhir:index 46 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-valid-critical-information-condition-1> ;
+         fhir:Reference.reference [ fhir:value "Condition/clinical-condition-valid-critical-information-condition-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditionvalidcriticalinformationCondition1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-condition" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-condition>
+       ]
+     ], [
+       fhir:index 47 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/clinical-condition-valid-single-patient-resource-collection-bund> ;
+         fhir:Reference.reference [ fhir:value "Bundle/clinical-condition-valid-single-patient-resource-collection-bund" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditionvalidsinglepatientresourcecollectionBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 48 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Contract" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Contract/clinical-contract-invalid-critical-info-id-without-value-contrac> ;
+         fhir:Reference.reference [ fhir:value "Contract/clinical-contract-invalid-critical-info-id-without-value-contrac" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalContractinvalidcriticalinfoidwithoutvalueContract1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-contract" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-contract>
+       ]
+     ], [
+       fhir:index 49 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Contract" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Contract/clinical-contract-valid-advance-directive-contract-1> ;
+         fhir:Reference.reference [ fhir:value "Contract/clinical-contract-valid-advance-directive-contract-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalContractvalidadvancedirectiveContract1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-contract" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-contract>
+       ]
+     ], [
+       fhir:index 50 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/clinical-device-invalid-critical-info-id-without-value-device-1> ;
+         fhir:Reference.reference [ fhir:value "Device/clinical-device-invalid-critical-info-id-without-value-device-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalDeviceinvalidcriticalinfoidwithoutvalueDevice1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-device" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-device>
+       ]
+     ], [
+       fhir:index 51 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/clinical-device-invalid-responsible-as-string-device-1> ;
+         fhir:Reference.reference [ fhir:value "Device/clinical-device-invalid-responsible-as-string-device-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalDeviceinvalidresponsibleasstringDevice1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-device" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-device>
+       ]
+     ], [
+       fhir:index 52 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/clinical-device-valid-implant-device-1> ;
+         fhir:Reference.reference [ fhir:value "Device/clinical-device-valid-implant-device-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalDevicevalidimplantDevice1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-device" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-device>
+       ]
+     ], [
+       fhir:index 53 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-invalid-external-id-without-value-observati> ;
+         fhir:Reference.reference [ fhir:value "Observation/clinical-observation-invalid-external-id-without-value-observati" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalObservationinvalidexternalidwithoutvalueObservation1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-observation" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-observation>
+       ]
+     ], [
+       fhir:index 54 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-valid-no-data-placeholder-observation-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/clinical-observation-valid-no-data-placeholder-observation-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalObservationvalidnodataplaceholderObservation1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-observation" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-observation>
+       ]
+     ], [
+       fhir:index 55 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-valid-score-with-components-observation-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/clinical-observation-valid-score-with-components-observation-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalObservationvalidscorewithcomponentsObservation1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-observation" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-observation>
+       ]
+     ], [
+       fhir:index 56 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-valid-text-result-observation-1> ;
+         fhir:Reference.reference [ fhir:value "Observation/clinical-observation-valid-text-result-observation-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalObservationvalidtextresultObservation1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-observation" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-observation>
+       ]
+     ], [
+       fhir:index 57 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1> ;
+         fhir:Reference.reference [ fhir:value "Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalProcedureinvalidseverityasbooleanProcedure1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure>
+       ]
+     ], [
+       fhir:index 58 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Procedure/clinical-procedure-valid-treatment-procedure-1> ;
+         fhir:Reference.reference [ fhir:value "Procedure/clinical-procedure-valid-treatment-procedure-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalProcedurevalidtreatmentProcedure1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure>
+       ]
+     ], [
+       fhir:index 59 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/dnvimatis-patient> ;
-         fhir:Reference.reference [ fhir:value "StructureDefinition/dnvimatis-patient" ]
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/admission-encounter> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/admission-encounter" ]
        ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Pasient" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Informasjon om pasienten, basert på no-basis." ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Admission Encounter profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Encounter profile. Its portable constraints are defined by the rules below." ] ;
        fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
      ], [
-       fhir:index 2 ;
+       fhir:index 60 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/admission-location> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/admission-location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Admission Location profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Location profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 61 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-appointment> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/checkin-appointment" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Appointment profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Appointment profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 62 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-encounter> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/checkin-encounter" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Encounter profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Encounter profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 63 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-location> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/checkin-location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Location profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Location profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 64 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-service-request> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/checkin-service-request" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Service Request profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 ServiceRequest profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 65 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "CodeSystem" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/CodeSystem/checkin-visit-status> ;
+         fhir:Reference.reference [ fhir:value "CodeSystem/checkin-visit-status" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Visit Status code system" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Defines the DNV Imatis workflow codes used by this FHIR guide." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 66 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-visit-status> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/checkin-visit-status" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Visit Status extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 67 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "ValueSet" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/ValueSet/checkin-visit-status> ;
+         fhir:Reference.reference [ fhir:value "ValueSet/checkin-visit-status" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Visit Status value set" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Includes the codes defined by the associated DNV Imatis code system." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 68 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-allergy-intolerance> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-allergy-intolerance" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Allergy Intolerance profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 AllergyIntolerance profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 69 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-communication> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-communication" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Communication profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Communication profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 70 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-condition> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-condition" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Condition profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Condition profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 71 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-contract> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-contract" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Contract profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Contract profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 72 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-device> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Device profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Device profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 73 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-observation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-observation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Observation profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Observation profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 74 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-procedure> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-procedure" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Procedure profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Procedure profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 75 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-AlarmPriority> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/communication-AlarmPriority" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication Alarm Priority extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 76 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-AlarmValue> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/communication-AlarmValue" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication Alarm Value extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 77 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmCode> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/communication-ExternalAlarmCode" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication External Alarm Code extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 78 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmCodeText> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/communication-ExternalAlarmCodeText" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication External Alarm Code Text extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 79 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmText> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/communication-ExternalAlarmText" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication External Alarm Text extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 80 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-InternalAlarmCode> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/communication-InternalAlarmCode" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication Internal Alarm Code extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 81 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-InternalAlarmText> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/communication-InternalAlarmText" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication Internal Alarm Text extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 82 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/Condition-Healthy> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/Condition-Healthy" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Condition Healthy profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Condition profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 83 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-DefaultLocationItemId> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/device-DefaultLocationItemId" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device Default Location Item Id extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 84 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-ExternalId> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/device-ExternalId" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device External Id extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 85 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalLocation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/device-LogicalLocation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device Logical Location extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 86 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalLocationPrevious> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/device-LogicalLocationPrevious" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device Logical Location Previous extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 87 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalZoneLocation> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/device-LogicalZoneLocation" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device Logical Zone Location extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 88 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalZoneLocationPrevious> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/device-LogicalZoneLocationPrevious" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device Logical Zone Location Previous extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 89 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-intensiveCareTransferPlanned> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/encounter-intensiveCareTransferPlanned" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Encounter Intensive Care Transfer Planned extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 90 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-note> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/encounter-note" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Encounter Note extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 91 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-requiresCompanion> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/encounter-requiresCompanion" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Encounter Requires Companion extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 92 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-visitdescription> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/encounter-visitdescription" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Encounter Visitdescription extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 93 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-housekeepingtasktype> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/location-housekeepingtasktype" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Location Housekeepingtasktype extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 94 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-itemExternalId> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/location-itemExternalId" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Location Item External Id extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 95 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-Source> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/location-Source" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Location Source extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 96 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-source-lowercase> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/location-source-lowercase" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Location Source Lowercase extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 97 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/media-CommunicationExternalId> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/media-CommunicationExternalId" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Media Communication External Id extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 98 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/media-VisualizationId> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/media-VisualizationId" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Media Visualization Id extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 99 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-communication> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/nursecall-communication" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Nurse Call Communication profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Communication profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 100 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-device> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/nursecall-device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Nurse Call Device profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Device profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 101 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-location> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/nursecall-location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Nurse Call Location profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Location profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 102 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-media> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/nursecall-media" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Nurse Call Media profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Media profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 103 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/origin> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/origin" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Origin extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 104 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/patient-identity> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/patient-identity" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Patient Identity profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Patient profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 105 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/patient-note> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/patient-note" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Patient Note extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 106 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-CategoryName> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/task-CategoryName" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Task Category Name extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 107 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-ExternalStatus> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/task-ExternalStatus" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Task External Status extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 108 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-InfectionStatus> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/task-InfectionStatus" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Task Infection Status extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 109 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/Task> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Task profile" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 Task profile. Its portable constraints are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 110 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-TypeName> ;
+         fhir:Reference.reference [ fhir:value "StructureDefinition/task-TypeName" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Task Type Name extension" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below." ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "false"^^xsd:boolean ]
+     ], [
+       fhir:index 111 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Communication" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Communication/nursecall-communication-invalid-alarm-priority-wrong-type-commun> ;
+         fhir:Reference.reference [ fhir:value "Communication/nursecall-communication-invalid-alarm-priority-wrong-type-commun" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallCommunicationinvalidalarmprioritywrongtypeCommunication1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication>
+       ]
+     ], [
+       fhir:index 112 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Communication" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Communication/nursecall-communication-invalid-external-code-wrong-type-communi> ;
+         fhir:Reference.reference [ fhir:value "Communication/nursecall-communication-invalid-external-code-wrong-type-communi" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallCommunicationinvalidexternalcodewrongtypeCommunication1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication>
+       ]
+     ], [
+       fhir:index 113 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-communication-valid-alert-with-media-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/nursecall-communication-valid-alert-with-media-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallCommunicationvalidalertwithmediaBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 114 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Communication" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Communication/nursecall-communication-valid-api-search-readback-communication> ;
+         fhir:Reference.reference [ fhir:value "Communication/nursecall-communication-valid-api-search-readback-communication" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallCommunicationvalidapisearchreadbackCommunication1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication>
+       ]
+     ], [
+       fhir:index 115 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/nursecall-device-invalid-duplicate-default-location-device-1> ;
+         fhir:Reference.reference [ fhir:value "Device/nursecall-device-invalid-duplicate-default-location-device-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallDeviceinvalidduplicatedefaultlocationDevice1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-device" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-device>
+       ]
+     ], [
+       fhir:index 116 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/nursecall-device-invalid-logical-location-wrong-type-device-1> ;
+         fhir:Reference.reference [ fhir:value "Device/nursecall-device-invalid-logical-location-wrong-type-device-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallDeviceinvalidlogicallocationwrongtypeDevice1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-device" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-device>
+       ]
+     ], [
+       fhir:index 117 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Device" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/nursecall-device-valid-centrak-sync-device-1> ;
+         fhir:Reference.reference [ fhir:value "Device/nursecall-device-valid-centrak-sync-device-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallDevicevalidcentraksyncDevice1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-device" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-device>
+       ]
+     ], [
+       fhir:index 118 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallDevicevalidmoveandzonechangesBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 119 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/nursecall-location-invalid-external-id-without-value-location-1> ;
+         fhir:Reference.reference [ fhir:value "Location/nursecall-location-invalid-external-id-without-value-location-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallLocationinvalidexternalidwithoutvalueLocation1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-location" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-location>
+       ]
+     ], [
+       fhir:index 120 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Location" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/nursecall-location-valid-api-location-location-1> ;
+         fhir:Reference.reference [ fhir:value "Location/nursecall-location-valid-api-location-location-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallLocationvalidapilocationLocation1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Synthetic physical position" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-location" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-location>
+       ]
+     ], [
+       fhir:index 121 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Media" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Media/nursecall-media-invalid-visualization-id-wrong-type-media-1> ;
+         fhir:Reference.reference [ fhir:value "Media/nursecall-media-invalid-visualization-id-wrong-type-media-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallMediainvalidvisualizationidwrongtypeMedia1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-media" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-media>
+       ]
+     ], [
+       fhir:index 122 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Bundle" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-media-valid-api-image-bundle-bundle-1> ;
+         fhir:Reference.reference [ fhir:value "Bundle/nursecall-media-valid-api-image-bundle-bundle-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallMediavalidapiimagebundleBundle1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleBoolean [ fhir:value "true"^^xsd:boolean ]
+     ], [
+       fhir:index 123 ;
        fhir:Element.extension [
          fhir:index 0 ;
          fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
          fhir:Extension.valueString [ fhir:value "Patient" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/Pasient-1> ;
-         fhir:Reference.reference [ fhir:value "Patient/Pasient-1" ]
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-invalid-mrnumber-without-value-patient-1> ;
+         fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-invalid-mrnumber-without-value-patient-1" ]
        ] ;
-       fhir:ImplementationGuide.definition.resource.name [ fhir:value "Pasient-1" ] ;
-       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Eksempel på norsk pasient med fødselsnummer, navn og kontaktinformasjon" ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientinvalidmrnumberwithoutvaluePatient1" ] ;
        fhir:ImplementationGuide.definition.resource.exampleCanonical [
-         fhir:value "http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/dnvimatis-patient" ;
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/dnvimatis-patient>
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/patient-identity" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/patient-identity>
+       ]
+     ], [
+       fhir:index 124 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-invalid-national-identity-without-value> ;
+         fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-invalid-national-identity-without-value" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientinvalidnationalidentitywithoutvaluePatient1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/patient-identity" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/patient-identity>
+       ]
+     ], [
+       fhir:index 125 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-invalid-repeated-note-comment-patient-1> ;
+         fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-invalid-repeated-note-comment-patient-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientinvalidrepeatednotecommentPatient1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/patient-identity" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/patient-identity>
+       ]
+     ], [
+       fhir:index 126 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-invalid-temporary-identity-without-value> ;
+         fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-invalid-temporary-identity-without-value" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientinvalidtemporaryidentitywithoutvaluePatient1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/patient-identity" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/patient-identity>
+       ]
+     ], [
+       fhir:index 127 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-valid-critical-info-trigger-identifiers> ;
+         fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-valid-critical-info-trigger-identifiers" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientvalidcriticalinfotriggeridentifiersPatient1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/patient-identity" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/patient-identity>
+       ]
+     ], [
+       fhir:index 128 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Patient" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-valid-patient-notes-patient-1> ;
+         fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-valid-patient-notes-patient-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientvalidpatientnotesPatient1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/patient-identity" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/patient-identity>
+       ]
+     ], [
+       fhir:index 129 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-duplicate-category-name-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-invalid-duplicate-category-name-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskinvalidduplicatecategorynameTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+       ]
+     ], [
+       fhir:index 130 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-identifier-without-value-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-invalid-identifier-without-value-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskinvalididentifierwithoutvalueTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+       ]
+     ], [
+       fhir:index 131 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-wrong-extension-type-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-invalid-wrong-extension-type-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskinvalidwrongextensiontypeTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+       ]
+     ], [
+       fhir:index 132 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-wrong-input-type-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-invalid-wrong-input-type-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskinvalidwronginputtypeTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+       ]
+     ], [
+       fhir:index 133 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-wrong-type-name-value-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-invalid-wrong-type-name-value-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskinvalidwrongtypenamevalueTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+       ]
+     ], [
+       fhir:index 134 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-complete-existing-task-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-complete-existing-task-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidcompleteexistingtaskTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+       ]
+     ], [
+       fhir:index 135 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-create-with-location-type-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-create-with-location-type-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidcreatewithlocationtypeTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Synthetic housekeeping task using Location fallback" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+       ]
+     ], [
+       fhir:index 136 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-create-with-type-name-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-create-with-type-name-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidcreatewithtypenameTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Synthetic housekeeping task" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+       ]
+     ], [
+       fhir:index 137 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-minimal-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-minimal-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidminimalTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+       ]
+     ], [
+       fhir:index 138 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-readback-with-all-inputs-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-readback-with-all-inputs-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidreadbackwithallinputsTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.description [ fhir:value "Synthetic patient transport task" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+       ]
+     ], [
+       fhir:index 139 ;
+       fhir:Element.extension [
+         fhir:index 0 ;
+         fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/resource-information" ] ;
+         fhir:Extension.valueString [ fhir:value "Task" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.reference [
+         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-with-observed-extensions-task-1> ;
+         fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-with-observed-extensions-task-1" ]
+       ] ;
+       fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidwithobservedextensionsTask1" ] ;
+       fhir:ImplementationGuide.definition.resource.exampleCanonical [
+         fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
        ]
      ] ;
      fhir:ImplementationGuide.definition.page [
@@ -442,6 +2482,26 @@
          fhir:index 0 ;
          fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "index.html" ] ;
          fhir:ImplementationGuide.definition.page.title [ fhir:value "Home" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 1 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "examples.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Examples" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 2 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "migration.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Migration" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 3 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "profiles.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Profiles" ] ;
+         fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
+       ], [
+         fhir:index 4 ;
+         fhir:ImplementationGuide.definition.page.nameUrl [ fhir:value "validation.html" ] ;
+         fhir:ImplementationGuide.definition.page.title [ fhir:value "Validation" ] ;
          fhir:ImplementationGuide.definition.page.generation [ fhir:value "markdown" ]
        ]
      ] ;

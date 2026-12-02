@@ -1,0 +1,46 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en> a fhir:Encounter ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-invalid-encounter-unknown-visit-status-code-en"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-invalid-encounter-unknown-visit-status-code-en</b></p><a name=\"checkin-encounter-invalid-encounter-unknown-visit-status-code-en\"> </a><a name=\"hccheckin-encounter-invalid-encounter-unknown-visit-status-code-en\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-called-in\">DNV Imatis Check-in Visit Status code system: called-in</a> (called-in)</p><p><b>status</b>: Arrived</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&amp;canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa\">Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa</a></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status" ] ;
+     fhir:Extension.valueCoding [
+       fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status" ] ;
+       fhir:Coding.code [ fhir:value "called-in" ]
+     ]
+  ] ;
+  fhir:Encounter.status [ fhir:value "arrived"] ;
+  fhir:Encounter.class [
+     fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+     fhir:Coding.code [ fhir:value "AMB" ]
+  ] ;
+  fhir:Encounter.subject [
+     fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa> ;
+     fhir:Reference.reference [ fhir:value "Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,133 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-readback-with-all-inputs-task-1> a fhir:Task ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "tasks-task-valid-readback-with-all-inputs-task-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Task tasks-task-valid-readback-with-all-inputs-task-1</b></p><a name=\"tasks-task-valid-readback-with-all-inputs-task-1\"> </a><a name=\"hctasks-task-valid-readback-with-all-inputs-task-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-Task.html\">DNV Imatis Task profile</a></p></div><p><b>identifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/task-taskid</code>/EXAMPLE-001</p><p><b>status</b>: In Progress</p><p><b>intent</b>: order</p><p><b>priority</b>: ASAP</p><p><b>code</b>: <span title=\"Codes:{http://hl7.org/fhir/CodeSystem/task-code fulfill}\">Fulfill</span></p><p><b>description</b>: Synthetic patient transport task</p><p><b>for</b>: Identifier: <code>http://dnvimatis.com/fhir/CodeSystem/patient-mrnumber</code>/EXAMPLE-002</p><p><b>authoredOn</b>: 2026-10-22 08:00:00+0200</p><p><b>lastModified</b>: 2026-10-22 09:00:00+0200</p><p><b>requester</b>: <a href=\"https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&amp;canonical=http://fhir.org/packages/hl7.fhir.no.basis/CodeSystem/tasks-task-valid-readback-with-all-inputs-codesystem\">SyntheticTaskProducer</a></p><p><b>location</b>: Identifier: <code>http://dnvimatis.com/fhir/CodeSystem/location-itemnodeid</code>/EXAMPLE-003</p><p><b>reasonCode</b>: <span title=\"Codes:{http://dnvimatis.com/fhir/CodeSystem/task-tasktypeid 12}\">12</span></p><blockquote><p><b>input</b></p><p><b>type</b>: <span title=\"Codes:{http://dnvimatis.com/fhir/CodeSystem/task-locationitemnodeid 34}\">34</span></p><p><b>value</b>: 34</p></blockquote><blockquote><p><b>input</b></p><p><b>type</b>: <span title=\"Codes:{http://dnvimatis.com/fhir/CodeSystem/task-categoryid 56}\">56</span></p><p><b>value</b>: 56</p></blockquote><blockquote><p><b>input</b></p><p><b>type</b>: <span title=\"Codes:{http://dnvimatis.com/fhir/CodeSystem/task-subcategoryid 78}\">78</span></p><p><b>value</b>: 78</p></blockquote><blockquote><p><b>input</b></p><p><b>type</b>: <span title=\"Codes:{http://dnvimatis.com/fhir/CodeSystem/task-tolocationitemnodeid 90}\">90</span></p><p><b>value</b>: 90</p></blockquote><blockquote><p><b>input</b></p><p><b>type</b>: <span title=\"Codes:{http://dnvimatis.com/fhir/CodeSystem/task-isInfection True}\">True</span></p><p><b>value</b>: true</p></blockquote><blockquote><p><b>input</b></p><p><b>type</b>: <span title=\"Codes:{http://dnvimatis.com/fhir/CodeSystem/task-infectionStatus Contact}\">Contact</span></p><p><b>value</b>: Contact</p></blockquote></div>"
+  ] ;
+  fhir:Task.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/task-taskid" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ] ;
+  fhir:Task.status [ fhir:value "in-progress"] ;
+  fhir:Task.intent [ fhir:value "order"] ;
+  fhir:Task.priority [ fhir:value "asap"] ;
+  fhir:Task.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://hl7.org/fhir/CodeSystem/task-code" ] ;
+       fhir:Coding.code [ fhir:value "fulfill" ]
+     ] ;
+     fhir:CodeableConcept.text [ fhir:value "Fulfill" ]
+  ] ;
+  fhir:Task.description [ fhir:value "Synthetic patient transport task"] ;
+  fhir:Task.for [
+     fhir:Reference.identifier [
+       fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/patient-mrnumber" ] ;
+       fhir:Identifier.value [ fhir:value "EXAMPLE-002" ]
+     ]
+  ] ;
+  fhir:Task.authoredOn [ fhir:value "2026-10-22T08:00:00.000+02:00"^^xsd:dateTime] ;
+  fhir:Task.lastModified [ fhir:value "2026-10-22T09:00:00.000+02:00"^^xsd:dateTime] ;
+  fhir:Task.requester [
+     fhir:link <http://fhir.dnvimatis.com/fhir/ig/CodeSystem/tasks-task-valid-readback-with-all-inputs-codesystem> ;
+     fhir:Reference.reference [ fhir:value "CodeSystem/tasks-task-valid-readback-with-all-inputs-codesystem" ] ;
+     fhir:Reference.display [ fhir:value "SyntheticTaskProducer" ]
+  ] ;
+  fhir:Task.location [
+     fhir:Reference.identifier [
+       fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/location-itemnodeid" ] ;
+       fhir:Identifier.value [ fhir:value "EXAMPLE-003" ]
+     ]
+  ] ;
+  fhir:Task.reasonCode [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/task-tasktypeid" ] ;
+       fhir:Coding.code [ fhir:value "12" ]
+     ]
+  ] ;
+  fhir:Task.input [
+     fhir:index 0 ;
+     fhir:Task.input.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/task-locationitemnodeid" ] ;
+         fhir:Coding.code [ fhir:value "34" ]
+       ]
+     ] ;
+     fhir:Task.input.valueDecimal [ fhir:value "34"^^xsd:decimal ]
+  ], [
+     fhir:index 1 ;
+     fhir:Task.input.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/task-categoryid" ] ;
+         fhir:Coding.code [ fhir:value "56" ]
+       ]
+     ] ;
+     fhir:Task.input.valueDecimal [ fhir:value "56"^^xsd:decimal ]
+  ], [
+     fhir:index 2 ;
+     fhir:Task.input.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/task-subcategoryid" ] ;
+         fhir:Coding.code [ fhir:value "78" ]
+       ]
+     ] ;
+     fhir:Task.input.valueDecimal [ fhir:value "78"^^xsd:decimal ]
+  ], [
+     fhir:index 3 ;
+     fhir:Task.input.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/task-tolocationitemnodeid" ] ;
+         fhir:Coding.code [ fhir:value "90" ]
+       ]
+     ] ;
+     fhir:Task.input.valueDecimal [ fhir:value "90"^^xsd:decimal ]
+  ], [
+     fhir:index 4 ;
+     fhir:Task.input.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/task-isInfection" ] ;
+         fhir:Coding.code [ fhir:value "True" ]
+       ]
+     ] ;
+     fhir:Task.input.valueBoolean [ fhir:value "true"^^xsd:boolean ]
+  ], [
+     fhir:index 5 ;
+     fhir:Task.input.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/task-infectionStatus" ] ;
+         fhir:Coding.code [ fhir:value "Contact" ]
+       ]
+     ] ;
+     fhir:Task.input.valueString [ fhir:value "Contact" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-readback-with-all-inputs-task-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

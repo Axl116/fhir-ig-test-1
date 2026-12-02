@@ -1,0 +1,198 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Bundle/clinical-condition-valid-single-patient-resource-collection-bund> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "clinical-condition-valid-single-patient-resource-collection-bund"] ;
+  fhir:Bundle.type [ fhir:value "collection"] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:be7bfa67-03ab-59ab-b471-3bb744970b03" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:be7bfa67-03ab-59ab-b471-3bb744970b03>
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:2e489172-f143-54bb-ad36-0a8b8c3a0e65" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:2e489172-f143-54bb-ad36-0a8b8c3a0e65>
+  ], [
+     fhir:index 2 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:c8bbf47b-40b2-5a17-81cf-316a0b55c169" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:c8bbf47b-40b2-5a17-81cf-316a0b55c169>
+  ], [
+     fhir:index 3 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:175d9009-ee0b-5920-a138-c183aba9a435" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:175d9009-ee0b-5920-a138-c183aba9a435>
+  ], [
+     fhir:index 4 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:aebb7ca7-9a5c-5b6c-b8e3-ed150b6dd7e3" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:aebb7ca7-9a5c-5b6c-b8e3-ed150b6dd7e3>
+  ], [
+     fhir:index 5 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:fc739262-8841-5e53-9c16-52e29e43817e" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:fc739262-8841-5e53-9c16-52e29e43817e>
+  ], [
+     fhir:index 6 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:81672686-b3df-5b3c-b831-532799fa2ea2" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:81672686-b3df-5b3c-b831-532799fa2ea2>
+  ] .
+
+<urn:uuid:be7bfa67-03ab-59ab-b471-3bb744970b03> a fhir:Patient ;
+  fhir:Resource.id [ fhir:value "clinical-condition-valid-single-patient-resource-collection-pati"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/patient-identity" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/patient-identity>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_clinical-condition-valid-single-patient-resource-collection-pati\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Patient clinical-condition-valid-single-patient-resource-collection-pati</b></p><a name=\"clinical-condition-valid-single-patient-resource-collection-pati\"> </a><a name=\"hcclinical-condition-valid-single-patient-resource-collection-pati\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-patient-identity.html\">DNV Imatis Patient Identity profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.1#Foedselsnummer#EXAMPLE-001)</p><hr/></div>"
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:oid:2.16.578.1.12.4.1.4.1" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ] .
+
+<urn:uuid:2e489172-f143-54bb-ad36-0a8b8c3a0e65> a fhir:Condition ;
+  fhir:Resource.id [ fhir:value "clinical-condition-valid-single-patient-resource-collection-cond"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-condition" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-condition>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Condition_clinical-condition-valid-single-patient-resource-collection-cond\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Condition clinical-condition-valid-single-patient-resource-collection-cond</b></p><a name=\"clinical-condition-valid-single-patient-resource-collection-cond\"> </a><a name=\"hcclinical-condition-valid-single-patient-resource-collection-cond\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-condition.html\">DNV Imatis Clinical Condition profile</a></p></div><p><b>code</b>: <span title=\"Codes:\">Synthetic critical-information record</span></p><p><b>subject</b>: <a href=\"Bundle-clinical-condition-valid-single-patient-resource-collection-bund.html#urn-uuid-be7bfa67-03ab-59ab-b471-3bb744970b03\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.1#Foedselsnummer#EXAMPLE-001)</a></p></div>"
+  ] ;
+  fhir:Condition.code [
+     fhir:CodeableConcept.text [ fhir:value "Synthetic critical-information record" ]
+  ] ;
+  fhir:Condition.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:be7bfa67-03ab-59ab-b471-3bb744970b03" ]
+  ] .
+
+<urn:uuid:c8bbf47b-40b2-5a17-81cf-316a0b55c169> a fhir:AllergyIntolerance ;
+  fhir:Resource.id [ fhir:value "clinical-condition-valid-single-patient-resource-collection-alle"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"AllergyIntolerance_clinical-condition-valid-single-patient-resource-collection-alle\"> </a><p class=\"res-header-id\"><b>Generated Narrative: AllergyIntolerance clinical-condition-valid-single-patient-resource-collection-alle</b></p><a name=\"clinical-condition-valid-single-patient-resource-collection-alle\"> </a><a name=\"hcclinical-condition-valid-single-patient-resource-collection-alle\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-allergy-intolerance.html\">DNV Imatis Clinical Allergy Intolerance profile</a></p></div><p><b>clinicalStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical active}\">Active</span></p><p><b>code</b>: <span title=\"Codes:\">Synthetic allergy</span></p><p><b>patient</b>: <a href=\"Bundle-clinical-condition-valid-single-patient-resource-collection-bund.html#urn-uuid-be7bfa67-03ab-59ab-b471-3bb744970b03\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.1#Foedselsnummer#EXAMPLE-001)</a></p></div>"
+  ] ;
+  fhir:AllergyIntolerance.clinicalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical" ] ;
+       fhir:Coding.code [ fhir:value "active" ]
+     ]
+  ] ;
+  fhir:AllergyIntolerance.code [
+     fhir:CodeableConcept.text [ fhir:value "Synthetic allergy" ]
+  ] ;
+  fhir:AllergyIntolerance.patient [
+     fhir:Reference.reference [ fhir:value "urn:uuid:be7bfa67-03ab-59ab-b471-3bb744970b03" ]
+  ] .
+
+<urn:uuid:175d9009-ee0b-5920-a138-c183aba9a435> a fhir:Device ;
+  fhir:Resource.id [ fhir:value "clinical-condition-valid-single-patient-resource-collection-devi"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-device" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-device>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Device_clinical-condition-valid-single-patient-resource-collection-devi\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Device clinical-condition-valid-single-patient-resource-collection-devi</b></p><a name=\"clinical-condition-valid-single-patient-resource-collection-devi\"> </a><a name=\"hcclinical-condition-valid-single-patient-resource-collection-devi\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-device.html\">DNV Imatis Clinical Device profile</a></p></div><p><b>type</b>: <span title=\"Codes:\">Synthetic implant</span></p><p><b>patient</b>: <a href=\"Bundle-clinical-condition-valid-single-patient-resource-collection-bund.html#urn-uuid-be7bfa67-03ab-59ab-b471-3bb744970b03\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.1#Foedselsnummer#EXAMPLE-001)</a></p></div>"
+  ] ;
+  fhir:Device.type [
+     fhir:CodeableConcept.text [ fhir:value "Synthetic implant" ]
+  ] ;
+  fhir:Device.patient [
+     fhir:Reference.reference [ fhir:value "urn:uuid:be7bfa67-03ab-59ab-b471-3bb744970b03" ]
+  ] .
+
+<urn:uuid:aebb7ca7-9a5c-5b6c-b8e3-ed150b6dd7e3> a fhir:Communication ;
+  fhir:Resource.id [ fhir:value "clinical-condition-valid-single-patient-resource-collection-comm"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-communication" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-communication>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Communication_clinical-condition-valid-single-patient-resource-collection-comm\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Communication clinical-condition-valid-single-patient-resource-collection-comm</b></p><a name=\"clinical-condition-valid-single-patient-resource-collection-comm\"> </a><a name=\"hcclinical-condition-valid-single-patient-resource-collection-comm\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-communication.html\">DNV Imatis Clinical Communication profile</a></p></div><p><b>status</b>: Completed</p><p><b>subject</b>: <a href=\"Bundle-clinical-condition-valid-single-patient-resource-collection-bund.html#urn-uuid-be7bfa67-03ab-59ab-b471-3bb744970b03\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.1#Foedselsnummer#EXAMPLE-001)</a></p><h3>Payloads</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Content[x]</b></td></tr><tr><td style=\"display: none\">*</td><td>Synthetic lab information</td></tr></table></div>"
+  ] ;
+  fhir:Communication.status [ fhir:value "completed"] ;
+  fhir:Communication.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:be7bfa67-03ab-59ab-b471-3bb744970b03" ]
+  ] ;
+  fhir:Communication.payload [
+     fhir:index 0 ;
+     fhir:Communication.payload.contentString [ fhir:value "Synthetic lab information" ]
+  ] .
+
+<urn:uuid:fc739262-8841-5e53-9c16-52e29e43817e> a fhir:Contract ;
+  fhir:Resource.id [ fhir:value "clinical-condition-valid-single-patient-resource-collection-cont"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-contract" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-contract>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Contract_clinical-condition-valid-single-patient-resource-collection-cont\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Contract clinical-condition-valid-single-patient-resource-collection-cont</b></p><a name=\"clinical-condition-valid-single-patient-resource-collection-cont\"> </a><a name=\"hcclinical-condition-valid-single-patient-resource-collection-cont\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-contract.html\">DNV Imatis Clinical Contract profile</a></p></div><p><b>subject</b>: <a href=\"Bundle-clinical-condition-valid-single-patient-resource-collection-bund.html#urn-uuid-be7bfa67-03ab-59ab-b471-3bb744970b03\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.1#Foedselsnummer#EXAMPLE-001)</a></p><p><b>type</b>: <span title=\"Codes:\">Synthetic advance-directive representation</span></p></div>"
+  ] ;
+  fhir:Contract.subject [
+     fhir:index 0 ;
+     fhir:Reference.reference [ fhir:value "urn:uuid:be7bfa67-03ab-59ab-b471-3bb744970b03" ]
+  ] ;
+  fhir:Contract.type [
+     fhir:CodeableConcept.text [ fhir:value "Synthetic advance-directive representation" ]
+  ] .
+
+<urn:uuid:81672686-b3df-5b3c-b831-532799fa2ea2> a fhir:Procedure ;
+  fhir:Resource.id [ fhir:value "clinical-condition-valid-single-patient-resource-collection-proc"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Procedure_clinical-condition-valid-single-patient-resource-collection-proc\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Procedure clinical-condition-valid-single-patient-resource-collection-proc</b></p><a name=\"clinical-condition-valid-single-patient-resource-collection-proc\"> </a><a name=\"hcclinical-condition-valid-single-patient-resource-collection-proc\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-procedure.html\">DNV Imatis Clinical Procedure profile</a></p></div><p><b>status</b>: In Progress</p><p><b>code</b>: <span title=\"Codes:\">Synthetic treatment representation</span></p><p><b>subject</b>: <a href=\"Bundle-clinical-condition-valid-single-patient-resource-collection-bund.html#urn-uuid-be7bfa67-03ab-59ab-b471-3bb744970b03\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.1#Foedselsnummer#EXAMPLE-001)</a></p></div>"
+  ] ;
+  fhir:Procedure.status [ fhir:value "in-progress"] ;
+  fhir:Procedure.code [
+     fhir:CodeableConcept.text [ fhir:value "Synthetic treatment representation" ]
+  ] ;
+  fhir:Procedure.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:be7bfa67-03ab-59ab-b471-3bb744970b03" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Bundle/clinical-condition-valid-single-patient-resource-collection-bund.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

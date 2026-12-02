@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<AllergyIntolerance xmlns="http://hl7.org/fhir">
+  <id value="clinical-allergyintolerance-invalid-fragment-id-without-value-al"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: AllergyIntolerance clinical-allergyintolerance-invalid-fragment-id-without-value-al</b></p><a name="clinical-allergyintolerance-invalid-fragment-id-without-value-al"> </a><a name="hcclinical-allergyintolerance-invalid-fragment-id-without-value-al"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-clinical-allergy-intolerance.html">DNV Imatis Clinical Allergy Intolerance profile</a></p></div><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-fragmentid</code>/(no value)</p><p><b>clinicalStatus</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical active}">Active</span></p><p><b>patient</b>: Synthetic patient</p></div>
+  </text>
+  <identifier>
+    <system value="http://dips.no/fhir/namingsystem/dips-fragmentid"/>
+  </identifier>
+  <clinicalStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"/>
+      <code value="active"/>
+    </coding>
+  </clinicalStatus>
+  <patient>
+    <display value="Synthetic patient"/>
+  </patient>
+</AllergyIntolerance>

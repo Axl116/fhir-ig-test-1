@@ -1,0 +1,77 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sct: <http://snomed.info/id/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Device/nursecall-device-valid-centrak-sync-device-1> a fhir:Device ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "nursecall-device-valid-centrak-sync-device-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/nursecall-device" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-device>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Device nursecall-device-valid-centrak-sync-device-1</b></p><a name=\"nursecall-device-valid-centrak-sync-device-1\"> </a><a name=\"hcnursecall-device-valid-centrak-sync-device-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-nursecall-device.html\">DNV Imatis Nurse Call Device profile</a></p></div><p><b>DNV Imatis Device External Id extension</b>: 1001</p><p><b>DNV Imatis Device Default Location Item Id extension</b>: 2001</p><p><b>DNV Imatis Origin extension</b>: https://centrak.example.invalid</p><p><b>DNV Imatis Location Item External Id extension</b>: synthetic-reader-1</p><p><b>identifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/device-signature</code>/EXAMPLE-001, <code>http://dnvimatis.com/fhir/CodeSystem/device-itemid</code>/EXAMPLE-002</p><p><b>status</b>: Active</p><p><b>manufacturer</b>: CenTrak</p><p><b>serialNumber</b>: synthetic-serial-1</p><h3>DeviceNames</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Name</b></td><td><b>Type</b></td></tr><tr><td style=\"display: none\">*</td><td>Synthetic example</td><td>User Friendly name</td></tr></table><p><b>type</b>: <span title=\"Codes:{http://snomed.info/sct 39869006}, {http://dnvimatis.com/fhir/CodeSystem/device-type 4001}\">Synthetic configured type</span></p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/device-ExternalId" ] ;
+     fhir:Extension.valueString [ fhir:value "1001" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId" ] ;
+     fhir:Extension.valueString [ fhir:value "2001" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/origin" ] ;
+     fhir:Extension.valueString [ fhir:value "https://centrak.example.invalid" ]
+  ], [
+     fhir:index 3 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/location-itemExternalId" ] ;
+     fhir:Extension.valueString [ fhir:value "synthetic-reader-1" ]
+  ] ;
+  fhir:Device.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/device-signature" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/device-itemid" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-002" ]
+  ] ;
+  fhir:Device.status [ fhir:value "active"] ;
+  fhir:Device.manufacturer [ fhir:value "CenTrak"] ;
+  fhir:Device.serialNumber [ fhir:value "synthetic-serial-1"] ;
+  fhir:Device.deviceName [
+     fhir:index 0 ;
+     fhir:Device.deviceName.name [ fhir:value "Synthetic example" ] ;
+     fhir:Device.deviceName.type [ fhir:value "user-friendly-name" ]
+  ] ;
+  fhir:Device.type [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       a sct:39869006 ;
+       fhir:Coding.system [ fhir:value "http://snomed.info/sct" ] ;
+       fhir:Coding.code [ fhir:value "39869006" ]
+     ], [
+       fhir:index 1 ;
+       fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/device-type" ] ;
+       fhir:Coding.code [ fhir:value "4001" ] ;
+       fhir:Coding.display [ fhir:value "Synthetic configured type" ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Device/nursecall-device-valid-centrak-sync-device-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

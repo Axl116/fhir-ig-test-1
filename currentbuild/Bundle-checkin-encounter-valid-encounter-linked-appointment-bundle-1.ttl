@@ -1,0 +1,116 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-encounter-linked-appointment-bundle-1> a fhir:Bundle ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-valid-encounter-linked-appointment-bundle-1"] ;
+  fhir:Bundle.type [ fhir:value "collection"] ;
+  fhir:Bundle.entry [
+     fhir:index 0 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:242bdac4-a896-5a7c-99ea-86bbbf41255a" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:242bdac4-a896-5a7c-99ea-86bbbf41255a>
+  ], [
+     fhir:index 1 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:17532c92-2667-5a39-bbd3-06a37ef62671" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:17532c92-2667-5a39-bbd3-06a37ef62671>
+  ], [
+     fhir:index 2 ;
+     fhir:Bundle.entry.fullUrl [ fhir:value "urn:uuid:7d4dc29b-0db9-5a6f-b9fe-d8a929784be8" ] ;
+     fhir:Bundle.entry.resource <urn:uuid:7d4dc29b-0db9-5a6f-b9fe-d8a929784be8>
+  ] .
+
+<urn:uuid:242bdac4-a896-5a7c-99ea-86bbbf41255a> a fhir:Patient ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-valid-encounter-linked-appointment-patient-2"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Patient_checkin-encounter-valid-encounter-linked-appointment-patient-2\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Patient checkin-encounter-valid-encounter-linked-appointment-patient-2</b></p><a name=\"checkin-encounter-valid-encounter-linked-appointment-patient-2\"> </a><a name=\"hccheckin-encounter-valid-encounter-linked-appointment-patient-2\"> </a><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.246.10.999.1.1#EXAMPLE-001)</p><hr/></div>"
+  ] ;
+  fhir:Patient.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "urn:oid:1.2.246.10.999.1.1" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ] .
+
+<urn:uuid:17532c92-2667-5a39-bbd3-06a37ef62671> a fhir:Appointment ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-valid-encounter-linked-appointment-appointment"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Appointment_checkin-encounter-valid-encounter-linked-appointment-appointment\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Appointment checkin-encounter-valid-encounter-linked-appointment-appointment</b></p><a name=\"checkin-encounter-valid-encounter-linked-appointment-appointment\"> </a><a name=\"hccheckin-encounter-valid-encounter-linked-appointment-appointment\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-appointment.html\">DNV Imatis Check-in Appointment profile</a></p></div><p><b>identifier</b>: Filler Identifier/EXAMPLE-002</p><p><b>status</b>: Fulfilled</p><p><b>start</b>: 2026-11-16 09:00:00+0200</p><p><b>end</b>: 2026-11-16 09:30:00+0200</p><h3>Participants</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Actor</b></td><td><b>Status</b></td></tr><tr><td style=\"display: none\">*</td><td><a href=\"Bundle-checkin-encounter-valid-encounter-linked-appointment-bundle-1.html#urn-uuid-242bdac4-a896-5a7c-99ea-86bbbf41255a\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.246.10.999.1.1#EXAMPLE-001)</a></td><td>Accepted</td></tr></table></div>"
+  ] ;
+  fhir:Appointment.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.type [
+       fhir:CodeableConcept.coding [
+         fhir:index 0 ;
+         fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0203" ] ;
+         fhir:Coding.code [ fhir:value "FILL" ]
+       ]
+     ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-002" ]
+  ] ;
+  fhir:Appointment.status [ fhir:value "fulfilled"] ;
+  fhir:Appointment.start [ fhir:value "2026-11-16T09:00:00+02:00"^^xsd:dateTime] ;
+  fhir:Appointment.end [ fhir:value "2026-11-16T09:30:00+02:00"^^xsd:dateTime] ;
+  fhir:Appointment.participant [
+     fhir:index 0 ;
+     fhir:Appointment.participant.actor [
+       fhir:Reference.reference [ fhir:value "urn:uuid:242bdac4-a896-5a7c-99ea-86bbbf41255a" ]
+     ] ;
+     fhir:Appointment.participant.status [ fhir:value "accepted" ]
+  ] .
+
+<urn:uuid:7d4dc29b-0db9-5a6f-b9fe-d8a929784be8> a fhir:Encounter ;
+  fhir:Resource.id [ fhir:value "checkin-encounter-valid-encounter-linked-appointment-encounter-4"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_checkin-encounter-valid-encounter-linked-appointment-encounter-4\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-valid-encounter-linked-appointment-encounter-4</b></p><a name=\"checkin-encounter-valid-encounter-linked-appointment-encounter-4\"> </a><a name=\"hccheckin-encounter-valid-encounter-linked-appointment-encounter-4\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-in\">DNV Imatis Check-in Visit Status code system: in</a> (In care)</p><p><b>status</b>: In Progress</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"Bundle-checkin-encounter-valid-encounter-linked-appointment-bundle-1.html#urn-uuid-242bdac4-a896-5a7c-99ea-86bbbf41255a\">Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:1.2.246.10.999.1.1#EXAMPLE-001)</a></p><p><b>appointment</b>: <a href=\"Bundle-checkin-encounter-valid-encounter-linked-appointment-bundle-1.html#urn-uuid-17532c92-2667-5a39-bbd3-06a37ef62671\">Appointment: identifier = Filler Identifier: EXAMPLE-002; status = fulfilled; start = 2026-11-16 09:00:00+0200; end = 2026-11-16 09:30:00+0200</a></p><p><b>period</b>: 2026-11-16 09:18:00+0200 --&gt; (ongoing)</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status" ] ;
+     fhir:Extension.valueCoding [
+       fhir:Coding.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status" ] ;
+       fhir:Coding.code [ fhir:value "in" ]
+     ]
+  ] ;
+  fhir:Encounter.status [ fhir:value "in-progress"] ;
+  fhir:Encounter.class [
+     fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v3-ActCode" ] ;
+     fhir:Coding.code [ fhir:value "AMB" ]
+  ] ;
+  fhir:Encounter.subject [
+     fhir:Reference.reference [ fhir:value "urn:uuid:242bdac4-a896-5a7c-99ea-86bbbf41255a" ]
+  ] ;
+  fhir:Encounter.appointment [
+     fhir:index 0 ;
+     fhir:Reference.reference [ fhir:value "urn:uuid:17532c92-2667-5a39-bbd3-06a37ef62671" ]
+  ] ;
+  fhir:Encounter.period [
+     fhir:Period.start [ fhir:value "2026-11-16T09:18:00+02:00"^^xsd:dateTime ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-encounter-linked-appointment-bundle-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

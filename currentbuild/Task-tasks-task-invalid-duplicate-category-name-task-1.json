@@ -1,0 +1,21 @@
+{
+  "resourceType" : "Task",
+  "id" : "tasks-task-invalid-duplicate-category-name-task-1",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/Task"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Task tasks-task-invalid-duplicate-category-name-task-1</b></p><a name=\"tasks-task-invalid-duplicate-category-name-task-1\"> </a><a name=\"hctasks-task-invalid-duplicate-category-name-task-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-Task.html\">DNV Imatis Task profile</a></p></div><p><b>DNV Imatis Task Category Name extension</b>: Bed</p><p><b>DNV Imatis Task Category Name extension</b>: Other</p><p><b>status</b>: Requested</p><p><b>intent</b>: order</p></div>"
+  },
+  "extension" : [{
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-CategoryName",
+    "valueString" : "Bed"
+  },
+  {
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-CategoryName",
+    "valueString" : "Other"
+  }],
+  "status" : "requested",
+  "intent" : "order"
+}

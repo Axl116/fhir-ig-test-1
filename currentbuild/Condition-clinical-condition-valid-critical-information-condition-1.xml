@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Condition xmlns="http://hl7.org/fhir">
+  <id value="clinical-condition-valid-critical-information-condition-1"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/clinical-condition"/>
+  </meta>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Condition clinical-condition-valid-critical-information-condition-1</b></p><a name="clinical-condition-valid-critical-information-condition-1"> </a><a name="hcclinical-condition-valid-critical-information-condition-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-clinical-condition.html">DNV Imatis Clinical Condition profile</a></p></div><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-IssueWarning</b>: true</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-ArenaStatus</b>: Created</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity</b>: [not stated]:  (Synthetic severity)</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Importance</b>: [not stated]:  (Synthetic importance)</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Isolation</b>: [not stated]:  (Synthetic isolation category)</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate</b>: 2026-01-15 10:00:00+0100</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-EndDate</b>: 2026-01-20 10:00:00+0100</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-CreatedBy</b>: Synthetic creator</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-CreatedById</b>: creator-1</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-CreatedDate</b>: 2026-01-15 09:00:00+0000</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-LastChangedById</b>: editor-2</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-LastChangedByName</b>: Synthetic editor</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-LastChangedTime</b>: 2026-01-16 09:00:00+0000</p><p><b>no/fhir/StructureDefinition/DIPSCriticalInformationTopCategory</b>: Contagions</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible</b>: Synthetic responsible party</p><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-criticalinfoid</code>/EXAMPLE-001</p><p><b>clinicalStatus</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-clinical active}">Active</span></p><p><b>verificationStatus</b>: <span title="Codes:{http://terminology.hl7.org/CodeSystem/condition-ver-status confirmed}">Confirmed</span></p><p><b>category</b>: <span title="Codes:">Synthetic source category</span></p><p><b>severity</b>: <span title="Codes:">Synthetic standard severity</span></p><p><b>code</b>: <span title="Codes:">Synthetic critical-information record; not clinical advice</span></p><p><b>subject</b>: Identifier: FellesHjelpenummer/EXAMPLE-002</p><p><b>recordedDate</b>: 2026-01-15 10:00:00+0100</p><p><b>asserter</b>: Synthetic asserter</p><p><b>note</b>: </p><blockquote><div><p>Synthetic source note.</p>
+</div></blockquote></div>
+  </text>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-IssueWarning">
+    <valueBoolean value="true"/>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-ArenaStatus">
+    <valueString value="Created"/>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity">
+    <valueCoding>
+      <display value="Synthetic severity"/>
+    </valueCoding>
+  </extension>
+  <extension url="http://DIPS.no/fhir/StructureDefinition/DIPS-CriticalInformation-Importance">
+    <valueCoding>
+      <display value="Synthetic importance"/>
+    </valueCoding>
+  </extension>
+  <extension url="http://DIPS.no/fhir/StructureDefinition/DIPS-CriticalInformation-Isolation">
+    <valueCoding>
+      <display value="Synthetic isolation category"/>
+    </valueCoding>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate">
+    <valueDateTime value="2026-01-15T10:00:00+01:00"/>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-EndDate">
+    <valueDateTime value="2026-01-20T10:00:00+01:00"/>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-CreatedBy">
+    <valueHumanName>
+      <text value="Synthetic creator"/>
+    </valueHumanName>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-CreatedById">
+    <valueId value="creator-1"/>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-CreatedDate">
+    <valueDateTime value="2026-01-15T09:00:00Z"/>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-LastChangedById">
+    <valueId value="editor-2"/>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-LastChangedByName">
+    <valueHumanName>
+      <text value="Synthetic editor"/>
+    </valueHumanName>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-LastChangedTime">
+    <valueDateTime value="2026-01-16T09:00:00Z"/>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPSCriticalInformationTopCategory">
+    <valueString value="Contagions"/>
+  </extension>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible">
+    <valueReference>
+      <display value="Synthetic responsible party"/>
+    </valueReference>
+  </extension>
+  <identifier>
+    <system value="http://dips.no/fhir/namingsystem/dips-criticalinfoid"/>
+    <value value="EXAMPLE-001"/>
+  </identifier>
+  <clinicalStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/condition-clinical"/>
+      <code value="active"/>
+    </coding>
+  </clinicalStatus>
+  <verificationStatus>
+    <coding>
+      <system value="http://terminology.hl7.org/CodeSystem/condition-ver-status"/>
+      <code value="confirmed"/>
+    </coding>
+  </verificationStatus>
+  <category>
+    <text value="Synthetic source category"/>
+  </category>
+  <severity>
+    <text value="Synthetic standard severity"/>
+  </severity>
+  <code>
+    <text value="Synthetic critical-information record; not clinical advice"/>
+  </code>
+  <subject>
+    <identifier>
+      <system value="urn:oid:2.16.578.1.12.4.1.4.3"/>
+      <value value="EXAMPLE-002"/>
+    </identifier>
+  </subject>
+  <recordedDate value="2026-01-15T10:00:00+01:00"/>
+  <asserter>
+    <display value="Synthetic asserter"/>
+  </asserter>
+  <note>
+    <text value="Synthetic source note."/>
+  </note>
+</Condition>

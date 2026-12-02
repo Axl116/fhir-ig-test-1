@@ -1,0 +1,48 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-complete-existing-task-task-1> a fhir:Task ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "tasks-task-valid-complete-existing-task-task-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/Task" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Task tasks-task-valid-complete-existing-task-task-1</b></p><a name=\"tasks-task-valid-complete-existing-task-task-1\"> </a><a name=\"hctasks-task-valid-complete-existing-task-task-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-Task.html\">DNV Imatis Task profile</a></p></div><p><b>DNV Imatis Task External Status extension</b>: DONE</p><p><b>identifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/task-externaltaskid</code>/EXAMPLE-001</p><p><b>groupIdentifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/task-sourcesystem</code>/SyntheticTaskProducer</p><p><b>status</b>: Completed</p><p><b>intent</b>: order</p><p><b>executionPeriod</b>: ?? --&gt; 2026-10-22 10:00:00+0000</p></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus" ] ;
+     fhir:Extension.valueString [ fhir:value "DONE" ]
+  ] ;
+  fhir:Task.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/task-externaltaskid" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ] ;
+  fhir:Task.groupIdentifier [
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/task-sourcesystem" ] ;
+     fhir:Identifier.value [ fhir:value "SyntheticTaskProducer" ]
+  ] ;
+  fhir:Task.status [ fhir:value "completed"] ;
+  fhir:Task.intent [ fhir:value "order"] ;
+  fhir:Task.executionPeriod [
+     fhir:Period.end [ fhir:value "2026-10-22T10:00:00.000Z"^^xsd:dateTime ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-complete-existing-task-task-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Device xmlns="http://hl7.org/fhir">
+  <id value="clinical-device-invalid-responsible-as-string-device-1"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/clinical-device"/>
+  </meta>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Device clinical-device-invalid-responsible-as-string-device-1</b></p><a name="clinical-device-invalid-responsible-as-string-device-1"> </a><a name="hcclinical-device-invalid-responsible-as-string-device-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-clinical-device.html">DNV Imatis Clinical Device profile</a></p></div><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible</b>: Synthetic responsible party</p></div>
+  </text>
+  <extension url="http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible">
+    <valueString value="Synthetic responsible party"/>
+  </extension>
+</Device>

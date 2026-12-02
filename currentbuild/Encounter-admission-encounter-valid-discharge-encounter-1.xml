@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Encounter xmlns="http://hl7.org/fhir">
+  <id value="admission-encounter-valid-discharge-encounter-1"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/admission-encounter"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Encounter admission-encounter-valid-discharge-encounter-1</b></p><a name="admission-encounter-valid-discharge-encounter-1"> </a><a name="hcadmission-encounter-valid-discharge-encounter-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-admission-encounter.html">DNV Imatis Admission Encounter profile</a></p></div><p><b>identifier</b>: <code>http://dnvimatis.com/fhir/CodeSystem/encounter-externalid</code>/EXAMPLE-001</p><p><b>status</b>: Finished</p><p><b>class</b>: <a href="http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP">ActCode: IMP</a> (inpatient encounter)</p><p><b>period</b>: 2026-01-15 09:00:00+0000 --&gt; 2026-01-18 12:00:00+0000</p></div>
+  </text>
+  <identifier>
+    <system value="http://dnvimatis.com/fhir/CodeSystem/encounter-externalid"/>
+    <value value="EXAMPLE-001"/>
+  </identifier>
+  <status value="finished"/>
+  <class>
+    <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+    <code value="IMP"/>
+  </class>
+  <period>
+    <start value="2026-01-15T09:00:00Z"/>
+    <end value="2026-01-18T12:00:00Z"/>
+  </period>
+</Encounter>

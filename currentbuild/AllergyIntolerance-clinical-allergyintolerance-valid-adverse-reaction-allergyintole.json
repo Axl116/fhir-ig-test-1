@@ -1,0 +1,59 @@
+{
+  "resourceType" : "AllergyIntolerance",
+  "id" : "clinical-allergyintolerance-valid-adverse-reaction-allergyintole",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: AllergyIntolerance clinical-allergyintolerance-valid-adverse-reaction-allergyintole</b></p><a name=\"clinical-allergyintolerance-valid-adverse-reaction-allergyintole\"> </a><a name=\"hcclinical-allergyintolerance-valid-adverse-reaction-allergyintole\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-allergy-intolerance.html\">DNV Imatis Clinical Allergy Intolerance profile</a></p></div><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-ArenaStatus</b>: Created</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity</b>: [not stated]:  (Synthetic source severity)</p><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-fragmentid</code>/EXAMPLE-001</p><p><b>clinicalStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical active}\">Active</span></p><p><b>verificationStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/allergyintolerance-verification confirmed}\">Confirmed</span></p><p><b>criticality</b>: Unable to Assess Risk</p><p><b>code</b>: <span title=\"Codes:\">Synthetic substance</span></p><p><b>patient</b>: Identifier: FellesHjelpenummer/EXAMPLE-002</p><p><b>note</b>: </p><blockquote><div><p>Synthetic note.</p>\n</div></blockquote><h3>Reactions</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Substance</b></td><td><b>Manifestation</b></td><td><b>Description</b></td></tr><tr><td style=\"display: none\">*</td><td><span title=\"Codes:\">Synthetic reaction substance</span></td><td><span title=\"Codes:\">DIPS did not provide any clinical symptoms/signs associated with this event (manifestation)</span></td><td>Example of adapter-supplied missing-data text, not an inferred symptom.</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-ArenaStatus",
+    "valueString" : "Created"
+  },
+  {
+    "url" : "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity",
+    "valueCoding" : {
+      "display" : "Synthetic source severity"
+    }
+  }],
+  "identifier" : [{
+    "system" : "http://dips.no/fhir/namingsystem/dips-fragmentid",
+    "value" : "EXAMPLE-001"
+  }],
+  "clinicalStatus" : {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical",
+      "code" : "active"
+    }]
+  },
+  "verificationStatus" : {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification",
+      "code" : "confirmed"
+    }]
+  },
+  "criticality" : "unable-to-assess",
+  "code" : {
+    "text" : "Synthetic substance"
+  },
+  "patient" : {
+    "identifier" : {
+      "system" : "urn:oid:2.16.578.1.12.4.1.4.3",
+      "value" : "EXAMPLE-002"
+    }
+  },
+  "note" : [{
+    "text" : "Synthetic note."
+  }],
+  "reaction" : [{
+    "substance" : {
+      "text" : "Synthetic reaction substance"
+    },
+    "manifestation" : [{
+      "text" : "DIPS did not provide any clinical symptoms/signs associated with this event (manifestation)"
+    }],
+    "description" : "Example of adapter-supplied missing-data text, not an inferred symptom."
+  }]
+}

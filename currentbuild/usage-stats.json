@@ -3,24 +3,577 @@
   "version": "0.1.0",
   "fhirVersion": "4.0.1",
   "jurisdiction": "NO",
-  "extensions": [],
+  "extensions": [
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status",
+      "title": "DNV Imatis Check-in Visit Status extension",
+      "types": [
+        "Coding"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmPriority",
+      "title": "DNV Imatis Communication Alarm Priority extension",
+      "types": [
+        "integer"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmValue",
+      "title": "DNV Imatis Communication Alarm Value extension",
+      "types": [
+        "integer"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCode",
+      "title": "DNV Imatis Communication External Alarm Code extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCodeText",
+      "title": "DNV Imatis Communication External Alarm Code Text extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmText",
+      "title": "DNV Imatis Communication External Alarm Text extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmCode",
+      "title": "DNV Imatis Communication Internal Alarm Code extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmText",
+      "title": "DNV Imatis Communication Internal Alarm Text extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId",
+      "title": "DNV Imatis Device Default Location Item Id extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/device-ExternalId",
+      "title": "DNV Imatis Device External Id extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocation",
+      "title": "DNV Imatis Device Logical Location extension",
+      "types": [
+        "Reference"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocationPrevious",
+      "title": "DNV Imatis Device Logical Location Previous extension",
+      "types": [
+        "Reference"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocation",
+      "title": "DNV Imatis Device Logical Zone Location extension",
+      "types": [
+        "Reference"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocationPrevious",
+      "title": "DNV Imatis Device Logical Zone Location Previous extension",
+      "types": [
+        "Reference"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/encounter-intensiveCareTransferPlanned",
+      "title": "DNV Imatis Encounter Intensive Care Transfer Planned extension",
+      "types": [
+        "Coding"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/encounter-note",
+      "title": "DNV Imatis Encounter Note extension",
+      "types": [
+        "string",
+        "Coding",
+        "base64Binary",
+        "boolean",
+        "canonical",
+        "code",
+        "date",
+        "dateTime",
+        "decimal",
+        "id",
+        "instant",
+        "integer",
+        "markdown",
+        "oid",
+        "positiveInt",
+        "string",
+        "time",
+        "unsignedInt",
+        "uri",
+        "url",
+        "uuid",
+        "Address",
+        "Age",
+        "Annotation",
+        "Attachment",
+        "CodeableConcept",
+        "Coding",
+        "ContactPoint",
+        "Count",
+        "Distance",
+        "Duration",
+        "HumanName",
+        "Identifier",
+        "Money",
+        "Period",
+        "Quantity",
+        "Range",
+        "Ratio",
+        "Reference",
+        "SampledData",
+        "Signature",
+        "Timing",
+        "ContactDetail",
+        "Contributor",
+        "DataRequirement",
+        "Expression",
+        "ParameterDefinition",
+        "RelatedArtifact",
+        "TriggerDefinition",
+        "UsageContext",
+        "Dosage",
+        "Meta"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/encounter-requiresCompanion",
+      "title": "DNV Imatis Encounter Requires Companion extension",
+      "types": [
+        "Coding"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/encounter-visitdescription",
+      "title": "DNV Imatis Encounter Visitdescription extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/location-Source",
+      "title": "DNV Imatis Location Source extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/location-housekeepingtasktype",
+      "title": "DNV Imatis Location Housekeepingtasktype extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/location-itemExternalId",
+      "title": "DNV Imatis Location Item External Id extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/location-source",
+      "title": "DNV Imatis Location Source Lowercase extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/media-CommunicationExternalId",
+      "title": "DNV Imatis Media Communication External Id extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/media-VisualizationId",
+      "title": "DNV Imatis Media Visualization Id extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/origin",
+      "title": "DNV Imatis Origin extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/patient-note",
+      "title": "DNV Imatis Patient Note extension",
+      "types": [
+        "string",
+        "Coding",
+        "base64Binary",
+        "boolean",
+        "canonical",
+        "code",
+        "date",
+        "dateTime",
+        "decimal",
+        "id",
+        "instant",
+        "integer",
+        "markdown",
+        "oid",
+        "positiveInt",
+        "string",
+        "time",
+        "unsignedInt",
+        "uri",
+        "url",
+        "uuid",
+        "Address",
+        "Age",
+        "Annotation",
+        "Attachment",
+        "CodeableConcept",
+        "Coding",
+        "ContactPoint",
+        "Count",
+        "Distance",
+        "Duration",
+        "HumanName",
+        "Identifier",
+        "Money",
+        "Period",
+        "Quantity",
+        "Range",
+        "Ratio",
+        "Reference",
+        "SampledData",
+        "Signature",
+        "Timing",
+        "ContactDetail",
+        "Contributor",
+        "DataRequirement",
+        "Expression",
+        "ParameterDefinition",
+        "RelatedArtifact",
+        "TriggerDefinition",
+        "UsageContext",
+        "Dosage",
+        "Meta"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/task-CategoryName",
+      "title": "DNV Imatis Task Category Name extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus",
+      "title": "DNV Imatis Task External Status extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/task-InfectionStatus",
+      "title": "DNV Imatis Task Infection Status extension",
+      "types": [
+        "string"
+      ]
+    },
+    {
+      "url": "http://dnvimatis.com/fhir/StructureDefinition/task-TypeName",
+      "title": "DNV Imatis Task Type Name extension",
+      "types": [
+        "string"
+      ]
+    }
+  ],
   "profiles": {
+    "Condition": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/clinical-condition",
+        "title": "DNV Imatis Clinical Condition profile"
+      }
+    ],
+    "Task": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/Task",
+        "title": "DNV Imatis Task profile"
+      }
+    ],
+    "Encounter": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter",
+        "title": "DNV Imatis Check-in Encounter profile"
+      }
+    ],
+    "Location": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/nursecall-location",
+        "title": "DNV Imatis Nurse Call Location profile"
+      }
+    ],
+    "Appointment": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment",
+        "title": "DNV Imatis Check-in Appointment profile"
+      }
+    ],
+    "ServiceRequest": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request",
+        "title": "DNV Imatis Check-in Service Request profile"
+      }
+    ],
+    "AllergyIntolerance": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance",
+        "title": "DNV Imatis Clinical Allergy Intolerance profile"
+      }
+    ],
+    "Communication": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication",
+        "title": "DNV Imatis Nurse Call Communication profile"
+      }
+    ],
+    "Contract": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/clinical-contract",
+        "title": "DNV Imatis Clinical Contract profile"
+      }
+    ],
+    "Device": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/nursecall-device",
+        "title": "DNV Imatis Nurse Call Device profile"
+      }
+    ],
     "Observation": [
       {
-        "url": "http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/dnvimatis-observation-bloodsample",
-        "title": "Blodprøve"
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/clinical-observation",
+        "title": "DNV Imatis Clinical Observation profile"
+      }
+    ],
+    "Procedure": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure",
+        "title": "DNV Imatis Clinical Procedure profile"
+      }
+    ],
+    "Media": [
+      {
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/nursecall-media",
+        "title": "DNV Imatis Nurse Call Media profile"
       }
     ],
     "Patient": [
       {
-        "url": "http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/dnvimatis-patient",
-        "title": "Pasient"
+        "url": "http://dnvimatis.com/fhir/StructureDefinition/patient-identity",
+        "title": "DNV Imatis Patient Identity profile"
       }
     ]
   },
   "usage": {
-    "http://hl7.no/fhir/StructureDefinition/no-basis-middlename": [
-      "Patient.name"
+    "http://DIPS.no/fhir/StructureDefinition/DIPS-CriticalInformation-Importance": [
+      "Condition"
+    ],
+    "http://DIPS.no/fhir/StructureDefinition/DIPS-CriticalInformation-Isolation": [
+      "Condition"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-ArenaStatus": [
+      "AllergyIntolerance",
+      "Condition"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Classification": [
+      "Communication",
+      "Device"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-CreatedBy": [
+      "Condition"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-CreatedById": [
+      "Condition"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-CreatedDate": [
+      "Condition"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-EndDate": [
+      "Condition"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-IssueWarning": [
+      "Condition",
+      "Contract",
+      "Device"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-LastChangedById": [
+      "Condition"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-LastChangedByName": [
+      "Condition"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-LastChangedTime": [
+      "Condition"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible": [
+      "Condition",
+      "Device"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity": [
+      "AllergyIntolerance",
+      "Condition",
+      "Procedure"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate": [
+      "Communication",
+      "Condition",
+      "Contract",
+      "Procedure"
+    ],
+    "http://dips.no/fhir/StructureDefinition/DIPSCriticalInformationTopCategory": [
+      "Condition"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status": [
+      "Appointment",
+      "Bundle.entry.resource",
+      "Encounter"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmPriority": [
+      "Communication"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmValue": [
+      "Communication"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCode": [
+      "Bundle.entry.resource",
+      "Communication"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCodeText": [
+      "Bundle.entry.resource",
+      "Communication"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmText": [
+      "Bundle.entry.resource",
+      "Communication"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmCode": [
+      "Bundle.entry.resource",
+      "Communication"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmText": [
+      "Bundle.entry.resource",
+      "Communication"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId": [
+      "Bundle.entry.resource",
+      "Device",
+      "Location"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/device-ExternalId": [
+      "Bundle.entry.resource",
+      "Device"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocation": [
+      "Bundle.entry.resource",
+      "Device"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocationPrevious": [
+      "Bundle.entry.resource",
+      "Device"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocation": [
+      "Bundle.entry.resource",
+      "Device"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocationPrevious": [
+      "Bundle.entry.resource",
+      "Device"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/encounter-intensiveCareTransferPlanned": [
+      "Bundle.entry.resource",
+      "Encounter"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/encounter-note": [
+      "Bundle.entry.resource",
+      "Encounter"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/encounter-requiresCompanion": [
+      "Bundle.entry.resource",
+      "Encounter"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/encounter-visitdescription": [
+      "Bundle.entry.resource",
+      "Encounter"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/location-Source": [
+      "Bundle.entry.resource",
+      "Location"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/location-housekeepingtasktype": [
+      "Task.contained"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/location-itemExternalId": [
+      "Device"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/location-source": [
+      "Location"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/media-CommunicationExternalId": [
+      "Bundle.entry.resource",
+      "Media"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/media-VisualizationId": [
+      "Bundle.entry.resource",
+      "Media"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/origin": [
+      "Bundle.entry.resource",
+      "Device",
+      "Location"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/patient-note": [
+      "Patient"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/task-CategoryName": [
+      "Task"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus": [
+      "Task"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/task-InfectionStatus": [
+      "Task"
+    ],
+    "http://dnvimatis.com/fhir/StructureDefinition/task-TypeName": [
+      "Task"
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-bestpractice": [
       "StructureDefinition.snapshot.element.constraint"
@@ -36,9 +589,6 @@
     ],
     "http://hl7.org/fhir/StructureDefinition/elementdefinition-translatable": [
       "StructureDefinition.snapshot.element"
-    ],
-    "http://hl7.org/fhir/StructureDefinition/patient-citizenship": [
-      "Patient"
     ],
     "http://hl7.org/fhir/StructureDefinition/structuredefinition-display-hint": [
       "StructureDefinition.snapshot.element"
@@ -57,9 +607,6 @@
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment": [
       "ImplementationGuide.dependsOn"
-    ],
-    "http://hl7.org/fhir/tools/StructureDefinition/implied-type-slice": [
-      "StructureDefinition.snapshot.element"
     ],
     "http://hl7.org/fhir/tools/StructureDefinition/resource-information": [
       "ImplementationGuide.definition.resource"

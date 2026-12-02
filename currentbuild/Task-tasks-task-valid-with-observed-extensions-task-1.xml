@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Task xmlns="http://hl7.org/fhir">
+  <id value="tasks-task-valid-with-observed-extensions-task-1"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml">Synthetic FHIR example.</div>
+  </text>
+  <extension url="http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus">
+    <valueString value="pending"/>
+  </extension>
+  <extension url="http://dnvimatis.com/fhir/StructureDefinition/task-InfectionStatus">
+    <valueString value="unknown"/>
+  </extension>
+  <status value="requested"/>
+  <intent value="order"/>
+</Task>

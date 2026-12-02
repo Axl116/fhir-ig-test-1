@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Device xmlns="http://hl7.org/fhir">
+  <id value="nursecall-device-invalid-duplicate-default-location-device-1"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-device"/>
+  </meta>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Device nursecall-device-invalid-duplicate-default-location-device-1</b></p><a name="nursecall-device-invalid-duplicate-default-location-device-1"> </a><a name="hcnursecall-device-invalid-duplicate-default-location-device-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-nursecall-device.html">DNV Imatis Nurse Call Device profile</a></p></div><p><b>DNV Imatis Device Default Location Item Id extension</b>: 2001</p><p><b>DNV Imatis Device Default Location Item Id extension</b>: 2002</p></div>
+  </text>
+  <extension url="http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId">
+    <valueString value="2001"/>
+  </extension>
+  <extension url="http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId">
+    <valueString value="2002"/>
+  </extension>
+</Device>

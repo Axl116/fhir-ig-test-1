@@ -1,0 +1,65 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Device/clinical-device-valid-implant-device-1> a fhir:Device ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "clinical-device-valid-implant-device-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-device" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-device>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Device clinical-device-valid-implant-device-1</b></p><a name=\"clinical-device-valid-implant-device-1\"> </a><a name=\"hcclinical-device-valid-implant-device-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-device.html\">DNV Imatis Clinical Device profile</a></p></div><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-IssueWarning</b>: false</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Classification</b>: [not stated]:  (Synthetic classification)</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible</b>: Synthetic responsible party</p><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-criticalinfoid</code>/EXAMPLE-001</p><p><b>status</b>: Active</p><p><b>type</b>: <span title=\"Codes:\">Synthetic implant description</span></p><p><b>patient</b>: Identifier: FellesHjelpenummer/EXAMPLE-002</p><p><b>note</b>: </p><blockquote><div><p>Synthetic implant note.</p>\n</div></blockquote></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-IssueWarning" ] ;
+     fhir:Extension.valueBoolean [ fhir:value "false"^^xsd:boolean ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Classification" ] ;
+     fhir:Extension.valueCoding [
+       fhir:Coding.display [ fhir:value "Synthetic classification" ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:Extension.url [ fhir:value "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible" ] ;
+     fhir:Extension.valueReference [
+       fhir:Reference.display [ fhir:value "Synthetic responsible party" ]
+     ]
+  ] ;
+  fhir:Device.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://dips.no/fhir/namingsystem/dips-criticalinfoid" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ] ;
+  fhir:Device.status [ fhir:value "active"] ;
+  fhir:Device.type [
+     fhir:CodeableConcept.text [ fhir:value "Synthetic implant description" ]
+  ] ;
+  fhir:Device.patient [
+     fhir:Reference.identifier [
+       fhir:Identifier.system [ fhir:value "urn:oid:2.16.578.1.12.4.1.4.3" ] ;
+       fhir:Identifier.value [ fhir:value "EXAMPLE-002" ]
+     ]
+  ] ;
+  fhir:Device.note [
+     fhir:index 0 ;
+     fhir:Annotation.text [ fhir:value "Synthetic implant note." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Device/clinical-device-valid-implant-device-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

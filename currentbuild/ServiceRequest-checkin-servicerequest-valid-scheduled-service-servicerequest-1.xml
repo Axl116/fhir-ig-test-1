@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ServiceRequest xmlns="http://hl7.org/fhir">
+  <id value="checkin-servicerequest-valid-scheduled-service-servicerequest-1"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request"/>
+  </meta>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ServiceRequest checkin-servicerequest-valid-scheduled-service-servicerequest-1</b></p><a name="checkin-servicerequest-valid-scheduled-service-servicerequest-1"> </a><a name="hccheckin-servicerequest-valid-scheduled-service-servicerequest-1"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-checkin-service-request.html">DNV Imatis Check-in Service Request profile</a></p></div><p><b>status</b>: Active</p><p><b>intent</b>: Filler Order</p><p><b>code</b>: <span title="Codes:{http://example.com/v2-to-fhir-converter/CodeSystem/SSN SYNTHETIC-SERVICE}">Synthetic consultation</span></p><p><b>subject</b>: Synthetic patient</p><p><b>occurrence</b>: 2026-01-15 09:30:00+0000</p><p><b>note</b>: , </p><blockquote><div><p>First synthetic service note</p>
+</div></blockquote><blockquote><div><p>Second synthetic service note</p>
+</div></blockquote></div>
+  </text>
+  <status value="active"/>
+  <intent value="filler-order"/>
+  <code>
+    <coding>
+      <system value="http://example.com/v2-to-fhir-converter/CodeSystem/SSN"/>
+      <code value="SYNTHETIC-SERVICE"/>
+      <display value="Synthetic consultation"/>
+    </coding>
+  </code>
+  <subject>
+    <display value="Synthetic patient"/>
+  </subject>
+  <occurrenceDateTime value="2026-01-15T09:30:00Z"/>
+  <note>
+    <text value="First synthetic service note"/>
+  </note>
+  <note>
+    <text value="Second synthetic service note"/>
+  </note>
+</ServiceRequest>

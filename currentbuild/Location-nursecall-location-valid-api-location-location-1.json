@@ -1,0 +1,40 @@
+{
+  "resourceType" : "Location",
+  "id" : "nursecall-location-valid-api-location-location-1",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/nursecall-location"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Location nursecall-location-valid-api-location-location-1</b></p><a name=\"nursecall-location-valid-api-location-location-1\"> </a><a name=\"hcnursecall-location-valid-api-location-location-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-nursecall-location.html\">DNV Imatis Nurse Call Location profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Synthetic example (http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid#EXAMPLE-001)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"The physical form of the location (e.g. building, room, vehicle, road)\">Form:</td><td colspan=\"3\"><span title=\"Codes:{http://terminology.hl7.org/CodeSystem/location-physical-type ro}\">Room</span></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Additional details about the location that could be displayed as further information to identify it\">Description:</td><td colspan=\"3\">Synthetic physical position</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Ways to make contact with the location\">Contact Detail</td><td colspan=\"3\"><a href=\"tel:+1-555-0100\">+1-555-0100</a></td></tr><tr><td style=\"background-color: #f3f5da\" title=\"FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.\"><a href=\"StructureDefinition-device-DefaultLocationItemId.html\">DNV Imatis Device Default Location Item Id extension</a></td><td colspan=\"3\">2001</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.\"><a href=\"StructureDefinition-location-source-lowercase.html\">DNV Imatis Location Source Lowercase extension</a></td><td colspan=\"3\">IR-beacon</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below.\"><a href=\"StructureDefinition-origin.html\">DNV Imatis Origin extension</a></td><td colspan=\"3\">Tunstall</td></tr></table></div>"
+  },
+  "extension" : [{
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/location-source",
+    "valueString" : "IR-beacon"
+  },
+  {
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/origin",
+    "valueString" : "Tunstall"
+  },
+  {
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId",
+    "valueString" : "2001"
+  }],
+  "identifier" : [{
+    "system" : "http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid",
+    "value" : "EXAMPLE-001"
+  }],
+  "name" : "Synthetic example",
+  "description" : "Synthetic physical position",
+  "telecom" : [{
+    "system" : "phone",
+    "value" : "+1-555-0100",
+    "use" : "home"
+  }],
+  "physicalType" : {
+    "coding" : [{
+      "system" : "http://terminology.hl7.org/CodeSystem/location-physical-type",
+      "code" : "ro"
+    }]
+  }
+}

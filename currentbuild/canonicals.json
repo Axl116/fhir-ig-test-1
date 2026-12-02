@@ -1,21 +1,371 @@
 [{
+  "id" : "checkin-visit-status",
+  "type" : "CodeSystem",
+  "url" : "http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status",
+  "version" : "0.1.0",
+  "name" : "DnvCheckinVisitStatusCodeSystem"
+},
+{
+  "id" : "Condition-Healthy",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/Condition-Healthy",
+  "version" : "0.1.0",
+  "name" : "DnvConditionHealthyProfile"
+},
+{
+  "id" : "Task",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/Task",
+  "version" : "0.1.0",
+  "name" : "DnvTaskProfile"
+},
+{
+  "id" : "admission-encounter",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/admission-encounter",
+  "version" : "0.1.0",
+  "name" : "DnvAdmissionEncounterProfile"
+},
+{
+  "id" : "admission-location",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/admission-location",
+  "version" : "0.1.0",
+  "name" : "DnvAdmissionLocationProfile"
+},
+{
+  "id" : "checkin-appointment",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment",
+  "version" : "0.1.0",
+  "name" : "DnvCheckinAppointmentProfile"
+},
+{
+  "id" : "checkin-encounter",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter",
+  "version" : "0.1.0",
+  "name" : "DnvCheckinEncounterProfile"
+},
+{
+  "id" : "checkin-location",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/checkin-location",
+  "version" : "0.1.0",
+  "name" : "DnvCheckinLocationProfile"
+},
+{
+  "id" : "checkin-service-request",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request",
+  "version" : "0.1.0",
+  "name" : "DnvCheckinServiceRequestProfile"
+},
+{
+  "id" : "checkin-visit-status",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status",
+  "version" : "0.1.0",
+  "name" : "DnvCheckinVisitStatusExtension"
+},
+{
+  "id" : "clinical-allergy-intolerance",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance",
+  "version" : "0.1.0",
+  "name" : "DnvClinicalAllergyIntoleranceProfile"
+},
+{
+  "id" : "clinical-communication",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/clinical-communication",
+  "version" : "0.1.0",
+  "name" : "DnvClinicalCommunicationProfile"
+},
+{
+  "id" : "clinical-condition",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/clinical-condition",
+  "version" : "0.1.0",
+  "name" : "DnvClinicalConditionProfile"
+},
+{
+  "id" : "clinical-contract",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/clinical-contract",
+  "version" : "0.1.0",
+  "name" : "DnvClinicalContractProfile"
+},
+{
+  "id" : "clinical-device",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/clinical-device",
+  "version" : "0.1.0",
+  "name" : "DnvClinicalDeviceProfile"
+},
+{
+  "id" : "clinical-observation",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/clinical-observation",
+  "version" : "0.1.0",
+  "name" : "DnvClinicalObservationProfile"
+},
+{
+  "id" : "clinical-procedure",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure",
+  "version" : "0.1.0",
+  "name" : "DnvClinicalProcedureProfile"
+},
+{
+  "id" : "communication-AlarmPriority",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmPriority",
+  "version" : "0.1.0",
+  "name" : "DnvCommunicationAlarmPriorityExtension"
+},
+{
+  "id" : "communication-AlarmValue",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmValue",
+  "version" : "0.1.0",
+  "name" : "DnvCommunicationAlarmValueExtension"
+},
+{
+  "id" : "communication-ExternalAlarmCode",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCode",
+  "version" : "0.1.0",
+  "name" : "DnvCommunicationExternalAlarmCodeExtension"
+},
+{
+  "id" : "communication-ExternalAlarmCodeText",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCodeText",
+  "version" : "0.1.0",
+  "name" : "DnvCommunicationExternalAlarmCodeTextExtension"
+},
+{
+  "id" : "communication-ExternalAlarmText",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmText",
+  "version" : "0.1.0",
+  "name" : "DnvCommunicationExternalAlarmTextExtension"
+},
+{
+  "id" : "communication-InternalAlarmCode",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmCode",
+  "version" : "0.1.0",
+  "name" : "DnvCommunicationInternalAlarmCodeExtension"
+},
+{
+  "id" : "communication-InternalAlarmText",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmText",
+  "version" : "0.1.0",
+  "name" : "DnvCommunicationInternalAlarmTextExtension"
+},
+{
+  "id" : "device-DefaultLocationItemId",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId",
+  "version" : "0.1.0",
+  "name" : "DnvDeviceDefaultLocationItemIdExtension"
+},
+{
+  "id" : "device-ExternalId",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/device-ExternalId",
+  "version" : "0.1.0",
+  "name" : "DnvDeviceExternalIdExtension"
+},
+{
+  "id" : "device-LogicalLocation",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocation",
+  "version" : "0.1.0",
+  "name" : "DnvDeviceLogicalLocationExtension"
+},
+{
+  "id" : "device-LogicalLocationPrevious",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocationPrevious",
+  "version" : "0.1.0",
+  "name" : "DnvDeviceLogicalLocationPreviousExtension"
+},
+{
+  "id" : "device-LogicalZoneLocation",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocation",
+  "version" : "0.1.0",
+  "name" : "DnvDeviceLogicalZoneLocationExtension"
+},
+{
+  "id" : "device-LogicalZoneLocationPrevious",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocationPrevious",
+  "version" : "0.1.0",
+  "name" : "DnvDeviceLogicalZoneLocationPreviousExtension"
+},
+{
+  "id" : "encounter-intensiveCareTransferPlanned",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/encounter-intensiveCareTransferPlanned",
+  "version" : "0.1.0",
+  "name" : "DnvEncounterIntensiveCareTransferPlannedExtension"
+},
+{
+  "id" : "encounter-note",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/encounter-note",
+  "version" : "0.1.0",
+  "name" : "DnvEncounterNoteExtension"
+},
+{
+  "id" : "encounter-requiresCompanion",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/encounter-requiresCompanion",
+  "version" : "0.1.0",
+  "name" : "DnvEncounterRequiresCompanionExtension"
+},
+{
+  "id" : "encounter-visitdescription",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/encounter-visitdescription",
+  "version" : "0.1.0",
+  "name" : "DnvEncounterVisitdescriptionExtension"
+},
+{
+  "id" : "location-Source",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/location-Source",
+  "version" : "0.1.0",
+  "name" : "DnvLocationSourceExtension"
+},
+{
+  "id" : "location-housekeepingtasktype",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/location-housekeepingtasktype",
+  "version" : "0.1.0",
+  "name" : "DnvLocationHousekeepingtasktypeExtension"
+},
+{
+  "id" : "location-itemExternalId",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/location-itemExternalId",
+  "version" : "0.1.0",
+  "name" : "DnvLocationItemExternalIdExtension"
+},
+{
+  "id" : "location-source-lowercase",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/location-source",
+  "version" : "0.1.0",
+  "name" : "DnvLocationSourceLowercaseExtension"
+},
+{
+  "id" : "media-CommunicationExternalId",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/media-CommunicationExternalId",
+  "version" : "0.1.0",
+  "name" : "DnvMediaCommunicationExternalIdExtension"
+},
+{
+  "id" : "media-VisualizationId",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/media-VisualizationId",
+  "version" : "0.1.0",
+  "name" : "DnvMediaVisualizationIdExtension"
+},
+{
+  "id" : "nursecall-communication",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication",
+  "version" : "0.1.0",
+  "name" : "DnvNursecallCommunicationProfile"
+},
+{
+  "id" : "nursecall-device",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/nursecall-device",
+  "version" : "0.1.0",
+  "name" : "DnvNursecallDeviceProfile"
+},
+{
+  "id" : "nursecall-location",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/nursecall-location",
+  "version" : "0.1.0",
+  "name" : "DnvNursecallLocationProfile"
+},
+{
+  "id" : "nursecall-media",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/nursecall-media",
+  "version" : "0.1.0",
+  "name" : "DnvNursecallMediaProfile"
+},
+{
+  "id" : "origin",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/origin",
+  "version" : "0.1.0",
+  "name" : "DnvOriginExtension"
+},
+{
+  "id" : "patient-identity",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/patient-identity",
+  "version" : "0.1.0",
+  "name" : "DnvPatientIdentityProfile"
+},
+{
+  "id" : "patient-note",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/patient-note",
+  "version" : "0.1.0",
+  "name" : "DnvPatientNoteExtension"
+},
+{
+  "id" : "task-CategoryName",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-CategoryName",
+  "version" : "0.1.0",
+  "name" : "DnvTaskCategoryNameExtension"
+},
+{
+  "id" : "task-ExternalStatus",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus",
+  "version" : "0.1.0",
+  "name" : "DnvTaskExternalStatusExtension"
+},
+{
+  "id" : "task-InfectionStatus",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-InfectionStatus",
+  "version" : "0.1.0",
+  "name" : "DnvTaskInfectionStatusExtension"
+},
+{
+  "id" : "task-TypeName",
+  "type" : "StructureDefinition",
+  "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-TypeName",
+  "version" : "0.1.0",
+  "name" : "DnvTaskTypeNameExtension"
+},
+{
+  "id" : "checkin-visit-status",
+  "type" : "ValueSet",
+  "url" : "http://dnvimatis.com/fhir/ValueSet/checkin-visit-status",
+  "version" : "0.1.0",
+  "name" : "DnvCheckinVisitStatusValueSet"
+},
+{
   "id" : "fhir.dnvimatis.com",
   "type" : "ImplementationGuide",
   "url" : "http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com",
   "version" : "0.1.0",
   "name" : "DNVImatis"
-},
-{
-  "id" : "dnvimatis-observation-bloodsample",
-  "type" : "StructureDefinition",
-  "url" : "http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/dnvimatis-observation-bloodsample",
-  "version" : "0.1.0",
-  "name" : "DNVImatisObservationBlood"
-},
-{
-  "id" : "dnvimatis-patient",
-  "type" : "StructureDefinition",
-  "url" : "http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/dnvimatis-patient",
-  "version" : "0.1.0",
-  "name" : "DNVImatisPatient"
 }]

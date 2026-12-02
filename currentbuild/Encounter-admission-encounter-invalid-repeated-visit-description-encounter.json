@@ -1,0 +1,24 @@
+{
+  "resourceType" : "Encounter",
+  "id" : "admission-encounter-invalid-repeated-visit-description-encounter",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/admission-encounter"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Encounter admission-encounter-invalid-repeated-visit-description-encounter</b></p><a name=\"admission-encounter-invalid-repeated-visit-description-encounter\"> </a><a name=\"hcadmission-encounter-invalid-repeated-visit-description-encounter\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-admission-encounter.html\">DNV Imatis Admission Encounter profile</a></p></div><p><b>DNV Imatis Encounter Visitdescription extension</b>: One</p><p><b>DNV Imatis Encounter Visitdescription extension</b>: Two</p><p><b>status</b>: In Progress</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP\">ActCode: IMP</a> (inpatient encounter)</p></div>"
+  },
+  "extension" : [{
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/encounter-visitdescription",
+    "valueString" : "One"
+  },
+  {
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/encounter-visitdescription",
+    "valueString" : "Two"
+  }],
+  "status" : "in-progress",
+  "class" : {
+    "system" : "http://terminology.hl7.org/CodeSystem/v3-ActCode",
+    "code" : "IMP"
+  }
+}

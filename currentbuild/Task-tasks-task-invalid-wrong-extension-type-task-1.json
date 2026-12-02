@@ -1,0 +1,17 @@
+{
+  "resourceType" : "Task",
+  "id" : "tasks-task-invalid-wrong-extension-type-task-1",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/Task"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\">Synthetic FHIR example.</div>"
+  },
+  "extension" : [{
+    "url" : "http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus",
+    "valueCode" : "pending"
+  }],
+  "status" : "requested",
+  "intent" : "order"
+}

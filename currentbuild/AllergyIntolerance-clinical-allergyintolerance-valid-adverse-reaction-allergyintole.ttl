@@ -1,0 +1,84 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole> a fhir:AllergyIntolerance ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "clinical-allergyintolerance-valid-adverse-reaction-allergyintole"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "extensions" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: AllergyIntolerance clinical-allergyintolerance-valid-adverse-reaction-allergyintole</b></p><a name=\"clinical-allergyintolerance-valid-adverse-reaction-allergyintole\"> </a><a name=\"hcclinical-allergyintolerance-valid-adverse-reaction-allergyintole\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-allergy-intolerance.html\">DNV Imatis Clinical Allergy Intolerance profile</a></p></div><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-ArenaStatus</b>: Created</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity</b>: [not stated]:  (Synthetic source severity)</p><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-fragmentid</code>/EXAMPLE-001</p><p><b>clinicalStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical active}\">Active</span></p><p><b>verificationStatus</b>: <span title=\"Codes:{http://terminology.hl7.org/CodeSystem/allergyintolerance-verification confirmed}\">Confirmed</span></p><p><b>criticality</b>: Unable to Assess Risk</p><p><b>code</b>: <span title=\"Codes:\">Synthetic substance</span></p><p><b>patient</b>: Identifier: FellesHjelpenummer/EXAMPLE-002</p><p><b>note</b>: </p><blockquote><div><p>Synthetic note.</p>\n</div></blockquote><h3>Reactions</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Substance</b></td><td><b>Manifestation</b></td><td><b>Description</b></td></tr><tr><td style=\"display: none\">*</td><td><span title=\"Codes:\">Synthetic reaction substance</span></td><td><span title=\"Codes:\">DIPS did not provide any clinical symptoms/signs associated with this event (manifestation)</span></td><td>Example of adapter-supplied missing-data text, not an inferred symptom.</td></tr></table></div>"
+  ] ;
+  fhir:DomainResource.extension [
+     fhir:index 0 ;
+     fhir:Extension.url [ fhir:value "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-ArenaStatus" ] ;
+     fhir:Extension.valueString [ fhir:value "Created" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Extension.url [ fhir:value "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity" ] ;
+     fhir:Extension.valueCoding [
+       fhir:Coding.display [ fhir:value "Synthetic source severity" ]
+     ]
+  ] ;
+  fhir:AllergyIntolerance.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "http://dips.no/fhir/namingsystem/dips-fragmentid" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ] ;
+  fhir:AllergyIntolerance.clinicalStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical" ] ;
+       fhir:Coding.code [ fhir:value "active" ]
+     ]
+  ] ;
+  fhir:AllergyIntolerance.verificationStatus [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/allergyintolerance-verification" ] ;
+       fhir:Coding.code [ fhir:value "confirmed" ]
+     ]
+  ] ;
+  fhir:AllergyIntolerance.criticality [ fhir:value "unable-to-assess"] ;
+  fhir:AllergyIntolerance.code [
+     fhir:CodeableConcept.text [ fhir:value "Synthetic substance" ]
+  ] ;
+  fhir:AllergyIntolerance.patient [
+     fhir:Reference.identifier [
+       fhir:Identifier.system [ fhir:value "urn:oid:2.16.578.1.12.4.1.4.3" ] ;
+       fhir:Identifier.value [ fhir:value "EXAMPLE-002" ]
+     ]
+  ] ;
+  fhir:AllergyIntolerance.note [
+     fhir:index 0 ;
+     fhir:Annotation.text [ fhir:value "Synthetic note." ]
+  ] ;
+  fhir:AllergyIntolerance.reaction [
+     fhir:index 0 ;
+     fhir:AllergyIntolerance.reaction.substance [
+       fhir:CodeableConcept.text [ fhir:value "Synthetic reaction substance" ]
+     ] ;
+     fhir:AllergyIntolerance.reaction.manifestation [
+       fhir:index 0 ;
+       fhir:CodeableConcept.text [ fhir:value "DIPS did not provide any clinical symptoms/signs associated with this event (manifestation)" ]
+     ] ;
+     fhir:AllergyIntolerance.reaction.description [ fhir:value "Example of adapter-supplied missing-data text, not an inferred symptom." ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

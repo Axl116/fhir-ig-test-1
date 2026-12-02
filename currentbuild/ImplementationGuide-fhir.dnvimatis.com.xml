@@ -3,7 +3,7 @@
 <ImplementationGuide xmlns="http://hl7.org/fhir">
   <id value="fhir.dnvimatis.com"/>
   <text>
-    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide fhir.dnvimatis.com</b></p><a name="fhir.dnvimatis.com"> </a><a name="hcfhir.dnvimatis.com"> </a><h2>DNVImatis</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com</pre><div><p>DNV Imatis FHIR R4 implementation guide test</p>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ImplementationGuide fhir.dnvimatis.com</b></p><a name="fhir.dnvimatis.com"> </a><a name="hcfhir.dnvimatis.com"> </a><h2>DNVImatis</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com</pre><div><p>FHIR R4 profiles, extensions, terminology, and examples for DNV Imatis solutions.</p>
 </div></div>
   </text>
   <url value="http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com"/>
@@ -11,7 +11,7 @@
   <name value="DNVImatis"/>
   <title value="DNV Imatis Implementation Guide"/>
   <status value="draft"/>
-  <date value="2026-12-01T14:04:53+00:00"/>
+  <date value="2026-12-02T07:25:48+00:00"/>
   <publisher value="DNV Imatis"/>
   <contact>
     <name value="DNV Imatis"/>
@@ -20,7 +20,7 @@
       <value value="https://www.dnvimatis.com"/>
     </telecom>
   </contact>
-  <description value="DNV Imatis FHIR R4 implementation guide test"/>
+  <description value="FHIR R4 profiles, extensions, terminology, and examples for DNV Imatis solutions."/>
   <jurisdiction>
     <coding>
       <system value="urn:iso:std:iso:3166"/>
@@ -31,14 +31,6 @@
   <packageId value="fhir.dnvimatis.com"/>
   <license value="CC0-1.0"/>
   <fhirVersion value="4.0.1"/>
-  <dependsOn id="hl7tx">
-    <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
-      <valueMarkdown value="Automatically added as a dependency - all IGs depend on HL7 Terminology"/>
-    </extension>
-    <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
-    <packageId value="hl7.terminology.r4"/>
-    <version value="7.5.0"/>
-  </dependsOn>
   <dependsOn id="hl7ext">
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/implementationguide-dependency-comment">
       <valueMarkdown value="Automatically added as a dependency - all IGs depend on the HL7 Extension Pack"/>
@@ -51,6 +43,11 @@
     <uri value="http://fhir.org/packages/hl7.fhir.no.basis/ImplementationGuide/hl7.fhir.no.basis"/>
     <packageId value="hl7.fhir.no.basis"/>
     <version value="2.2.2"/>
+  </dependsOn>
+  <dependsOn id="hl7_terminology_r4">
+    <uri value="http://terminology.hl7.org/ImplementationGuide/hl7.terminology"/>
+    <packageId value="hl7.terminology.r4"/>
+    <version value="6.2.0"/>
   </dependsOn>
   <definition>
     <extension url="http://hl7.org/fhir/tools/StructureDefinition/ig-internal-dependency">
@@ -258,13 +255,604 @@
     </extension>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/admission-encounter-invalid-companion-as-boolean-encounter-1"/>
+      </reference>
+      <name value="AdmissionEncounterinvalidcompanionasbooleanEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/admission-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/admission-encounter-invalid-note-type-as-string-encounter-1"/>
+      </reference>
+      <name value="AdmissionEncounterinvalidnotetypeasstringEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/admission-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/admission-encounter-invalid-repeated-visit-description-encounter"/>
+      </reference>
+      <name value="AdmissionEncounterinvalidrepeatedvisitdescriptionEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/admission-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/admission-encounter-invalid-visit-number-without-value-encounter"/>
+      </reference>
+      <name value="AdmissionEncounterinvalidvisitnumberwithoutvalueEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/admission-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/admission-encounter-valid-a01-admission-pilot-bundle-1"/>
+      </reference>
+      <name value="AdmissionEncountervalida01admissionpilotBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/admission-encounter-valid-admission-discharge-a03-bundle-1"/>
+      </reference>
+      <name value="AdmissionEncountervalidadmissiondischargea03Bundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1"/>
+      </reference>
+      <name value="AdmissionEncountervalidadmissiontransfera02Bundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/admission-encounter-valid-admission-with-location-bundle-1"/>
+      </reference>
+      <name value="AdmissionEncountervalidadmissionwithlocationBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/admission-encounter-valid-discharge-encounter-1"/>
+      </reference>
+      <name value="AdmissionEncountervaliddischargeEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/admission-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/admission-encounter-valid-lifecare-occupancy-snapshot-bundle-1"/>
+      </reference>
+      <name value="AdmissionEncountervalidlifecareoccupancysnapshotBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/admission-encounter-valid-preadmission-encounter-1"/>
+      </reference>
+      <name value="AdmissionEncountervalidpreadmissionEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/admission-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/admission-encounter-valid-same-patient-multiple-encounters-bundl"/>
+      </reference>
+      <name value="AdmissionEncountervalidsamepatientmultipleencountersBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/admission-linkage-valid-patient-merge-a40-bundle-1"/>
+      </reference>
+      <name value="AdmissionLinkagevalidpatientmergea40Bundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/admission-location-invalid-external-id-without-value-location-1"/>
+      </reference>
+      <name value="AdmissionLocationinvalidexternalidwithoutvalueLocation1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/admission-location"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/admission-task-valid-cleaning-completed-location-task-bundle-1"/>
+      </reference>
+      <name value="AdmissionTaskvalidcleaningcompletedlocationtaskBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Appointment"/>
+      </extension>
+      <reference>
+        <reference value="Appointment/checkin-appointment-invalid-duplicate-visit-status-appointment-1"/>
+      </reference>
+      <name value="CheckInAppointmentinvalidduplicatevisitstatusAppointment1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Appointment"/>
+      </extension>
+      <reference>
+        <reference value="Appointment/checkin-appointment-invalid-external-id-without-value-appointmen"/>
+      </reference>
+      <name value="CheckInAppointmentinvalidexternalidwithoutvalueAppointment1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Appointment"/>
+      </extension>
+      <reference>
+        <reference value="Appointment/checkin-appointment-invalid-filler-id-without-value-appointment"/>
+      </reference>
+      <name value="CheckInAppointmentinvalidfilleridwithoutvalueAppointment1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Appointment"/>
+      </extension>
+      <reference>
+        <reference value="Appointment/checkin-appointment-valid-appointment-only-with-visit-status-app"/>
+      </reference>
+      <name value="CheckInAppointmentvalidappointmentonlywithvisitstatusAppointment1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/checkin-appointment-valid-booking-with-service-bundle-1"/>
+      </reference>
+      <name value="CheckInAppointmentvalidbookingwithserviceBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Appointment"/>
+      </extension>
+      <reference>
+        <reference value="Appointment/checkin-appointment-valid-cancellation-status-only-appointment-1"/>
+      </reference>
+      <name value="CheckInAppointmentvalidcancellationstatusonlyAppointment1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Appointment"/>
+      </extension>
+      <reference>
+        <reference value="Appointment/checkin-appointment-valid-identifier-variants-appointment-1"/>
+      </reference>
+      <name value="CheckInAppointmentvalididentifiervariantsAppointment1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1"/>
+      </reference>
+      <name value="CheckInEncounterinvalidduplicatevisitstatusEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/checkin-encounter-invalid-encounter-inpatient-class-encounter-1"/>
+      </reference>
+      <name value="CheckInEncounterinvalidencounterinpatientclassEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/checkin-encounter-invalid-encounter-missing-subject-encounter-1"/>
+      </reference>
+      <name value="CheckInEncounterinvalidencountermissingsubjectEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en"/>
+      </reference>
+      <name value="CheckInEncounterinvalidencounterunknownvisitstatuscodeEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/checkin-encounter-invalid-encounter-visit-status-wrong-type-enco"/>
+      </reference>
+      <name value="CheckInEncounterinvalidencountervisitstatuswrongtypeEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1"/>
+      </reference>
+      <name value="CheckInEncountervalidcurrentstatuscodecasesBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/checkin-encounter-valid-encounter-linked-appointment-bundle-1"/>
+      </reference>
+      <name value="CheckInEncountervalidencounterlinkedappointmentBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/checkin-encounter-valid-encounter-only-with-patient-bundle-1"/>
+      </reference>
+      <name value="CheckInEncountervalidencounteronlywithpatientBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/checkin-encounter-valid-encounter-with-context-resources-bundle"/>
+      </reference>
+      <name value="CheckInEncountervalidencounterwithcontextresourcesBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/checkin-encounter-valid-encounter-with-referenced-patient-encoun"/>
+      </reference>
+      <name value="CheckInEncountervalidencounterwithreferencedpatientEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Encounter"/>
+      </extension>
+      <reference>
+        <reference value="Encounter/checkin-encounter-valid-waiting-between-care-activities-encounte"/>
+      </reference>
+      <name value="CheckInEncountervalidwaitingbetweencareactivitiesEncounter1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/checkin-location-invalid-external-id-without-value-location-1"/>
+      </reference>
+      <name value="CheckInLocationinvalidexternalidwithoutvalueLocation1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-location"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/checkin-location-invalid-point-of-care-without-value-location-1"/>
+      </reference>
+      <name value="CheckInLocationinvalidpointofcarewithoutvalueLocation1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-location"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/checkin-location-valid-clinic-location-1"/>
+      </reference>
+      <name value="CheckInLocationvalidclinicLocation1"/>
+      <description value="Synthetic outpatient clinic"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-location"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ServiceRequest"/>
+      </extension>
+      <reference>
+        <reference value="ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1"/>
+      </reference>
+      <name value="CheckInServiceRequestvalidscheduledserviceServiceRequest1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="AllergyIntolerance"/>
+      </extension>
+      <reference>
+        <reference value="AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al"/>
+      </reference>
+      <name value="ClinicalAllergyIntoleranceinvalidfragmentidwithoutvalueAllergyIntolerance1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="AllergyIntolerance"/>
+      </extension>
+      <reference>
+        <reference value="AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole"/>
+      </reference>
+      <name value="ClinicalAllergyIntolerancevalidadversereactionAllergyIntolerance1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Communication"/>
+      </extension>
+      <reference>
+        <reference value="Communication/clinical-communication-valid-lab-information-communication-1"/>
+      </reference>
+      <name value="ClinicalCommunicationvalidlabinformationCommunication1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-communication"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/clinical-conditionhealthy-valid-patient-context-condition-1"/>
+      </reference>
+      <name value="ClinicalConditionHealthyvalidpatientcontextCondition1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Condition-Healthy"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/clinical-condition-invalid-audit-id-as-integer-condition-1"/>
+      </reference>
+      <name value="ClinicalConditioninvalidauditidasintegerCondition1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-condition"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/clinical-condition-invalid-audit-name-as-string-condition-1"/>
+      </reference>
+      <name value="ClinicalConditioninvalidauditnameasstringCondition1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-condition"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/clinical-condition-invalid-audit-time-as-string-condition-1"/>
+      </reference>
+      <name value="ClinicalConditioninvalidaudittimeasstringCondition1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-condition"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/clinical-condition-invalid-critical-info-id-without-value-condit"/>
+      </reference>
+      <name value="ClinicalConditioninvalidcriticalinfoidwithoutvalueCondition1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-condition"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/clinical-condition-invalid-warning-as-string-condition-1"/>
+      </reference>
+      <name value="ClinicalConditioninvalidwarningasstringCondition1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-condition"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Condition"/>
+      </extension>
+      <reference>
+        <reference value="Condition/clinical-condition-valid-critical-information-condition-1"/>
+      </reference>
+      <name value="ClinicalConditionvalidcriticalinformationCondition1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-condition"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/clinical-condition-valid-single-patient-resource-collection-bund"/>
+      </reference>
+      <name value="ClinicalConditionvalidsinglepatientresourcecollectionBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Contract"/>
+      </extension>
+      <reference>
+        <reference value="Contract/clinical-contract-invalid-critical-info-id-without-value-contrac"/>
+      </reference>
+      <name value="ClinicalContractinvalidcriticalinfoidwithoutvalueContract1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-contract"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Contract"/>
+      </extension>
+      <reference>
+        <reference value="Contract/clinical-contract-valid-advance-directive-contract-1"/>
+      </reference>
+      <name value="ClinicalContractvalidadvancedirectiveContract1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-contract"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/clinical-device-invalid-critical-info-id-without-value-device-1"/>
+      </reference>
+      <name value="ClinicalDeviceinvalidcriticalinfoidwithoutvalueDevice1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-device"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/clinical-device-invalid-responsible-as-string-device-1"/>
+      </reference>
+      <name value="ClinicalDeviceinvalidresponsibleasstringDevice1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-device"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/clinical-device-valid-implant-device-1"/>
+      </reference>
+      <name value="ClinicalDevicevalidimplantDevice1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-device"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/clinical-observation-invalid-external-id-without-value-observati"/>
+      </reference>
+      <name value="ClinicalObservationinvalidexternalidwithoutvalueObservation1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/clinical-observation-valid-no-data-placeholder-observation-1"/>
+      </reference>
+      <name value="ClinicalObservationvalidnodataplaceholderObservation1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/clinical-observation-valid-score-with-components-observation-1"/>
+      </reference>
+      <name value="ClinicalObservationvalidscorewithcomponentsObservation1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Observation"/>
+      </extension>
+      <reference>
+        <reference value="Observation/clinical-observation-valid-text-result-observation-1"/>
+      </reference>
+      <name value="ClinicalObservationvalidtextresultObservation1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-observation"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1"/>
+      </reference>
+      <name value="ClinicalProcedureinvalidseverityasbooleanProcedure1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Procedure"/>
+      </extension>
+      <reference>
+        <reference value="Procedure/clinical-procedure-valid-treatment-procedure-1"/>
+      </reference>
+      <name value="ClinicalProcedurevalidtreatmentProcedure1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/dnvimatis-observation-bloodsample"/>
+        <reference value="StructureDefinition/admission-encounter"/>
       </reference>
-      <name value="Blodprøve"/>
-      <description value="Profil for vanlige blodprøver"/>
+      <name value="DNV Imatis Admission Encounter profile"/>
+      <description value="FHIR R4 Encounter profile. Its portable constraints are defined by the rules below."/>
       <exampleBoolean value="false"/>
     </resource>
     <resource>
@@ -272,22 +860,855 @@
         <valueString value="StructureDefinition:resource"/>
       </extension>
       <reference>
-        <reference value="StructureDefinition/dnvimatis-patient"/>
+        <reference value="StructureDefinition/admission-location"/>
       </reference>
-      <name value="Pasient"/>
-      <description value="Informasjon om pasienten, basert på no-basis."/>
+      <name value="DNV Imatis Admission Location profile"/>
+      <description value="FHIR R4 Location profile. Its portable constraints are defined by the rules below."/>
       <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/checkin-appointment"/>
+      </reference>
+      <name value="DNV Imatis Check-in Appointment profile"/>
+      <description value="FHIR R4 Appointment profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/checkin-encounter"/>
+      </reference>
+      <name value="DNV Imatis Check-in Encounter profile"/>
+      <description value="FHIR R4 Encounter profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/checkin-location"/>
+      </reference>
+      <name value="DNV Imatis Check-in Location profile"/>
+      <description value="FHIR R4 Location profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/checkin-service-request"/>
+      </reference>
+      <name value="DNV Imatis Check-in Service Request profile"/>
+      <description value="FHIR R4 ServiceRequest profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="CodeSystem"/>
+      </extension>
+      <reference>
+        <reference value="CodeSystem/checkin-visit-status"/>
+      </reference>
+      <name value="DNV Imatis Check-in Visit Status code system"/>
+      <description value="Defines the DNV Imatis workflow codes used by this FHIR guide."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/checkin-visit-status"/>
+      </reference>
+      <name value="DNV Imatis Check-in Visit Status extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="ValueSet"/>
+      </extension>
+      <reference>
+        <reference value="ValueSet/checkin-visit-status"/>
+      </reference>
+      <name value="DNV Imatis Check-in Visit Status value set"/>
+      <description value="Includes the codes defined by the associated DNV Imatis code system."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/clinical-allergy-intolerance"/>
+      </reference>
+      <name value="DNV Imatis Clinical Allergy Intolerance profile"/>
+      <description value="FHIR R4 AllergyIntolerance profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/clinical-communication"/>
+      </reference>
+      <name value="DNV Imatis Clinical Communication profile"/>
+      <description value="FHIR R4 Communication profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/clinical-condition"/>
+      </reference>
+      <name value="DNV Imatis Clinical Condition profile"/>
+      <description value="FHIR R4 Condition profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/clinical-contract"/>
+      </reference>
+      <name value="DNV Imatis Clinical Contract profile"/>
+      <description value="FHIR R4 Contract profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/clinical-device"/>
+      </reference>
+      <name value="DNV Imatis Clinical Device profile"/>
+      <description value="FHIR R4 Device profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/clinical-observation"/>
+      </reference>
+      <name value="DNV Imatis Clinical Observation profile"/>
+      <description value="FHIR R4 Observation profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/clinical-procedure"/>
+      </reference>
+      <name value="DNV Imatis Clinical Procedure profile"/>
+      <description value="FHIR R4 Procedure profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/communication-AlarmPriority"/>
+      </reference>
+      <name value="DNV Imatis Communication Alarm Priority extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/communication-AlarmValue"/>
+      </reference>
+      <name value="DNV Imatis Communication Alarm Value extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/communication-ExternalAlarmCode"/>
+      </reference>
+      <name value="DNV Imatis Communication External Alarm Code extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/communication-ExternalAlarmCodeText"/>
+      </reference>
+      <name value="DNV Imatis Communication External Alarm Code Text extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/communication-ExternalAlarmText"/>
+      </reference>
+      <name value="DNV Imatis Communication External Alarm Text extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/communication-InternalAlarmCode"/>
+      </reference>
+      <name value="DNV Imatis Communication Internal Alarm Code extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/communication-InternalAlarmText"/>
+      </reference>
+      <name value="DNV Imatis Communication Internal Alarm Text extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/Condition-Healthy"/>
+      </reference>
+      <name value="DNV Imatis Condition Healthy profile"/>
+      <description value="FHIR R4 Condition profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/device-DefaultLocationItemId"/>
+      </reference>
+      <name value="DNV Imatis Device Default Location Item Id extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/device-ExternalId"/>
+      </reference>
+      <name value="DNV Imatis Device External Id extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/device-LogicalLocation"/>
+      </reference>
+      <name value="DNV Imatis Device Logical Location extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/device-LogicalLocationPrevious"/>
+      </reference>
+      <name value="DNV Imatis Device Logical Location Previous extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/device-LogicalZoneLocation"/>
+      </reference>
+      <name value="DNV Imatis Device Logical Zone Location extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/device-LogicalZoneLocationPrevious"/>
+      </reference>
+      <name value="DNV Imatis Device Logical Zone Location Previous extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/encounter-intensiveCareTransferPlanned"/>
+      </reference>
+      <name value="DNV Imatis Encounter Intensive Care Transfer Planned extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/encounter-note"/>
+      </reference>
+      <name value="DNV Imatis Encounter Note extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/encounter-requiresCompanion"/>
+      </reference>
+      <name value="DNV Imatis Encounter Requires Companion extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/encounter-visitdescription"/>
+      </reference>
+      <name value="DNV Imatis Encounter Visitdescription extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/location-housekeepingtasktype"/>
+      </reference>
+      <name value="DNV Imatis Location Housekeepingtasktype extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/location-itemExternalId"/>
+      </reference>
+      <name value="DNV Imatis Location Item External Id extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/location-Source"/>
+      </reference>
+      <name value="DNV Imatis Location Source extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/location-source-lowercase"/>
+      </reference>
+      <name value="DNV Imatis Location Source Lowercase extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/media-CommunicationExternalId"/>
+      </reference>
+      <name value="DNV Imatis Media Communication External Id extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/media-VisualizationId"/>
+      </reference>
+      <name value="DNV Imatis Media Visualization Id extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/nursecall-communication"/>
+      </reference>
+      <name value="DNV Imatis Nurse Call Communication profile"/>
+      <description value="FHIR R4 Communication profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/nursecall-device"/>
+      </reference>
+      <name value="DNV Imatis Nurse Call Device profile"/>
+      <description value="FHIR R4 Device profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/nursecall-location"/>
+      </reference>
+      <name value="DNV Imatis Nurse Call Location profile"/>
+      <description value="FHIR R4 Location profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/nursecall-media"/>
+      </reference>
+      <name value="DNV Imatis Nurse Call Media profile"/>
+      <description value="FHIR R4 Media profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/origin"/>
+      </reference>
+      <name value="DNV Imatis Origin extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/patient-identity"/>
+      </reference>
+      <name value="DNV Imatis Patient Identity profile"/>
+      <description value="FHIR R4 Patient profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/patient-note"/>
+      </reference>
+      <name value="DNV Imatis Patient Note extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/task-CategoryName"/>
+      </reference>
+      <name value="DNV Imatis Task Category Name extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/task-ExternalStatus"/>
+      </reference>
+      <name value="DNV Imatis Task External Status extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/task-InfectionStatus"/>
+      </reference>
+      <name value="DNV Imatis Task Infection Status extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:resource"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/Task"/>
+      </reference>
+      <name value="DNV Imatis Task profile"/>
+      <description value="FHIR R4 Task profile. Its portable constraints are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="StructureDefinition:extension"/>
+      </extension>
+      <reference>
+        <reference value="StructureDefinition/task-TypeName"/>
+      </reference>
+      <name value="DNV Imatis Task Type Name extension"/>
+      <description value="FHIR R4 extension definition. Its context, value type, and cardinality are defined by the rules below."/>
+      <exampleBoolean value="false"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Communication"/>
+      </extension>
+      <reference>
+        <reference value="Communication/nursecall-communication-invalid-alarm-priority-wrong-type-commun"/>
+      </reference>
+      <name value="NurseCallCommunicationinvalidalarmprioritywrongtypeCommunication1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Communication"/>
+      </extension>
+      <reference>
+        <reference value="Communication/nursecall-communication-invalid-external-code-wrong-type-communi"/>
+      </reference>
+      <name value="NurseCallCommunicationinvalidexternalcodewrongtypeCommunication1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/nursecall-communication-valid-alert-with-media-bundle-1"/>
+      </reference>
+      <name value="NurseCallCommunicationvalidalertwithmediaBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Communication"/>
+      </extension>
+      <reference>
+        <reference value="Communication/nursecall-communication-valid-api-search-readback-communication"/>
+      </reference>
+      <name value="NurseCallCommunicationvalidapisearchreadbackCommunication1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/nursecall-device-invalid-duplicate-default-location-device-1"/>
+      </reference>
+      <name value="NurseCallDeviceinvalidduplicatedefaultlocationDevice1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-device"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/nursecall-device-invalid-logical-location-wrong-type-device-1"/>
+      </reference>
+      <name value="NurseCallDeviceinvalidlogicallocationwrongtypeDevice1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-device"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Device"/>
+      </extension>
+      <reference>
+        <reference value="Device/nursecall-device-valid-centrak-sync-device-1"/>
+      </reference>
+      <name value="NurseCallDevicevalidcentraksyncDevice1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-device"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1"/>
+      </reference>
+      <name value="NurseCallDevicevalidmoveandzonechangesBundle1"/>
+      <exampleBoolean value="true"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/nursecall-location-invalid-external-id-without-value-location-1"/>
+      </reference>
+      <name value="NurseCallLocationinvalidexternalidwithoutvalueLocation1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-location"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Location"/>
+      </extension>
+      <reference>
+        <reference value="Location/nursecall-location-valid-api-location-location-1"/>
+      </reference>
+      <name value="NurseCallLocationvalidapilocationLocation1"/>
+      <description value="Synthetic physical position"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-location"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Media"/>
+      </extension>
+      <reference>
+        <reference value="Media/nursecall-media-invalid-visualization-id-wrong-type-media-1"/>
+      </reference>
+      <name value="NurseCallMediainvalidvisualizationidwrongtypeMedia1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/nursecall-media"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Bundle"/>
+      </extension>
+      <reference>
+        <reference value="Bundle/nursecall-media-valid-api-image-bundle-bundle-1"/>
+      </reference>
+      <name value="NurseCallMediavalidapiimagebundleBundle1"/>
+      <exampleBoolean value="true"/>
     </resource>
     <resource>
       <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
         <valueString value="Patient"/>
       </extension>
       <reference>
-        <reference value="Patient/Pasient-1"/>
+        <reference value="Patient/patientidentity-patient-invalid-mrnumber-without-value-patient-1"/>
       </reference>
-      <name value="Pasient-1"/>
-      <description value="Eksempel på norsk pasient med fødselsnummer, navn og kontaktinformasjon"/>
-      <exampleCanonical value="http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/dnvimatis-patient"/>
+      <name value="PatientIdentityPatientinvalidmrnumberwithoutvaluePatient1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/patient-identity"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/patientidentity-patient-invalid-national-identity-without-value"/>
+      </reference>
+      <name value="PatientIdentityPatientinvalidnationalidentitywithoutvaluePatient1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/patient-identity"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/patientidentity-patient-invalid-repeated-note-comment-patient-1"/>
+      </reference>
+      <name value="PatientIdentityPatientinvalidrepeatednotecommentPatient1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/patient-identity"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/patientidentity-patient-invalid-temporary-identity-without-value"/>
+      </reference>
+      <name value="PatientIdentityPatientinvalidtemporaryidentitywithoutvaluePatient1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/patient-identity"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/patientidentity-patient-valid-critical-info-trigger-identifiers"/>
+      </reference>
+      <name value="PatientIdentityPatientvalidcriticalinfotriggeridentifiersPatient1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/patient-identity"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Patient"/>
+      </extension>
+      <reference>
+        <reference value="Patient/patientidentity-patient-valid-patient-notes-patient-1"/>
+      </reference>
+      <name value="PatientIdentityPatientvalidpatientnotesPatient1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/patient-identity"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-invalid-duplicate-category-name-task-1"/>
+      </reference>
+      <name value="TasksTaskinvalidduplicatecategorynameTask1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-invalid-identifier-without-value-task-1"/>
+      </reference>
+      <name value="TasksTaskinvalididentifierwithoutvalueTask1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-invalid-wrong-extension-type-task-1"/>
+      </reference>
+      <name value="TasksTaskinvalidwrongextensiontypeTask1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-invalid-wrong-input-type-task-1"/>
+      </reference>
+      <name value="TasksTaskinvalidwronginputtypeTask1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-invalid-wrong-type-name-value-task-1"/>
+      </reference>
+      <name value="TasksTaskinvalidwrongtypenamevalueTask1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-valid-complete-existing-task-task-1"/>
+      </reference>
+      <name value="TasksTaskvalidcompleteexistingtaskTask1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-valid-create-with-location-type-task-1"/>
+      </reference>
+      <name value="TasksTaskvalidcreatewithlocationtypeTask1"/>
+      <description value="Synthetic housekeeping task using Location fallback"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-valid-create-with-type-name-task-1"/>
+      </reference>
+      <name value="TasksTaskvalidcreatewithtypenameTask1"/>
+      <description value="Synthetic housekeeping task"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-valid-minimal-task-1"/>
+      </reference>
+      <name value="TasksTaskvalidminimalTask1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-valid-readback-with-all-inputs-task-1"/>
+      </reference>
+      <name value="TasksTaskvalidreadbackwithallinputsTask1"/>
+      <description value="Synthetic patient transport task"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
+    </resource>
+    <resource>
+      <extension url="http://hl7.org/fhir/tools/StructureDefinition/resource-information">
+        <valueString value="Task"/>
+      </extension>
+      <reference>
+        <reference value="Task/tasks-task-valid-with-observed-extensions-task-1"/>
+      </reference>
+      <name value="TasksTaskvalidwithobservedextensionsTask1"/>
+      <exampleCanonical value="http://dnvimatis.com/fhir/StructureDefinition/Task"/>
     </resource>
     <page>
       <nameUrl value="toc.html"/>
@@ -296,6 +1717,26 @@
       <page>
         <nameUrl value="index.html"/>
         <title value="Home"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="examples.html"/>
+        <title value="Examples"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="migration.html"/>
+        <title value="Migration"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="profiles.html"/>
+        <title value="Profiles"/>
+        <generation value="markdown"/>
+      </page>
+      <page>
+        <nameUrl value="validation.html"/>
+        <title value="Validation"/>
         <generation value="markdown"/>
       </page>
     </page>

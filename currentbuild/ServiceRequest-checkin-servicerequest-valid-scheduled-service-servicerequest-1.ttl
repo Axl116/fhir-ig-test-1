@@ -1,0 +1,50 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1> a fhir:ServiceRequest ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "checkin-servicerequest-valid-scheduled-service-servicerequest-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ServiceRequest checkin-servicerequest-valid-scheduled-service-servicerequest-1</b></p><a name=\"checkin-servicerequest-valid-scheduled-service-servicerequest-1\"> </a><a name=\"hccheckin-servicerequest-valid-scheduled-service-servicerequest-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-service-request.html\">DNV Imatis Check-in Service Request profile</a></p></div><p><b>status</b>: Active</p><p><b>intent</b>: Filler Order</p><p><b>code</b>: <span title=\"Codes:{http://example.com/v2-to-fhir-converter/CodeSystem/SSN SYNTHETIC-SERVICE}\">Synthetic consultation</span></p><p><b>subject</b>: Synthetic patient</p><p><b>occurrence</b>: 2026-01-15 09:30:00+0000</p><p><b>note</b>: , </p><blockquote><div><p>First synthetic service note</p>\n</div></blockquote><blockquote><div><p>Second synthetic service note</p>\n</div></blockquote></div>"
+  ] ;
+  fhir:ServiceRequest.status [ fhir:value "active"] ;
+  fhir:ServiceRequest.intent [ fhir:value "filler-order"] ;
+  fhir:ServiceRequest.code [
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "http://example.com/v2-to-fhir-converter/CodeSystem/SSN" ] ;
+       fhir:Coding.code [ fhir:value "SYNTHETIC-SERVICE" ] ;
+       fhir:Coding.display [ fhir:value "Synthetic consultation" ]
+     ]
+  ] ;
+  fhir:ServiceRequest.subject [
+     fhir:Reference.display [ fhir:value "Synthetic patient" ]
+  ] ;
+  fhir:ServiceRequest.occurrenceDateTime [ fhir:value "2026-01-15T09:30:00Z"^^xsd:dateTime] ;
+  fhir:ServiceRequest.note [
+     fhir:index 0 ;
+     fhir:Annotation.text [ fhir:value "First synthetic service note" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Annotation.text [ fhir:value "Second synthetic service note" ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

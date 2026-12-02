@@ -1,5 +1,17 @@
 {
   "codeSystems" : [{
+    "url" : "http://dnvimatis.com/fhir/ValueSet/checkin-visit-status",
+    "version" : "0.1.0",
+    "status" : "draft",
+    "name" : "DnvCheckinVisitStatusValueSet",
+    "title" : "DNV Imatis Check-in Visit Status value set",
+    "description" : "Includes the codes defined by the associated DNV Imatis code system.",
+    "systems" : ["http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-visit-status.html" : "DNV Imatis Check-in Visit Status extension"
+  },
+  {
     "url" : "http://hl7.org/fhir/ValueSet/administrative-gender",
     "version" : "4.0.1",
     "status" : "active",
@@ -11,7 +23,133 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-patient.html" : "Pasient"
+    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/allergy-intolerance-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AllergyIntoleranceCategory",
+    "title" : "AllergyIntoleranceCategory",
+    "description" : "Category of an identified substance associated with allergies or intolerances.",
+    "systems" : ["http://hl7.org/fhir/allergy-intolerance-category"],
+    "oids" : ["2.16.840.1.113883.4.642.3.133"],
+    "sources" : ["2.16.840.1.113883.4.642.3.133"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/allergy-intolerance-criticality",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AllergyIntoleranceCriticality",
+    "title" : "AllergyIntoleranceCriticality",
+    "description" : "Estimate of the potential clinical harm, or seriousness, of a reaction to an identified substance.",
+    "systems" : ["http://hl7.org/fhir/allergy-intolerance-criticality"],
+    "oids" : ["2.16.840.1.113883.4.642.3.129"],
+    "sources" : ["2.16.840.1.113883.4.642.3.129"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/allergy-intolerance-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AllergyIntoleranceType",
+    "title" : "AllergyIntoleranceType",
+    "description" : "Identification of the underlying physiological mechanism for a Reaction Risk.",
+    "systems" : ["http://hl7.org/fhir/allergy-intolerance-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.131"],
+    "sources" : ["2.16.840.1.113883.4.642.3.131"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/allergyintolerance-clinical",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AllergyIntoleranceClinicalStatusCodes",
+    "title" : "AllergyIntolerance Clinical Status Codes",
+    "description" : "Preferred value set for AllergyIntolerance Clinical Status.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/allergyintolerance-clinical"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1372"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1372"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/allergyintolerance-code",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AllergyIntoleranceSubstance/Product,ConditionAndNegationCodes",
+    "title" : "AllergyIntolerance Substance/Product, Condition and Negation Codes",
+    "description" : "This value set includes concept codes for specific substances/pharmaceutical products, allergy or intolerance conditions, and negation/exclusion codes to specify the absence of specific types of allergies or intolerances.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.137"],
+    "sources" : ["2.16.840.1.113883.4.642.3.137"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/allergyintolerance-verification",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AllergyIntoleranceVerificationStatusCodes",
+    "title" : "AllergyIntolerance Verification Status Codes",
+    "description" : "Preferred value set for AllergyIntolerance Verification Status.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/allergyintolerance-verification"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1370"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1370"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/appointment-cancellation-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AppointmentCancellationReason",
+    "title" : "Appointment cancellation reason",
+    "description" : "This example value set defines a set of reasons for the cancellation of an appointment.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/appointment-cancellation-reason"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1381"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1381"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/appointmentstatus",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AppointmentStatus",
+    "title" : "AppointmentStatus",
+    "description" : "The free/busy status of an appointment.",
+    "systems" : ["http://hl7.org/fhir/appointmentstatus"],
+    "oids" : ["2.16.840.1.113883.4.642.3.484"],
+    "sources" : ["2.16.840.1.113883.4.642.3.484"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/asset-availability",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceAssetAvailiabilityCodes",
+    "title" : "Contract Resource Asset Availiability codes",
+    "description" : "This value set has asset availability codes.",
+    "systems" : ["http://hl7.org/fhir/asset-availability"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1295"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1295"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/body-site",
@@ -25,7 +163,560 @@
     "sources" : ["2.16.840.1.113883.4.642.3.141"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-observation-bloodsample.html" : "Blodprøve"
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/c80-practice-codes",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "PracticeSettingCodeValueSet",
+    "title" : "Practice Setting Code Value Set",
+    "description" : "This is the code representing the clinical specialty of the clinician or provider who interacted with, treated, or provided a service to/for the patient. The value set used for clinical specialty has been limited by HITSP to the value set reproduced from HITSP C80 Table 2-149 Clinical Specialty Value Set Definition.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.3.88.12.80.72"],
+    "sources" : ["2.16.840.1.113883.3.88.12.80.72"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/clinical-findings",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SNOMEDCTClinicalFindings",
+    "title" : "SNOMED CT Clinical Findings",
+    "description" : "This value set includes all the \"Clinical finding\" [SNOMED CT](http://snomed.info/sct) codes - concepts where concept is-a 404684003 (Clinical finding (finding)).",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.232"],
+    "sources" : ["2.16.840.1.113883.4.642.3.232"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/communication-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CommunicationCategory",
+    "title" : "CommunicationCategory",
+    "description" : "Codes for general categories of communications such as alerts, instructions, etc.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/communication-category"],
+    "oids" : ["2.16.840.1.113883.4.642.3.172"],
+    "sources" : ["2.16.840.1.113883.4.642.3.172"],
+    "uses" : {
+    },
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/communication-not-done-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CommunicationNotDoneReason",
+    "title" : "CommunicationNotDoneReason",
+    "description" : "Codes for the reason why a communication did not happen.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/communication-not-done-reason"],
+    "oids" : ["2.16.840.1.113883.4.642.3.174"],
+    "sources" : ["2.16.840.1.113883.4.642.3.174"],
+    "uses" : {
+    },
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/communication-topic",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "CommunicationTopic",
+    "title" : "CommunicationTopic",
+    "description" : "Codes describing the purpose or content of the communication.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/communication-topic"],
+    "oids" : ["2.16.840.1.113883.4.642.3.983"],
+    "sources" : ["2.16.840.1.113883.4.642.3.983"],
+    "uses" : {
+    },
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/condition-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ConditionCategoryCodes",
+    "title" : "Condition Category Codes",
+    "description" : "Preferred value set for Condition Categories.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/condition-category"],
+    "oids" : ["2.16.840.1.113883.4.642.3.162"],
+    "sources" : ["2.16.840.1.113883.4.642.3.162"],
+    "uses" : {
+    },
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/condition-clinical",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ConditionClinicalStatusCodes",
+    "title" : "Condition Clinical Status Codes",
+    "description" : "Preferred value set for Condition Clinical Status.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/condition-clinical"],
+    "oids" : ["2.16.840.1.113883.4.642.3.164"],
+    "sources" : ["2.16.840.1.113883.4.642.3.164"],
+    "uses" : {
+    },
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/condition-code",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "Condition/Problem/DiagnosisCodes",
+    "title" : "Condition/Problem/Diagnosis Codes",
+    "description" : "Example value set for Condition/Problem/Diagnosis codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.161"],
+    "sources" : ["2.16.840.1.113883.4.642.3.161"],
+    "uses" : {
+    },
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/condition-severity",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "Condition/DiagnosisSeverity",
+    "title" : "Condition/Diagnosis Severity",
+    "description" : "Preferred value set for Condition/Diagnosis severity grading.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.168"],
+    "sources" : ["2.16.840.1.113883.4.642.3.168"],
+    "uses" : {
+    },
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/condition-stage",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ConditionStage",
+    "title" : "Condition Stage",
+    "description" : "Example value set for stages of cancer and other conditions.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.170"],
+    "sources" : ["2.16.840.1.113883.4.642.3.170"],
+    "uses" : {
+    },
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/condition-stage-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ConditionStageType",
+    "title" : "Condition Stage Type",
+    "description" : "Example value set for the type of stages of cancer and other conditions",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.171"],
+    "sources" : ["2.16.840.1.113883.4.642.3.171"],
+    "uses" : {
+    },
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/condition-ver-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ConditionVerificationStatus",
+    "title" : "ConditionVerificationStatus",
+    "description" : "The verification status to support or decline the clinical status of the condition or diagnosis.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/condition-ver-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.166"],
+    "sources" : ["2.16.840.1.113883.4.642.3.166"],
+    "uses" : {
+    },
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/consent-content-class",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ConsentContentClass",
+    "title" : "Consent Content Class",
+    "description" : "This value set includes the FHIR resource types, along with some other important content class codes",
+    "systems" : ["urn:ietf:rfc:3986",
+    "urn:ietf:bcp:13",
+    "http://hl7.org/fhir/resource-types",
+    "http://ihe.net/fhir/ValueSet/IHE.FormatCode.codesystem"],
+    "oids" : ["2.16.840.1.113883.4.642.3.747"],
+    "sources" : ["2.16.840.1.113883.4.642.3.747"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-action",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractActionCodes",
+    "title" : "Contract Action Codes",
+    "description" : "This value set includes sample Contract Action codes.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contractaction"],
+    "oids" : ["2.16.840.1.113883.4.642.3.739"],
+    "sources" : ["2.16.840.1.113883.4.642.3.739"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-actionstatus",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceActionStatusCodes",
+    "title" : "Contract Resource Action Status codes",
+    "description" : "This value set contract specific codes for action status.",
+    "systems" : ["http://hl7.org/fhir/contract-action-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1303"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1303"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-actorrole",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractActorRoleCodes",
+    "title" : "Contract Actor Role Codes",
+    "description" : "This value set includes sample Contract Actor Role codes.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contractactorrole"],
+    "oids" : ["2.16.840.1.113883.4.642.3.741"],
+    "sources" : ["2.16.840.1.113883.4.642.3.741"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-assetcontext",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceAssetContextCodes",
+    "title" : "Contract Resource Asset Context codes",
+    "description" : "This value set contract specific codes for asset context.",
+    "systems" : ["http://hl7.org/fhir/contract-asset-context"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1297"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1297"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-assetscope",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceAssetScopeCodes",
+    "title" : "Contract Resource Asset Scope codes",
+    "description" : "This value set contract specific codes for asset scope.",
+    "systems" : ["http://hl7.org/fhir/contract-asset-scope"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1293"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1293"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-assetsubtype",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceAssetSub-TypeCodes",
+    "title" : "Contract Resource Asset Sub-Type codes",
+    "description" : "This value set contract specific codes for asset subtype.",
+    "systems" : ["http://hl7.org/fhir/contract-asset-subtype"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1301"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1301"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-assettype",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceAssetTypeCodes",
+    "title" : "Contract Resource Asset Type codes",
+    "description" : "This value set contract specific codes for asset type.",
+    "systems" : ["http://hl7.org/fhir/contract-asset-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1299"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1299"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-content-derivative",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractContentDerivationCodes",
+    "title" : "Contract Content Derivation Codes",
+    "description" : "This is an example set of Content Derivative type codes, which represent the minimal content derived from the basal information source at a specific stage in its lifecycle, which is sufficient to manage that source information, for example, in a repository, registry, processes and workflows, for making access control decisions, and providing query responses.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contract-content-derivative"],
+    "oids" : ["2.16.840.1.113883.4.642.3.745"],
+    "sources" : ["2.16.840.1.113883.4.642.3.745"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-decision-mode",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceDecisionModeCodes",
+    "title" : "Contract Resource Decision Mode codes",
+    "description" : "This value set contract specific codes for decision modes.",
+    "systems" : ["http://hl7.org/fhir/contract-decision-mode"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1291"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1291"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-definition-subtype",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceDefinitionSubtypeCodes",
+    "title" : "Contract Resource Definition Subtype codes",
+    "description" : "This value set contract specific codes for status.",
+    "systems" : ["http://hl7.org/fhir/contract-definition-subtype"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1212"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1212"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-definition-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceDefinitionTypeCodes",
+    "title" : "Contract Resource Definition Type codes",
+    "description" : "This value set contract specific codes for status.",
+    "systems" : ["http://hl7.org/fhir/contract-definition-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1210"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1210"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-expiration-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceExpirationTypeCodes",
+    "title" : "Contract Resource Expiration Type codes",
+    "description" : "This value set contract specific codes for status.",
+    "systems" : ["http://hl7.org/fhir/contract-expiration-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1214"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1214"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-legalstate",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceLegalStateCodes",
+    "title" : "Contract Resource Legal State codes",
+    "description" : "This value set contract specific codes for status.",
+    "systems" : ["http://hl7.org/fhir/contract-legalstate"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1206"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1206"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-party-role",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourcePartyRoleCodes",
+    "title" : "Contract Resource Party Role codes",
+    "description" : "This value set contract specific codes for offer party participation.",
+    "systems" : ["http://hl7.org/fhir/contract-party-role"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1224"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1224"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-publicationstatus",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourcePublicationStatusCodes",
+    "title" : "Contract Resource Publication Status codes",
+    "description" : "This value set contract specific codes for status.",
+    "systems" : ["http://hl7.org/fhir/contract-publicationstatus"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1208"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1208"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-scope",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceScopeCodes",
+    "title" : "Contract Resource Scope codes",
+    "description" : "This value set contract specific codes for scope.",
+    "systems" : ["http://hl7.org/fhir/contract-scope"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1216"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1216"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-security-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceScopeCodes",
+    "title" : "Contract Resource Scope codes",
+    "description" : "This value set contract specific codes for security category.",
+    "systems" : ["http://hl7.org/fhir/contract-security-category"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1220"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1220"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-security-classification",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceScopeCodes",
+    "title" : "Contract Resource Scope codes",
+    "description" : "This value set contract specific codes for security classification.",
+    "systems" : ["http://hl7.org/fhir/contract-security-classification"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1218"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1218"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-security-control",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceSecurityControlCodes",
+    "title" : "Contract Resource Security Control codes",
+    "description" : "This value set contract specific codes for security control.",
+    "systems" : ["http://hl7.org/fhir/contract-security-control"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1222"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1222"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-signer-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractSignerTypeCodes",
+    "title" : "Contract Signer Type Codes",
+    "description" : "This value set includes sample Contract Signer Type codes.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contractsignertypecodes"],
+    "oids" : ["2.16.840.1.113883.4.642.3.737"],
+    "sources" : ["2.16.840.1.113883.4.642.3.737"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractResourceStatusCodes",
+    "title" : "Contract Resource Status Codes",
+    "description" : "This value set contract specific codes for status.",
+    "systems" : ["http://hl7.org/fhir/contract-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.743"],
+    "sources" : ["2.16.840.1.113883.4.642.3.743"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-subtype",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractSubtypeCodes",
+    "title" : "Contract Subtype Codes",
+    "description" : "This value set includes sample Contract Subtype codes.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contractsubtypecodes"],
+    "oids" : ["2.16.840.1.113883.4.642.3.731"],
+    "sources" : ["2.16.840.1.113883.4.642.3.731"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-term-subtype",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractTermSubtypeCodes",
+    "title" : "Contract Term Subtype Codes",
+    "description" : "This value set includes sample Contract Term SubType codes.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contracttermsubtypecodes"],
+    "oids" : ["2.16.840.1.113883.4.642.3.735"],
+    "sources" : ["2.16.840.1.113883.4.642.3.735"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-term-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractTermTypeCodes",
+    "title" : "Contract Term Type Codes",
+    "description" : "This value set includes sample Contract Term Type codes.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contracttermtypecodes"],
+    "oids" : ["2.16.840.1.113883.4.642.3.733"],
+    "sources" : ["2.16.840.1.113883.4.642.3.733"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/contract-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ContractTypeCodes",
+    "title" : "Contract Type Codes",
+    "description" : "This value set includes sample Contract Type codes.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/contract-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.729"],
+    "sources" : ["2.16.840.1.113883.4.642.3.729"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/data-absent-reason",
@@ -39,7 +730,297 @@
     "sources" : ["2.16.840.1.113883.4.642.3.5"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-observation-bloodsample.html" : "Blodprøve"
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/days-of-week",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "DaysOfWeek",
+    "title" : "DaysOfWeek",
+    "description" : "The days of the week.",
+    "systems" : ["http://hl7.org/fhir/days-of-week"],
+    "oids" : ["2.16.840.1.113883.4.642.3.512"],
+    "sources" : ["2.16.840.1.113883.4.642.3.512"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-action",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureDeviceActionCodes",
+    "title" : "Procedure Device Action Codes",
+    "description" : "Example codes indicating the change that happened to the device during the procedure.  Note that these are in no way complete and might not even be appropriate for some uses.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.425"],
+    "sources" : ["2.16.840.1.113883.4.642.3.425"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-kind",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRDeviceTypes",
+    "title" : "FHIR Device Types",
+    "description" : "Codes used to identify medical devices. Includes concepts from SNOMED CT (http://www.snomed.org/) where concept is-a 49062001 (Device)  and is provided as a suggestive example.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.208"],
+    "sources" : ["2.16.840.1.113883.4.642.3.208"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-nametype",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DeviceNameType",
+    "title" : "DeviceNameType",
+    "description" : "The type of name the device is referred by.",
+    "systems" : ["http://hl7.org/fhir/device-nametype"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1083"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1083"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRDeviceStatus",
+    "title" : "FHIRDeviceStatus",
+    "description" : "The availability status of the device.",
+    "systems" : ["http://hl7.org/fhir/device-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.209"],
+    "sources" : ["2.16.840.1.113883.4.642.3.209"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-status-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "FHIRDeviceStatusReason",
+    "title" : "FHIRDeviceStatusReason",
+    "description" : "The availability status reason of the device.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/device-status-reason"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1081"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1081"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/device-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DeviceType",
+    "title" : "Device Type",
+    "description" : "Codes used to identify medical devices. Includes concepts from SNOMED CT (http://www.snomed.org/) where concept is-a 49062001 (Device)  and is provided as a suggestive example.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1376"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1376"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/diagnosis-role",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DiagnosisRole",
+    "title" : "DiagnosisRole",
+    "description" : "This value set defines a set of codes that can be used to express the role of a diagnosis on the Encounter or EpisodeOfCare record.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/diagnosis-role"],
+    "oids" : ["2.16.840.1.113883.4.642.3.49"],
+    "sources" : ["2.16.840.1.113883.4.642.3.49"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-admit-source",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AdmitSource",
+    "title" : "Admit source",
+    "description" : "This value set defines a set of codes that can be used to indicate from where the patient came in.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/admit-source"],
+    "oids" : ["2.16.840.1.113883.4.642.3.257"],
+    "sources" : ["2.16.840.1.113883.4.642.3.257"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-diet",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "Diet",
+    "title" : "Diet",
+    "description" : "This value set defines a set of codes that can be used to indicate dietary preferences or restrictions a patient may have.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/diet"],
+    "oids" : ["2.16.840.1.113883.4.642.3.255"],
+    "sources" : ["2.16.840.1.113883.4.642.3.255"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-discharge-disposition",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "DischargeDisposition",
+    "title" : "Discharge disposition",
+    "description" : "This value set defines a set of codes that can be used to where the patient left the hospital.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/discharge-disposition"],
+    "oids" : ["2.16.840.1.113883.4.642.3.259"],
+    "sources" : ["2.16.840.1.113883.4.642.3.259"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-location-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EncounterLocationStatus",
+    "title" : "EncounterLocationStatus",
+    "description" : "The status of the location.",
+    "systems" : ["http://hl7.org/fhir/encounter-location-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.262"],
+    "sources" : ["2.16.840.1.113883.4.642.3.262"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-participant-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ParticipantType",
+    "title" : "Participant type",
+    "description" : "This value set defines a set of codes that can be used to indicate how an individual participates in an encounter.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/participant-type",
+    "http://terminology.hl7.org/CodeSystem/v3-ParticipationType"],
+    "oids" : ["2.16.840.1.113883.4.642.3.250"],
+    "sources" : ["2.16.840.1.113883.4.642.3.250"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EncounterReasonCodes",
+    "title" : "Encounter Reason Codes",
+    "description" : "This examples value set defines the set of codes that can be used to indicate reasons for an encounter.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.261"],
+    "sources" : ["2.16.840.1.113883.4.642.3.261"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-special-arrangements",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecialArrangements",
+    "title" : "Special arrangements",
+    "description" : "This value set defines a set of codes that can be used to indicate the kinds of special arrangements in place for a patients visit.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/encounter-special-arrangements"],
+    "oids" : ["2.16.840.1.113883.4.642.3.253"],
+    "sources" : ["2.16.840.1.113883.4.642.3.253"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-special-courtesy",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SpecialCourtesy",
+    "title" : "Special courtesy",
+    "description" : "This value set defines a set of codes that can be used to indicate special courtesies provided to the patient.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-EncounterSpecialCourtesy",
+    "http://terminology.hl7.org/CodeSystem/v3-NullFlavor"],
+    "oids" : ["2.16.840.1.113883.4.642.3.252"],
+    "sources" : ["2.16.840.1.113883.4.642.3.252"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EncounterStatus",
+    "title" : "EncounterStatus",
+    "description" : "Current state of the encounter.",
+    "systems" : ["http://hl7.org/fhir/encounter-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.246"],
+    "sources" : ["2.16.840.1.113883.4.642.3.246"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/encounter-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EncounterType",
+    "title" : "Encounter type",
+    "description" : "This example value set defines a set of codes that can be used to indicate the type of encounter: a specific code indicating type of service provided.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/encounter-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.248"],
+    "sources" : ["2.16.840.1.113883.4.642.3.248"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/event-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "EventStatus",
+    "title" : "EventStatus",
+    "description" : "Codes identifying the lifecycle stage of an event.",
+    "systems" : ["http://hl7.org/fhir/event-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.109"],
+    "sources" : ["2.16.840.1.113883.4.642.3.109"],
+    "uses" : {
+    },
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-type",
@@ -53,7 +1034,24 @@
     "sources" : ["2.16.840.1.113883.4.642.3.45"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-patient.html" : "Pasient"
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile",
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile",
+    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile",
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
@@ -67,7 +1065,24 @@
     "sources" : ["2.16.840.1.113883.4.642.3.57"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-patient.html" : "Pasient"
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile",
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile",
+    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile",
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -81,8 +1096,26 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-patient.html" : "Pasient",
-    "StructureDefinition-dnvimatis-observation-bloodsample.html" : "Blodprøve"
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile",
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile",
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile",
+    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile",
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/link-type",
@@ -96,7 +1129,72 @@
     "sources" : ["2.16.840.1.113883.4.642.3.423"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-patient.html" : "Pasient"
+    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/location-mode",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LocationMode",
+    "title" : "LocationMode",
+    "description" : "Indicates whether a resource instance represents a specific location or a class of locations.",
+    "systems" : ["http://hl7.org/fhir/location-mode"],
+    "oids" : ["2.16.840.1.113883.4.642.3.330"],
+    "sources" : ["2.16.840.1.113883.4.642.3.330"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/location-physical-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LocationType",
+    "title" : "Location type",
+    "description" : "This example value set defines a set of codes that can be used to indicate the physical form of the Location.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/location-physical-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.328"],
+    "sources" : ["2.16.840.1.113883.4.642.3.328"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/location-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "LocationStatus",
+    "title" : "LocationStatus",
+    "description" : "Indicates whether the location is still in use.",
+    "systems" : ["http://hl7.org/fhir/location-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.332"],
+    "sources" : ["2.16.840.1.113883.4.642.3.332"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/manifestation-or-symptom",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ManifestationAndSymptomCodes",
+    "title" : "Manifestation and Symptom Codes",
+    "description" : "Example value set for Manifestation and Symptom codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.169"],
+    "sources" : ["2.16.840.1.113883.4.642.3.169"],
+    "uses" : {
+    },
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/marital-status",
@@ -111,21 +1209,63 @@
     "sources" : ["2.16.840.1.113883.4.642.3.29"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-patient.html" : "Pasient"
+    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile"
   },
   {
-    "url" : "http://hl7.org/fhir/ValueSet/name-use",
+    "url" : "http://hl7.org/fhir/ValueSet/media-modality",
     "version" : "4.0.1",
-    "status" : "active",
-    "name" : "NameUse",
-    "title" : "NameUse",
-    "description" : "The use of a human name.",
-    "systems" : ["http://hl7.org/fhir/name-use"],
-    "oids" : ["2.16.840.1.113883.4.642.3.65"],
-    "sources" : ["2.16.840.1.113883.4.642.3.65"],
+    "status" : "draft",
+    "name" : "MediaModality",
+    "title" : "Media Modality",
+    "description" : "Detailed information about the type of the image - its kind, purpose, or the kind of equipment used to generate it.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/media-modality"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1001"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1001"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-patient.html" : "Pasient"
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/media-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "MediaType",
+    "title" : "Media Type",
+    "description" : "Codes for high level media categories.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/media-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1000"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1000"],
+    "uses" : {
+    },
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/media-view",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "MediaCollectionView/Projection",
+    "title" : "Media Collection View/Projection",
+    "description" : "Codes defined in SNOMED CT that can be used to record Media Recording views.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.337"],
+    "sources" : ["2.16.840.1.113883.4.642.3.337"],
+    "uses" : {
+    },
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/medication-as-needed-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SNOMEDCTMedicationAsNeededReasonCodes",
+    "title" : "SNOMED CT Medication As Needed Reason Codes",
+    "description" : "This value set includes all clinical findings from SNOMED CT - provided as an exemplar value set.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.96"],
+    "sources" : ["2.16.840.1.113883.4.642.3.96"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-category",
@@ -139,7 +1279,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.403"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-observation-bloodsample.html" : "Blodprøve"
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-codes",
@@ -153,7 +1293,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.396"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-observation-bloodsample.html" : "Blodprøve"
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-interpretation",
@@ -167,7 +1307,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.399"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-observation-bloodsample.html" : "Blodprøve"
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-methods",
@@ -181,7 +1321,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.395"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-observation-bloodsample.html" : "Blodprøve"
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/observation-status",
@@ -195,7 +1335,49 @@
     "sources" : ["2.16.840.1.113883.4.642.3.400"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-observation-bloodsample.html" : "Blodprøve"
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/participant-role",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ParticipantRoles",
+    "title" : "Participant Roles",
+    "description" : "Roles of participants that may be included in a care team.  Defined as: Is a Person, Healthcare professional (occupation) or Healthcare related organization (qualifier value).",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.152"],
+    "sources" : ["2.16.840.1.113883.4.642.3.152"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/participantrequired",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ParticipantRequired",
+    "title" : "ParticipantRequired",
+    "description" : "Is the Participant required to attend the appointment.",
+    "systems" : ["http://hl7.org/fhir/participantrequired"],
+    "oids" : ["2.16.840.1.113883.4.642.3.488"],
+    "sources" : ["2.16.840.1.113883.4.642.3.488"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/participationstatus",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ParticipationStatus",
+    "title" : "ParticipationStatus",
+    "description" : "The Participation status of an appointment.",
+    "systems" : ["http://hl7.org/fhir/participationstatus"],
+    "oids" : ["2.16.840.1.113883.4.642.3.486"],
+    "sources" : ["2.16.840.1.113883.4.642.3.486"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/patient-contactrelationship",
@@ -209,7 +1391,151 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1130"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-patient.html" : "Pasient"
+    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/performer-role",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedurePerformerRoleCodes",
+    "title" : "Procedure Performer Role Codes",
+    "description" : "This example value set defines the set of codes that can be used to indicate a role of a procedure performer.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.433"],
+    "sources" : ["2.16.840.1.113883.4.642.3.433"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureCategoryCodes(SNOMEDCT)",
+    "title" : "Procedure Category Codes (SNOMED CT)",
+    "description" : "Procedure Category code: A selection of relevant SNOMED CT codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.430"],
+    "sources" : ["2.16.840.1.113883.4.642.3.430"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-code",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureCodes(SNOMEDCT)",
+    "title" : "Procedure Codes (SNOMED CT)",
+    "description" : "Procedure Code: All SNOMED CT procedure codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.427"],
+    "sources" : ["2.16.840.1.113883.4.642.3.427"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-followup",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureFollowUpCodes(SNOMEDCT)",
+    "title" : "Procedure Follow up Codes (SNOMED CT)",
+    "description" : "Procedure follow up codes: A selection of SNOMED CT codes relevant to procedure follow up.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.429"],
+    "sources" : ["2.16.840.1.113883.4.642.3.429"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-not-performed-reason",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "ProcedureNotPerformedReason(SNOMED-CT)",
+    "title" : "Procedure Not Performed Reason (SNOMED-CT)",
+    "description" : "Situation codes describing the reason that a procedure, which might otherwise be expected, was not performed, or a procedure that was started and was not completed. Consists of SNOMED CT codes, children of procedure contraindicated (183932001), procedure discontinued (416406003), procedure not done (416237000), procedure not indicated (428119001), procedure not offered (416064006), procedure not wanted (416432009), procedure refused (183944003), and procedure stopped (394908001).",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.431"],
+    "sources" : ["2.16.840.1.113883.4.642.3.431"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-outcome",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureOutcomeCodes(SNOMEDCT)",
+    "title" : "Procedure Outcome Codes (SNOMED CT)",
+    "description" : "Procedure Outcome code: A selection of relevant SNOMED CT codes.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.428"],
+    "sources" : ["2.16.840.1.113883.4.642.3.428"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/procedure-reason",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProcedureReasonCodes",
+    "title" : "Procedure Reason Codes",
+    "description" : "This example value set defines the set of codes that can be used to indicate a reason for a procedure.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.432"],
+    "sources" : ["2.16.840.1.113883.4.642.3.432"],
+    "uses" : {
+    },
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/provenance-agent-role",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProvenanceParticipantRole",
+    "title" : "Provenance participant role",
+    "description" : "The role that a provenance participant played",
+    "systems" : ["http://hl7.org/fhir/provenance-participant-role"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1305"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1305"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/provenance-agent-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ProvenanceParticipantType",
+    "title" : "Provenance participant type",
+    "description" : "The type of participation a provenance participant.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/provenance-participant-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1003"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1003"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/reaction-event-severity",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "AllergyIntoleranceSeverity",
+    "title" : "AllergyIntoleranceSeverity",
+    "description" : "Clinical assessment of the severity of a reaction event as a whole, potentially considering multiple different manifestations.",
+    "systems" : ["http://hl7.org/fhir/reaction-event-severity"],
+    "oids" : ["2.16.840.1.113883.4.642.3.135"],
+    "sources" : ["2.16.840.1.113883.4.642.3.135"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/referencerange-appliesto",
@@ -224,7 +1550,7 @@
     "sources" : ["2.16.840.1.113883.4.642.3.407"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-observation-bloodsample.html" : "Blodprøve"
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/referencerange-meaning",
@@ -238,6 +1564,330 @@
     "sources" : ["2.16.840.1.113883.4.642.3.397"],
     "uses" : {
     },
-    "StructureDefinition-dnvimatis-observation-bloodsample.html" : "Blodprøve"
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/request-intent",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "RequestIntent",
+    "title" : "RequestIntent",
+    "description" : "Codes indicating the degree of authority/intentionality associated with a request.",
+    "systems" : ["http://hl7.org/fhir/request-intent"],
+    "oids" : ["2.16.840.1.113883.4.642.3.113"],
+    "sources" : ["2.16.840.1.113883.4.642.3.113"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/request-priority",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "RequestPriority",
+    "title" : "Request priority",
+    "description" : "The clinical priority of a diagnostic order.",
+    "systems" : ["http://hl7.org/fhir/request-priority"],
+    "oids" : ["2.16.840.1.113883.4.642.3.115"],
+    "sources" : ["2.16.840.1.113883.4.642.3.115"],
+    "uses" : {
+    },
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/request-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "RequestStatus",
+    "title" : "RequestStatus",
+    "description" : "Codes identifying the lifecycle stage of a request.",
+    "systems" : ["http://hl7.org/fhir/request-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.111"],
+    "sources" : ["2.16.840.1.113883.4.642.3.111"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/route-codes",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SNOMEDCTRouteCodes",
+    "title" : "SNOMED CT Route Codes",
+    "description" : "This value set includes all Route codes from SNOMED CT - provided as an exemplar.",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.98"],
+    "sources" : ["2.16.840.1.113883.4.642.3.98"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/service-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ServiceCategory",
+    "title" : "Service category",
+    "description" : "This value set defines an example set of codes that can be used to classify groupings of service-types/specialties.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/service-category"],
+    "oids" : ["2.16.840.1.113883.4.642.3.516"],
+    "sources" : ["2.16.840.1.113883.4.642.3.516"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/service-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ServiceType",
+    "title" : "Service type",
+    "description" : "This value set defines an example set of codes of service-types.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/service-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.518"],
+    "sources" : ["2.16.840.1.113883.4.642.3.518"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/servicerequest-category",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ServiceRequestCategoryCodes",
+    "title" : "Service Request Category Codes",
+    "description" : "An example value set of SNOMED CT concepts that can classify a requested service",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.434"],
+    "sources" : ["2.16.840.1.113883.4.642.3.434"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/servicerequest-orderdetail",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "ServiceRequestOrderDetailsCodes",
+    "title" : "Service Request Order Details Codes",
+    "description" : "An example value set of Codified order entry details concepts.  These concepts only make sense in the context of what is being ordered.  This example is for a patient ventilation order",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.435"],
+    "sources" : ["2.16.840.1.113883.4.642.3.435"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/substance-code",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "SubstanceCode",
+    "title" : "Substance Code",
+    "description" : "This value set contains concept codes for specific substances. It includes codes from [SNOMED](http://snomed.info/sct) where concept is-a 105590001 (Substance (substance)) and where concept is-a 373873005 (Pharmaceutical / biologic product (product))",
+    "systems" : ["http://snomed.info/sct"],
+    "oids" : ["2.16.840.1.113883.4.642.3.473"],
+    "sources" : ["2.16.840.1.113883.4.642.3.473"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/task-code",
+    "version" : "4.0.1",
+    "status" : "active",
+    "name" : "TaskCode",
+    "title" : "Task Codes",
+    "description" : "Codes indicating the type of action that is expected to be performed",
+    "systems" : ["http://hl7.org/fhir/CodeSystem/task-code"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1396"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1396"],
+    "uses" : {
+    },
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/task-intent",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "TaskIntent",
+    "title" : "TaskIntent",
+    "description" : "Distinguishes whether the task is a proposal, plan or full order.",
+    "systems" : ["http://hl7.org/fhir/request-intent",
+    "http://hl7.org/fhir/task-intent"],
+    "oids" : ["2.16.840.1.113883.4.642.3.1240"],
+    "sources" : ["2.16.840.1.113883.4.642.3.1240"],
+    "uses" : {
+    },
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/task-status",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "TaskStatus",
+    "title" : "TaskStatus",
+    "description" : "The current status of the task.",
+    "systems" : ["http://hl7.org/fhir/task-status"],
+    "oids" : ["2.16.840.1.113883.4.642.3.790"],
+    "sources" : ["2.16.840.1.113883.4.642.3.790"],
+    "uses" : {
+    },
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile"
+  },
+  {
+    "url" : "http://hl7.org/fhir/ValueSet/udi-entry-type",
+    "version" : "4.0.1",
+    "status" : "draft",
+    "name" : "UDIEntryType",
+    "title" : "UDIEntryType",
+    "description" : "Codes to identify how UDI data was entered.",
+    "systems" : ["http://hl7.org/fhir/udi-entry-type"],
+    "oids" : ["2.16.840.1.113883.4.642.3.211"],
+    "sources" : ["2.16.840.1.113883.4.642.3.211"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0092",
+    "version" : "2.0.0",
+    "status" : "active",
+    "name" : "Hl7VSReAdmissionIndicator",
+    "title" : "hl7VS-re-admissionIndicator",
+    "description" : "Value Set of codes which are used to specify that a patient is being re-admitted to a healthcare facility from which they were discharged, and indicates the circumstances around such re-admission.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0092"],
+    "oids" : ["2.16.840.1.113883.21.40"],
+    "sources" : ["2.16.840.1.113883.21.40"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0116",
+    "version" : "2.0.0",
+    "status" : "active",
+    "name" : "Hl7VSBedStatus",
+    "title" : "hl7VS-bedStatus",
+    "description" : "Value Set of codes that specify the state of a bed in an inpatient setting, and is used to determine if a patient may be assigned to it or not.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0116"],
+    "oids" : ["2.16.840.1.113883.21.51"],
+    "sources" : ["2.16.840.1.113883.21.51"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v2-0276",
+    "version" : "2.0.0",
+    "status" : "active",
+    "name" : "Hl7VSAppointmentReasonCodes",
+    "title" : "hl7VS-appointmentReasonCodes",
+    "description" : "Value Set of codes that describe the kind of appointment or the reason why an appointment has been scheduled.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v2-0276"],
+    "oids" : ["2.16.840.1.113883.21.181"],
+    "sources" : ["2.16.840.1.113883.21.181"],
+    "uses" : {
+    },
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-ActConsentDirective",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ActConsentDirective",
+    "title" : "ActConsentDirective",
+    "description" : "ActConsentDirective codes are used to specify the type of Consent Directive to which a Consent Directive Act conforms.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActCode"],
+    "oids" : ["2.16.840.1.113883.1.11.20425"],
+    "sources" : ["2.16.840.1.113883.1.11.20425"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-ActEncounterCode",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ActEncounterCode",
+    "title" : "ActEncounterCode",
+    "description" : "Domain provides codes that qualify the ActEncounterClass (ENC)",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActCode"],
+    "oids" : ["2.16.840.1.113883.1.11.13955"],
+    "sources" : ["2.16.840.1.113883.1.11.13955"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-ActPriority",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ActPriority",
+    "title" : "ActPriority",
+    "description" : "A code or set of codes (e.g., for routine, emergency,) specifying the urgency under which the Act happened, can happen, is happening, is intended to happen, or is requested/demanded to happen.\r\n\r\n*Discussion:* This attribute is used in orders to indicate the ordered priority, and in event documentation it indicates the actual priority used to perform the act. In definition mood it indicates the available priorities.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActPriority"],
+    "oids" : ["2.16.840.1.113883.1.11.16866"],
+    "sources" : ["2.16.840.1.113883.1.11.16866"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-ParticipationMode",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ParticipationMode",
+    "title" : "ParticipationMode",
+    "description" : "Identifies the primary means by which an Entity participates in an Act.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ParticipationMode"],
+    "oids" : ["2.16.840.1.113883.1.11.16543"],
+    "sources" : ["2.16.840.1.113883.1.11.16543"],
+    "uses" : {
+    },
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-PurposeOfUse",
+    "version" : "3.1.0",
+    "status" : "active",
+    "name" : "PurposeOfUse",
+    "title" : "PurposeOfUse",
+    "description" : "Supports communication of purpose of use at a general level.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-ActReason"],
+    "oids" : ["2.16.840.1.113883.1.11.20448"],
+    "sources" : ["2.16.840.1.113883.1.11.20448"],
+    "uses" : {
+    },
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile"
+  },
+  {
+    "url" : "http://terminology.hl7.org/ValueSet/v3-ServiceDeliveryLocationRoleType",
+    "version" : "3.0.0",
+    "status" : "active",
+    "name" : "ServiceDeliveryLocationRoleType",
+    "title" : "ServiceDeliveryLocationRoleType",
+    "description" : "A role of a place that further classifies the setting (e.g., accident site, road side, work site, community location) in which services are delivered.",
+    "systems" : ["http://terminology.hl7.org/CodeSystem/v3-RoleCode"],
+    "oids" : ["2.16.840.1.113883.1.11.17660"],
+    "sources" : ["2.16.840.1.113883.1.11.17660"],
+    "uses" : {
+    },
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
   }]
 }

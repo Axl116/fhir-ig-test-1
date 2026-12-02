@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ValueSet xmlns="http://hl7.org/fhir">
+  <id value="checkin-visit-status"/>
+  <text>
+    <status value="generated"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: ValueSet checkin-visit-status</b></p><a name="checkin-visit-status"> </a><a name="hccheckin-visit-status"> </a><ul><li>Include all codes defined in <a href="CodeSystem-checkin-visit-status.html"><code>http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status</code></a><span title="Version is not explicitly stated, which means it is fixed to the version provided in this specification"> version &#x1F4E6;0.1.0</span></li></ul></div>
+  </text>
+  <url value="http://dnvimatis.com/fhir/ValueSet/checkin-visit-status"/>
+  <version value="0.1.0"/>
+  <name value="DnvCheckinVisitStatusValueSet"/>
+  <title value="DNV Imatis Check-in Visit Status value set"/>
+  <status value="draft"/>
+  <experimental value="true"/>
+  <date value="2026-12-02T07:25:48+00:00"/>
+  <publisher value="DNV Imatis"/>
+  <contact>
+    <name value="DNV Imatis"/>
+    <telecom>
+      <system value="url"/>
+      <value value="https://www.dnvimatis.com"/>
+    </telecom>
+  </contact>
+  <description value="Includes the codes defined by the associated DNV Imatis code system."/>
+  <jurisdiction>
+    <coding>
+      <system value="urn:iso:std:iso:3166"/>
+      <code value="NO"/>
+      <display value="Norway"/>
+    </coding>
+  </jurisdiction>
+  <compose>
+    <include>
+      <system value="http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status"/>
+    </include>
+  </compose>
+</ValueSet>

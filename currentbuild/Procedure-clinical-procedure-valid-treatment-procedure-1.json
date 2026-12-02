@@ -1,0 +1,49 @@
+{
+  "resourceType" : "Procedure",
+  "id" : "clinical-procedure-valid-treatment-procedure-1",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure"]
+  },
+  "text" : {
+    "status" : "extensions",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Procedure clinical-procedure-valid-treatment-procedure-1</b></p><a name=\"clinical-procedure-valid-treatment-procedure-1\"> </a><a name=\"hcclinical-procedure-valid-treatment-procedure-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-procedure.html\">DNV Imatis Clinical Procedure profile</a></p></div><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity</b>: [not stated]:  (Synthetic severity)</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate</b>: 2026-01-15 09:00:00+0000</p><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-criticalinfoid</code>/EXAMPLE-001</p><p><b>status</b>: In Progress</p><p><b>category</b>: <span title=\"Codes:\">Synthetic treatment category</span></p><p><b>code</b>: <span title=\"Codes:\">Synthetic treatment representation; not a treatment decision</span></p><p><b>subject</b>: Identifier: FellesHjelpenummer/EXAMPLE-002</p><p><b>performed</b>: 2026-01-15 10:00:00+0100 --&gt; (ongoing)</p><h3>Performers</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Actor</b></td></tr><tr><td style=\"display: none\">*</td><td>Synthetic performer</td></tr></table><p><b>note</b>: </p><blockquote><div><p>Synthetic treatment note.</p>\n</div></blockquote></div>"
+  },
+  "extension" : [{
+    "url" : "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity",
+    "valueCoding" : {
+      "display" : "Synthetic severity"
+    }
+  },
+  {
+    "url" : "http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate",
+    "valueDateTime" : "2026-01-15T09:00:00Z"
+  }],
+  "identifier" : [{
+    "system" : "http://dips.no/fhir/namingsystem/dips-criticalinfoid",
+    "value" : "EXAMPLE-001"
+  }],
+  "status" : "in-progress",
+  "category" : {
+    "text" : "Synthetic treatment category"
+  },
+  "code" : {
+    "text" : "Synthetic treatment representation; not a treatment decision"
+  },
+  "subject" : {
+    "identifier" : {
+      "system" : "urn:oid:2.16.578.1.12.4.1.4.3",
+      "value" : "EXAMPLE-002"
+    }
+  },
+  "performedPeriod" : {
+    "start" : "2026-01-15T10:00:00+01:00"
+  },
+  "performer" : [{
+    "actor" : {
+      "display" : "Synthetic performer"
+    }
+  }],
+  "note" : [{
+    "text" : "Synthetic treatment note."
+  }]
+}

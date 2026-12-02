@@ -1,0 +1,140 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/CodeSystem/checkin-visit-status> a fhir:CodeSystem ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "checkin-visit-status"] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: CodeSystem checkin-visit-status</b></p><a name=\"checkin-visit-status\"> </a><a name=\"hccheckin-visit-status\"> </a><p><b>Properties</b></p><p><b>This code system defines the following properties for its concepts</b></p><table class=\"grid\"><tr><td><b>Name</b></td><td><b>Code</b></td><td><b>URI</b></td><td><b>Type</b></td><td><b>Description</b></td></tr><tr><td>legacy-status-id</td><td>legacy-status-id</td><td>http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status/property/legacy-status-id</td><td>integer</td><td>Existing internal VisitStatusId integer. This mapping does not define status ordering or transitions.</td></tr></table><p><b>Concepts</b></p><p>This case-sensitive code system <code>http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status</code> defines the following codes:</p><table class=\"codes\"><tr><td style=\"white-space:nowrap\"><b>Code</b></td><td><b>Display</b></td><td><b>Definition</b></td><td><b>legacy-status-id</b></td></tr><tr><td style=\"white-space:nowrap\">unknown<a name=\"checkin-visit-status-unknown\"> </a></td><td>Unknown</td><td>The current detailed visit status is explicitly unknown.</td><td>0</td></tr><tr><td style=\"white-space:nowrap\">checkin-allowed<a name=\"checkin-visit-status-checkin-allowed\"> </a></td><td>Check-in allowed</td><td>The visit status permits check-in, subject to other applicable eligibility conditions.</td><td>1</td></tr><tr><td style=\"white-space:nowrap\">checkin-not-allowed<a name=\"checkin-visit-status-checkin-not-allowed\"> </a></td><td>Check-in not allowed</td><td>The visit status does not permit check-in. This does not by itself mean the visit is cancelled.</td><td>2</td></tr><tr><td style=\"white-space:nowrap\">checked-in<a name=\"checkin-visit-status-checked-in\"> </a></td><td>Checked in</td><td>Check-in has been recorded. This does not by itself establish physical arrival or that care has started.</td><td>3</td></tr><tr><td style=\"white-space:nowrap\">called<a name=\"checkin-visit-status-called\"> </a></td><td>Called</td><td>The patient has been called for this visit. This does not by itself establish that care has started.</td><td>4</td></tr><tr><td style=\"white-space:nowrap\">waiting<a name=\"checkin-visit-status-waiting\"> </a></td><td>Waiting</td><td>The patient is waiting for the next care activity, before care or between activities after care has started.</td><td>5</td></tr><tr><td style=\"white-space:nowrap\">in<a name=\"checkin-visit-status-in\"> </a></td><td>In care</td><td>Care has started for the represented visit; room entry alone is not sufficient.</td><td>6</td></tr><tr><td style=\"white-space:nowrap\">dismissed<a name=\"checkin-visit-status-dismissed\"> </a></td><td>Dismissed</td><td>The represented visit has ended. This does not automatically end a related visit or a wider course of care.</td><td>7</td></tr></table></div>"
+  ] ;
+  fhir:CodeSystem.url [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status"] ;
+  fhir:CodeSystem.version [ fhir:value "0.1.0"] ;
+  fhir:CodeSystem.name [ fhir:value "DnvCheckinVisitStatusCodeSystem"] ;
+  fhir:CodeSystem.title [ fhir:value "DNV Imatis Check-in Visit Status code system"] ;
+  fhir:CodeSystem.status [ fhir:value "draft"] ;
+  fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T07:25:48+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.publisher [ fhir:value "DNV Imatis"] ;
+  fhir:CodeSystem.contact [
+     fhir:index 0 ;
+     fhir:ContactDetail.name [ fhir:value "DNV Imatis" ] ;
+     fhir:ContactDetail.telecom [
+       fhir:index 0 ;
+       fhir:ContactPoint.system [ fhir:value "url" ] ;
+       fhir:ContactPoint.value [ fhir:value "https://www.dnvimatis.com" ]
+     ]
+  ] ;
+  fhir:CodeSystem.description [ fhir:value "Defines the DNV Imatis workflow codes used by this FHIR guide."] ;
+  fhir:CodeSystem.jurisdiction [
+     fhir:index 0 ;
+     fhir:CodeableConcept.coding [
+       fhir:index 0 ;
+       fhir:Coding.system [ fhir:value "urn:iso:std:iso:3166" ] ;
+       fhir:Coding.code [ fhir:value "NO" ] ;
+       fhir:Coding.display [ fhir:value "Norway" ]
+     ]
+  ] ;
+  fhir:CodeSystem.caseSensitive [ fhir:value "true"^^xsd:boolean] ;
+  fhir:CodeSystem.content [ fhir:value "complete"] ;
+  fhir:CodeSystem.count [ fhir:value "8"^^xsd:nonNegativeInteger] ;
+  fhir:CodeSystem.property [
+     fhir:index 0 ;
+     fhir:CodeSystem.property.code [ fhir:value "legacy-status-id" ] ;
+     fhir:CodeSystem.property.uri [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status/property/legacy-status-id" ] ;
+     fhir:CodeSystem.property.description [ fhir:value "Existing internal VisitStatusId integer. This mapping does not define status ordering or transitions." ] ;
+     fhir:CodeSystem.property.type [ fhir:value "integer" ]
+  ] ;
+  fhir:CodeSystem.concept [
+     fhir:index 0 ;
+     fhir:CodeSystem.concept.code [ fhir:value "unknown" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Unknown" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The current detailed visit status is explicitly unknown." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "legacy-status-id" ] ;
+       fhir:CodeSystem.concept.property.valueInteger [ fhir:value "0"^^xsd:integer ]
+     ]
+  ], [
+     fhir:index 1 ;
+     fhir:CodeSystem.concept.code [ fhir:value "checkin-allowed" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Check-in allowed" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The visit status permits check-in, subject to other applicable eligibility conditions." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "legacy-status-id" ] ;
+       fhir:CodeSystem.concept.property.valueInteger [ fhir:value "1"^^xsd:integer ]
+     ]
+  ], [
+     fhir:index 2 ;
+     fhir:CodeSystem.concept.code [ fhir:value "checkin-not-allowed" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Check-in not allowed" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The visit status does not permit check-in. This does not by itself mean the visit is cancelled." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "legacy-status-id" ] ;
+       fhir:CodeSystem.concept.property.valueInteger [ fhir:value "2"^^xsd:integer ]
+     ]
+  ], [
+     fhir:index 3 ;
+     fhir:CodeSystem.concept.code [ fhir:value "checked-in" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Checked in" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Check-in has been recorded. This does not by itself establish physical arrival or that care has started." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "legacy-status-id" ] ;
+       fhir:CodeSystem.concept.property.valueInteger [ fhir:value "3"^^xsd:integer ]
+     ]
+  ], [
+     fhir:index 4 ;
+     fhir:CodeSystem.concept.code [ fhir:value "called" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Called" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient has been called for this visit. This does not by itself establish that care has started." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "legacy-status-id" ] ;
+       fhir:CodeSystem.concept.property.valueInteger [ fhir:value "4"^^xsd:integer ]
+     ]
+  ], [
+     fhir:index 5 ;
+     fhir:CodeSystem.concept.code [ fhir:value "waiting" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Waiting" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The patient is waiting for the next care activity, before care or between activities after care has started." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "legacy-status-id" ] ;
+       fhir:CodeSystem.concept.property.valueInteger [ fhir:value "5"^^xsd:integer ]
+     ]
+  ], [
+     fhir:index 6 ;
+     fhir:CodeSystem.concept.code [ fhir:value "in" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "In care" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "Care has started for the represented visit; room entry alone is not sufficient." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "legacy-status-id" ] ;
+       fhir:CodeSystem.concept.property.valueInteger [ fhir:value "6"^^xsd:integer ]
+     ]
+  ], [
+     fhir:index 7 ;
+     fhir:CodeSystem.concept.code [ fhir:value "dismissed" ] ;
+     fhir:CodeSystem.concept.display [ fhir:value "Dismissed" ] ;
+     fhir:CodeSystem.concept.definition [ fhir:value "The represented visit has ended. This does not automatically end a related visit or a wider course of care." ] ;
+     fhir:CodeSystem.concept.property [
+       fhir:index 0 ;
+       fhir:CodeSystem.concept.property.code [ fhir:value "legacy-status-id" ] ;
+       fhir:CodeSystem.concept.property.valueInteger [ fhir:value "7"^^xsd:integer ]
+     ]
+  ] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/CodeSystem/checkin-visit-status.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

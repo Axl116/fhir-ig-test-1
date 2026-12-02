@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Encounter xmlns="http://hl7.org/fhir">
+  <id value="checkin-encounter-valid-waiting-between-care-activities-encounte"/>
+  <meta>
+    <profile value="http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter"/>
+  </meta>
+  <text>
+    <status value="extensions"/><div xmlns="http://www.w3.org/1999/xhtml"><p class="res-header-id"><b>Generated Narrative: Encounter checkin-encounter-valid-waiting-between-care-activities-encounte</b></p><a name="checkin-encounter-valid-waiting-between-care-activities-encounte"> </a><a name="hccheckin-encounter-valid-waiting-between-care-activities-encounte"> </a><div style="display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%"><p style="margin-bottom: 0px"/><p style="margin-bottom: 0px">Profile: <a href="StructureDefinition-checkin-encounter.html">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href="CodeSystem-checkin-visit-status.html#checkin-visit-status-waiting">DNV Imatis Check-in Visit Status code system: waiting</a> (Waiting)</p><p><b>status</b>: In Progress</p><p><b>class</b>: <a href="http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href="https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&amp;canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-encounter-valid-waiting-between-care-activities-patient">Patient/checkin-encounter-valid-waiting-between-care-activities-patient</a></p><p><b>period</b>: 2026-11-16 10:00:00+0200 --&gt; (ongoing)</p></div>
+  </text>
+  <extension url="http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status">
+    <valueCoding>
+      <system value="http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status"/>
+      <code value="waiting"/>
+    </valueCoding>
+  </extension>
+  <status value="in-progress"/>
+  <class>
+    <system value="http://terminology.hl7.org/CodeSystem/v3-ActCode"/>
+    <code value="AMB"/>
+  </class>
+  <subject>
+    <reference value="Patient/checkin-encounter-valid-waiting-between-care-activities-patient"/>
+  </subject>
+  <period>
+    <start value="2026-11-16T10:00:00+02:00"/>
+  </period>
+</Encounter>

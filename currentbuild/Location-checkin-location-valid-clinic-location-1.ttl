@@ -1,0 +1,45 @@
+@prefix fhir: <http://hl7.org/fhir/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# - resource -------------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Location/checkin-location-valid-clinic-location-1> a fhir:Location ;
+  fhir:nodeRole fhir:treeRoot ;
+  fhir:Resource.id [ fhir:value "checkin-location-valid-clinic-location-1"] ;
+  fhir:Resource.meta [
+     fhir:Meta.profile [
+       fhir:value "http://dnvimatis.com/fhir/StructureDefinition/checkin-location" ;
+       fhir:index 0 ;
+       fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-location>
+     ]
+  ] ;
+  fhir:DomainResource.text [
+     fhir:Narrative.status [ fhir:value "generated" ] ;
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Location checkin-location-valid-clinic-location-1</b></p><a name=\"checkin-location-valid-clinic-location-1\"> </a><a name=\"hccheckin-location-valid-clinic-location-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-location.html\">DNV Imatis Check-in Location profile</a></p></div><p style=\"border: 1px #661aff solid; background-color: #e6e6ff; padding: 10px;\">Synthetic example (https://dnvimatis.com/fhir/NamingSystem/point-of-care#EXAMPLE-001)</p><hr/><table class=\"grid\"><tr><td style=\"background-color: #f3f5da\" title=\"Whether this describes a specific location, or a class of locations\">Mode:</td><td colspan=\"3\">Instance</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Additional details about the location that could be displayed as further information to identify it\">Description:</td><td colspan=\"3\">Synthetic outpatient clinic</td></tr><tr><td style=\"background-color: #f3f5da\" title=\"Other Ids (see the one above)\">Other Ids:</td><td colspan=\"3\"><ul><li><code>http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid</code>/EXAMPLE-002</li><li><code>http://dnvimatis.com/fhir/identifiers/hl7-message-derived</code>/EXAMPLE-003</li></ul></td></tr></table></div>"
+  ] ;
+  fhir:Location.identifier [
+     fhir:index 0 ;
+     fhir:Identifier.system [ fhir:value "https://dnvimatis.com/fhir/NamingSystem/point-of-care" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-001" ]
+  ], [
+     fhir:index 1 ;
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/CodeSystem/location-itemexternalid" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-002" ]
+  ], [
+     fhir:index 2 ;
+     fhir:Identifier.system [ fhir:value "http://dnvimatis.com/fhir/identifiers/hl7-message-derived" ] ;
+     fhir:Identifier.value [ fhir:value "EXAMPLE-003" ]
+  ] ;
+  fhir:Location.name [ fhir:value "Synthetic example"] ;
+  fhir:Location.description [ fhir:value "Synthetic outpatient clinic"] ;
+  fhir:Location.mode [ fhir:value "instance"] .
+
+# - ontology header ------------------------------------------------------------
+
+<http://fhir.dnvimatis.com/fhir/ig/Location/checkin-location-valid-clinic-location-1.ttl> a owl:Ontology ;
+  owl:imports fhir:fhir.ttl .
+
+# -------------------------------------------------------------------------------------
+

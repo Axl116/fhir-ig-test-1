@@ -1,0 +1,13 @@
+{
+  "resourceType" : "Task",
+  "id" : "tasks-task-valid-minimal-task-1",
+  "meta" : {
+    "profile" : ["http://dnvimatis.com/fhir/StructureDefinition/Task"]
+  },
+  "text" : {
+    "status" : "generated",
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\">Synthetic FHIR example.</div>"
+  },
+  "status" : "in-progress",
+  "intent" : "order"
+}
