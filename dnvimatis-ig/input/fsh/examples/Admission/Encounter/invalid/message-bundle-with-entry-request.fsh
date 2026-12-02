@@ -1,0 +1,1 @@
+// MIGRATION WARNING: FHIR R4 Bundle invariant bdl-3 prohibits Bundle.entry.request when Bundle.type is message; the source adapter's routing behavior is not a conformant FHIR example. This source case is documented only and is not emitted as an example instance.

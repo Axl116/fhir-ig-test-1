@@ -15,10 +15,10 @@ on:
   push:
     branches:
       - main
-  workflow_dispatch:
+      - feature/akp/dnvi-1
 ```
 
-Denne delen spesifiserer at workflowen kjøres automatisk ved push til `main`-branchen eller manuelt ved å bruke "Run workflow"-knappen i GitHub Actions-grensesnittet.
+Workflowen kjøres ved push til `main` eller `feature/akp/dnvi-1`. `grassedge/generate-plantuml-action` leser commit-listen fra push-eventet, så workflowen støtter ikke manuell kjøring med "Run workflow". En `workflow_dispatch`-hendelse mangler denne commit-listen og får handlingen til å feile med en `map`-feil. Push en endring til en `.puml`-fil til en av disse branchene for å generere diagrammene.
 
 ## Jobber
 
@@ -64,4 +64,4 @@ Dette trinnet bruker `grassedge/generate-plantuml-action@v1.5` for å generere P
 - `message`: Angir commit-meldingen for endringene som gjøres.
 - `env.GITHUB_TOKEN`: Brukes for autentisering mot GitHub API for å kunne pushe endringer.
 
-Ved å følge denne workflowen, kan du automatisk generere og publisere PlantUML-diagrammer til repoen ved hver push til `main`-branchen eller ved manuell kjøring av workflowen.
+Ved å følge denne workflowen, kan du automatisk generere og publisere PlantUML-diagrammer til repoen ved push til `main`-branchen eller `feature/akp/dnvi-1`.
