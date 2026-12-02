@@ -100,12 +100,6 @@ Generic: line 0, col 0, Error - The link 'Patient/checkin-encounter-invalid-enco
 Generic: line 0, col 0, Error - The link 'Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien' for "Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien" cannot be resolved (NOTFOUND)
 Generic: line 0, col 0, Error - The link 'Patient/checkin-encounter-valid-waiting-between-care-activities-patient' for "Patient/checkin-encounter-valid-waiting-between-care-activities-patient" cannot be resolved (NOTFOUND)
 Generic: line 0, col 0, Error - The link 'CodeSystem/tasks-task-valid-readback-with-all-inputs-codesystem' for "SyntheticTaskProducer" cannot be resolved (NOTFOUND)
-Generic: line 0, col 0, Error - The image source '../images/dnvimatis-admission.svg' cannot be resolved (NOTFOUND)
-Generic: line 0, col 0, Error - The image source '../images/dnvimatis-checkin.svg' cannot be resolved (NOTFOUND)
-Generic: line 0, col 0, Error - The image source '../images/dnvimatis-clinical.svg' cannot be resolved (NOTFOUND)
-Generic: line 0, col 0, Error - The image source '../images/dnvimatis-nursecall.svg' cannot be resolved (NOTFOUND)
-Generic: line 0, col 0, Error - The image source '../images/dnvimatis-patient-identity.svg' cannot be resolved (NOTFOUND)
-Generic: line 0, col 0, Error - The image source '../images/dnvimatis-tasks.svg' cannot be resolved (NOTFOUND)
 Generic: line 0, col 0, Warning - The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 177 (STRUCTURE)
 Generic: line 0, col 0, Warning - The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 10 (STRUCTURE)
 Generic: line 0, col 0, Warning - The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 9 (STRUCTURE)
@@ -573,5 +567,5 @@ Generic: line 0, col 0, Warning - The HTML fragment 'globals-table.xhtml' is not
 /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/ValueSet-checkin-visit-status.json: line 1, col 1179, Info - There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language (INVALID)
 /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/ValueSet-checkin-visit-status.json: line 0, col 0, Warning - The resource ValueSet/checkin-visit-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html) (BUSINESSRULE)
 
-err = 136, warn = 258, info = 156, broken links = 20
+err = 136, warn = 258, info = 156, broken links = 14
 IG Publisher Version: 3.0.8

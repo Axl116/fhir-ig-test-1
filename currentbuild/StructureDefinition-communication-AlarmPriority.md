@@ -48,7 +48,7 @@ Other representations of profile: [CSV](StructureDefinition-communication-AlarmP
   "title" : "DNV Imatis Communication Alarm Priority extension",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T08:24:08+00:00",
+  "date" : "2026-12-02T08:35:10+00:00",
   "publisher" : "DNV Imatis",
   "contact" : [{
     "name" : "DNV Imatis",

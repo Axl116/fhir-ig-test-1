@@ -6,15 +6,15 @@
   "status" : "draft",
   "package-id" : "fhir.dnvimatis.com",
   "ig-ver" : "0.1.0",
-  "date" : "Wed, 02 Dec, 2026 08:24:08 +0000",
-  "dateISO8601" : "2026-12-02T08:24:08+00:00",
+  "date" : "Wed, 02 Dec, 2026 08:35:10 +0000",
+  "dateISO8601" : "2026-12-02T08:35:10+00:00",
   "errs" : 136,
   "warnings" : 258,
   "hints" : 156,
-  "broken-links" : 20,
+  "broken-links" : 14,
   "suppressed-hints" : 0,
   "suppressed-warnings" : 0,
   "version" : "4.0.1",
   "tool" : "6.0.0-snapshot1 (3)",
-  "maxMemory" : 1110225984
+  "maxMemory" : 1083466160
 }
