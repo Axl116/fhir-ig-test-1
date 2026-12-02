@@ -33,17 +33,17 @@ Task input type patterns require a coding from the corresponding code system whi
 
 These PlantUML diagrams show the guide's profiles, extensions, and terminology resources by solution area. The example catalog remains available on the [Examples](examples.html) page.
 
-![Admission profiles and extensions](../images/dnvimatis-admission.svg)
+![Admission profiles and extensions](dnvimatis-admission.svg)
 
-![Check-in profiles, extensions, and terminology](../images/dnvimatis-checkin.svg)
+![Check-in profiles, extensions, and terminology](dnvimatis-checkin.svg)
 
-![Clinical profiles](../images/dnvimatis-clinical.svg)
+![Clinical profiles](dnvimatis-clinical.svg)
 
-![Nurse Call profiles and extensions](../images/dnvimatis-nursecall.svg)
+![Nurse Call profiles and extensions](dnvimatis-nursecall.svg)
 
-![Patient Identity profile and extension](../images/dnvimatis-patient-identity.svg)
+![Patient Identity profile and extension](dnvimatis-patient-identity.svg)
 
-![Task and Location extensions](../images/dnvimatis-tasks.svg)
+![Task and Location extensions](dnvimatis-tasks.svg)
 
 ## FSH aliases
 
