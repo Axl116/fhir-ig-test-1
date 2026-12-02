@@ -48,7 +48,7 @@ Other representations of profile: [CSV](StructureDefinition-task-ExternalStatus.
   "title" : "DNV Imatis Task External Status extension",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T07:59:40+00:00",
+  "date" : "2026-12-02T08:24:08+00:00",
   "publisher" : "DNV Imatis",
   "contact" : [{
     "name" : "DNV Imatis",

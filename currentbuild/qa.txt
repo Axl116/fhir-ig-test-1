@@ -3,7 +3,7 @@ DNVImatis : Validation Results
 
 err = 136, warn = 258, info = 156, broken links = 20
 IG Publisher Version: 3.0.8
-Generated Wed Dec 02 08:01:47 UTC 2026. FHIR version 4.0.1 for fhir.dnvimatis.com#0.1.0 (canonical = http://dnvimatis.com/fhir)
+Generated Wed Dec 02 08:25:58 UTC 2026. FHIR version 4.0.1 for fhir.dnvimatis.com#0.1.0 (canonical = http://dnvimatis.com/fhir)
  Build Errors : 20 / 96 / 0
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/AllergyIntolerance-clinical-allergyintolerance-invalid-fragment-id-without-value-al : 1 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/AllergyIntolerance-clinical-allergyintolerance-valid-adverse-reaction-allergyintole : 2 / 4 / 1
