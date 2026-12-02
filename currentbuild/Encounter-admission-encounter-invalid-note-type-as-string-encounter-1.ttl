@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-invalid-note-type-as-string-encounter-1> a fhir:Encounter ;
+<http://dnvimatis.com/fhir/Encounter/admission-encounter-invalid-note-type-as-string-encounter-1> a fhir:Encounter ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "admission-encounter-invalid-note-type-as-string-encounter-1"] ;
   fhir:Resource.meta [
@@ -36,7 +36,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-invalid-note-type-as-string-encounter-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Encounter/admission-encounter-invalid-note-type-as-string-encounter-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

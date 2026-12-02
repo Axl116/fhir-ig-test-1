@@ -6,7 +6,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-communication-valid-alert-with-media-bundle-1> a fhir:Bundle ;
+<http://dnvimatis.com/fhir/Bundle/nursecall-communication-valid-alert-with-media-bundle-1> a fhir:Bundle ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "nursecall-communication-valid-alert-with-media-bundle-1"] ;
   fhir:Bundle.type [ fhir:value "transaction"] ;
@@ -210,7 +210,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-communication-valid-alert-with-media-bundle-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Bundle/nursecall-communication-valid-alert-with-media-bundle-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

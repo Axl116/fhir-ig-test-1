@@ -23,7 +23,7 @@ Profile: [DNV Imatis Check-in Appointment profile](StructureDefinition-checkin-a
 | | | |
 | :--- | :--- | :--- |
 | - | **Actor** | **Status** |
-| * | [Patient/checkin-appointment-invalid-duplicate-visit-status-patient](https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-appointment-invalid-duplicate-visit-status-patient) | Accepted |
+| * | [Patient/checkin-appointment-invalid-duplicate-visit-status-patient](Patient/checkin-appointment-invalid-duplicate-visit-status-patient) | Accepted |
 
 
 

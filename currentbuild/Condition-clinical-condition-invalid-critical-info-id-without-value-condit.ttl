@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-critical-info-id-without-value-condit> a fhir:Condition ;
+<http://dnvimatis.com/fhir/Condition/clinical-condition-invalid-critical-info-id-without-value-condit> a fhir:Condition ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "clinical-condition-invalid-critical-info-id-without-value-condit"] ;
   fhir:Resource.meta [
@@ -29,7 +29,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-critical-info-id-without-value-condit.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Condition/clinical-condition-invalid-critical-info-id-without-value-condit.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

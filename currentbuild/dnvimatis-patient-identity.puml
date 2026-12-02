@@ -1,0 +1,17 @@
+@startuml
+title DNV Imatis - Patient Identity artifacts
+left to right direction
+skinparam packageStyle rectangle
+skinparam classAttributeIconSize 0
+hide empty members
+
+package "Patient Identity" {
+  class "FHIR Patient" as FhirPatient <<FHIR R4>>
+  class "patient-identity" as PatientIdentity <<Profile>>
+  class "patient-note" as PatientNote <<Extension>>
+
+  FhirPatient <|-- PatientIdentity
+  PatientIdentity ..> PatientNote : constrains
+  FhirPatient <-- PatientNote : context
+}
+@enduml

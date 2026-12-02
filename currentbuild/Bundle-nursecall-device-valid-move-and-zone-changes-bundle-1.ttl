@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1> a fhir:Bundle ;
+<http://dnvimatis.com/fhir/Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1> a fhir:Bundle ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "nursecall-device-valid-move-and-zone-changes-bundle-1"] ;
   fhir:Bundle.type [ fhir:value "collection"] ;
@@ -181,7 +181,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

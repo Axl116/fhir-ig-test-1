@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al> a fhir:AllergyIntolerance ;
+<http://dnvimatis.com/fhir/AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al> a fhir:AllergyIntolerance ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "clinical-allergyintolerance-invalid-fragment-id-without-value-al"] ;
   fhir:Resource.meta [
@@ -36,7 +36,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

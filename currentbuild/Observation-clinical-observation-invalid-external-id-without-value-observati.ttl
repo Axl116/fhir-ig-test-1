@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-invalid-external-id-without-value-observati> a fhir:Observation ;
+<http://dnvimatis.com/fhir/Observation/clinical-observation-invalid-external-id-without-value-observati> a fhir:Observation ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "clinical-observation-invalid-external-id-without-value-observati"] ;
   fhir:Resource.meta [
@@ -30,7 +30,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-invalid-external-id-without-value-observati.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Observation/clinical-observation-invalid-external-id-without-value-observati.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

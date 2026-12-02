@@ -6,6 +6,13 @@
   "name" : "DnvCheckinVisitStatusCodeSystem"
 },
 {
+  "id" : "fhir.dnvimatis.com",
+  "type" : "ImplementationGuide",
+  "url" : "http://dnvimatis.com/fhir/ImplementationGuide/fhir.dnvimatis.com",
+  "version" : "0.1.0",
+  "name" : "DNVImatis"
+},
+{
   "id" : "Condition-Healthy",
   "type" : "StructureDefinition",
   "url" : "http://dnvimatis.com/fhir/StructureDefinition/Condition-Healthy",
@@ -361,11 +368,4 @@
   "url" : "http://dnvimatis.com/fhir/ValueSet/checkin-visit-status",
   "version" : "0.1.0",
   "name" : "DnvCheckinVisitStatusValueSet"
-},
-{
-  "id" : "fhir.dnvimatis.com",
-  "type" : "ImplementationGuide",
-  "url" : "http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com",
-  "version" : "0.1.0",
-  "name" : "DNVImatis"
 }]

@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Communication/clinical-communication-valid-lab-information-communication-1> a fhir:Communication ;
+<http://dnvimatis.com/fhir/Communication/clinical-communication-valid-lab-information-communication-1> a fhir:Communication ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "clinical-communication-valid-lab-information-communication-1"] ;
   fhir:Resource.meta [
@@ -17,7 +17,7 @@
   ] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "extensions" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Communication clinical-communication-valid-lab-information-communication-1</b></p><a name=\"clinical-communication-valid-lab-information-communication-1\"> </a><a name=\"hcclinical-communication-valid-lab-information-communication-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-communication.html\">DNV Imatis Clinical Communication profile</a></p></div><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Classification</b>: [not stated]:  (Synthetic lab classification)</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate</b>: 2026-01-15 09:00:00+0000</p><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-criticalinfoid</code>/EXAMPLE-001</p><p><b>status</b>: Completed</p><p><b>category</b>: <span title=\"Codes:\">Synthetic lab category</span></p><p><b>subject</b>: Identifier: FellesHjelpenummer/EXAMPLE-002</p><p><b>topic</b>: <span title=\"Codes:\">Synthetic clinical topic</span></p><p><b>sent</b>: 2026-01-15 10:00:00+0100</p><p><b>sender</b>: Synthetic laboratory</p><h3>Payloads</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Content[x]</b></td></tr><tr><td style=\"display: none\">*</td><td>Synthetic clinical information, not a NurseCall alarm.</td></tr></table><p><b>note</b>: </p><blockquote><div><p>Synthetic lab note.</p>\n</div></blockquote></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Communication clinical-communication-valid-lab-information-communication-1</b></p><a name=\"clinical-communication-valid-lab-information-communication-1\"> </a><a name=\"hcclinical-communication-valid-lab-information-communication-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-clinical-communication.html\">DNV Imatis Clinical Communication profile</a></p></div><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-Classification</b>: [not stated]:  (Synthetic lab classification)</p><p><b>no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate</b>: 2026-01-15 09:00:00+0000</p><p><b>identifier</b>: <code>http://dips.no/fhir/namingsystem/dips-criticalinfoid</code>/EXAMPLE-001</p><p><b>status</b>: Completed</p><p><b>category</b>: <span title=\"Codes:\">Synthetic lab category</span></p><p><b>subject</b>: Identifier: <code>urn:oid:2.16.578.1.12.4.1.4.3</code>/EXAMPLE-002</p><p><b>topic</b>: <span title=\"Codes:\">Synthetic clinical topic</span></p><p><b>sent</b>: 2026-01-15 10:00:00+0100</p><p><b>sender</b>: Synthetic laboratory</p><h3>Payloads</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Content[x]</b></td></tr><tr><td style=\"display: none\">*</td><td>Synthetic clinical information, not a NurseCall alarm.</td></tr></table><p><b>note</b>: </p><blockquote><div><p>Synthetic lab note.</p>\n</div></blockquote></div>"
   ] ;
   fhir:DomainResource.extension [
      fhir:index 0 ;
@@ -64,7 +64,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Communication/clinical-communication-valid-lab-information-communication-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Communication/clinical-communication-valid-lab-information-communication-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

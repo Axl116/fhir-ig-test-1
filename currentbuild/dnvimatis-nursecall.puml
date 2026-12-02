@@ -1,0 +1,93 @@
+@startuml
+title DNV Imatis - Nurse Call artifacts
+left to right direction
+skinparam packageStyle rectangle
+skinparam classAttributeIconSize 0
+hide empty members
+
+package "Nurse Call" {
+  class "FHIR Communication" as FhirCommunication <<FHIR R4>>
+  class "FHIR Device" as FhirDevice <<FHIR R4>>
+  class "FHIR Location" as FhirLocation <<FHIR R4>>
+  class "FHIR Media" as FhirMedia <<FHIR R4>>
+
+  class "nursecall-communication" as NursecallCommunication <<Profile>>
+  class "nursecall-device" as NursecallDevice <<Profile>>
+  class "nursecall-location" as NursecallLocation <<Profile>>
+  class "nursecall-media" as NursecallMedia <<Profile>>
+
+  class "communication-AlarmPriority" as AlarmPriority <<Extension>>
+  class "communication-AlarmValue" as AlarmValue <<Extension>>
+  class "communication-ExternalAlarmCode" as ExternalAlarmCode <<Extension>>
+  class "communication-ExternalAlarmCodeText" as ExternalAlarmCodeText <<Extension>>
+  class "communication-ExternalAlarmText" as ExternalAlarmText <<Extension>>
+  class "communication-InternalAlarmCode" as InternalAlarmCode <<Extension>>
+  class "communication-InternalAlarmText" as InternalAlarmText <<Extension>>
+
+  class "device-DefaultLocationItemId" as DefaultLocationItemId <<Extension>>
+  class "device-ExternalId" as DeviceExternalId <<Extension>>
+  class "device-LogicalLocation" as LogicalLocation <<Extension>>
+  class "device-LogicalLocationPrevious" as LogicalLocationPrevious <<Extension>>
+  class "device-LogicalZoneLocation" as LogicalZoneLocation <<Extension>>
+  class "device-LogicalZoneLocationPrevious" as LogicalZoneLocationPrevious <<Extension>>
+  class "location-itemExternalId" as LocationItemExternalId <<Extension>>
+  class "origin" as Origin <<Extension>>
+
+  class "location-Source" as LocationSource <<Extension>>
+  class "location-source-lowercase" as LocationSourceLowercase <<Extension>>
+  class "media-CommunicationExternalId" as MediaCommunicationExternalId <<Extension>>
+  class "media-VisualizationId" as MediaVisualizationId <<Extension>>
+
+  FhirCommunication <|-- NursecallCommunication
+  FhirDevice <|-- NursecallDevice
+  FhirLocation <|-- NursecallLocation
+  FhirMedia <|-- NursecallMedia
+
+  NursecallCommunication ..> AlarmPriority : constrains
+  NursecallCommunication ..> AlarmValue : constrains
+  NursecallCommunication ..> ExternalAlarmCode : constrains
+  NursecallCommunication ..> ExternalAlarmCodeText : constrains
+  NursecallCommunication ..> ExternalAlarmText : constrains
+  NursecallCommunication ..> InternalAlarmCode : constrains
+  NursecallCommunication ..> InternalAlarmText : constrains
+
+  NursecallDevice ..> DefaultLocationItemId : constrains
+  NursecallDevice ..> DeviceExternalId : constrains
+  NursecallDevice ..> LogicalLocation : constrains
+  NursecallDevice ..> LogicalLocationPrevious : constrains
+  NursecallDevice ..> LogicalZoneLocation : constrains
+  NursecallDevice ..> LogicalZoneLocationPrevious : constrains
+  NursecallDevice ..> LocationItemExternalId : constrains
+  NursecallDevice ..> Origin : constrains
+
+  NursecallLocation ..> DefaultLocationItemId : constrains
+  NursecallLocation ..> LocationSource : constrains
+  NursecallLocation ..> LocationSourceLowercase : constrains
+  NursecallLocation ..> Origin : constrains
+  NursecallMedia ..> MediaCommunicationExternalId : constrains
+  NursecallMedia ..> MediaVisualizationId : constrains
+
+  FhirCommunication <-- AlarmPriority : context
+  FhirCommunication <-- AlarmValue : context
+  FhirCommunication <-- ExternalAlarmCode : context
+  FhirCommunication <-- ExternalAlarmCodeText : context
+  FhirCommunication <-- ExternalAlarmText : context
+  FhirCommunication <-- InternalAlarmCode : context
+  FhirCommunication <-- InternalAlarmText : context
+
+  FhirDevice <-- DefaultLocationItemId : context
+  FhirLocation <-- DefaultLocationItemId : context
+  FhirDevice <-- DeviceExternalId : context
+  FhirDevice <-- LogicalLocation : context
+  FhirDevice <-- LogicalLocationPrevious : context
+  FhirDevice <-- LogicalZoneLocation : context
+  FhirDevice <-- LogicalZoneLocationPrevious : context
+  FhirDevice <-- LocationItemExternalId : context
+  FhirDevice <-- Origin : context
+  FhirLocation <-- Origin : context
+  FhirLocation <-- LocationSource : context
+  FhirLocation <-- LocationSourceLowercase : context
+  FhirMedia <-- MediaCommunicationExternalId : context
+  FhirMedia <-- MediaVisualizationId : context
+}
+@enduml

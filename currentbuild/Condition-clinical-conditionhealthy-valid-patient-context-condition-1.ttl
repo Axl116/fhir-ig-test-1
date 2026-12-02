@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-conditionhealthy-valid-patient-context-condition-1> a fhir:Condition ;
+<http://dnvimatis.com/fhir/Condition/clinical-conditionhealthy-valid-patient-context-condition-1> a fhir:Condition ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "clinical-conditionhealthy-valid-patient-context-condition-1"] ;
   fhir:Resource.meta [
@@ -17,7 +17,7 @@
   ] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Condition clinical-conditionhealthy-valid-patient-context-condition-1</b></p><a name=\"clinical-conditionhealthy-valid-patient-context-condition-1\"> </a><a name=\"hcclinical-conditionhealthy-valid-patient-context-condition-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-Condition-Healthy.html\">DNV Imatis Condition Healthy profile</a></p></div><p><b>code</b>: <span title=\"Codes:\">No critical information returned by source; not a clinical statement of health</span></p><p><b>subject</b>: Identifier: FellesHjelpenummer/EXAMPLE-001</p></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: Condition clinical-conditionhealthy-valid-patient-context-condition-1</b></p><a name=\"clinical-conditionhealthy-valid-patient-context-condition-1\"> </a><a name=\"hcclinical-conditionhealthy-valid-patient-context-condition-1\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-Condition-Healthy.html\">DNV Imatis Condition Healthy profile</a></p></div><p><b>code</b>: <span title=\"Codes:\">No critical information returned by source; not a clinical statement of health</span></p><p><b>subject</b>: Identifier: <code>urn:oid:2.16.578.1.12.4.1.4.3</code>/EXAMPLE-001</p></div>"
   ] ;
   fhir:Condition.code [
      fhir:CodeableConcept.text [ fhir:value "No critical information returned by source; not a clinical statement of health" ]
@@ -31,7 +31,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-conditionhealthy-valid-patient-context-condition-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Condition/clinical-conditionhealthy-valid-patient-context-condition-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

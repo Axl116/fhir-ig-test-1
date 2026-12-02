@@ -50,7 +50,7 @@ Profile: [DNV Imatis Clinical Condition profile](StructureDefinition-clinical-co
 
 **code**: Synthetic critical-information record; not clinical advice
 
-**subject**: Identifier: FellesHjelpenummer/EXAMPLE-002
+**subject**: Identifier: `urn:oid:2.16.578.1.12.4.1.4.3`/EXAMPLE-002
 
 **recordedDate**: 2026-01-15 10:00:00+0100
 

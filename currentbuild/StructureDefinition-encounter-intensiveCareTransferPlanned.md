@@ -48,7 +48,7 @@ Other representations of profile: [CSV](StructureDefinition-encounter-intensiveC
   "title" : "DNV Imatis Encounter Intensive Care Transfer Planned extension",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T07:25:48+00:00",
+  "date" : "2026-12-02T07:59:40+00:00",
   "publisher" : "DNV Imatis",
   "contact" : [{
     "name" : "DNV Imatis",

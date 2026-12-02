@@ -36,6 +36,22 @@ The `checkin-visit-status` CodeSystem defines the workflow codes used by the `ch
 
 Task input type patterns require a coding from the corresponding code system while leaving code values and additional codings open.
 
+#### Artifact diagrams
+
+These PlantUML diagrams show the guide's profiles, extensions, and terminology resources by solution area. The example catalog remains available on the [Examples](examples.md) page.
+
+![](../images/dnvimatis-admission.svg)
+
+![](../images/dnvimatis-checkin.svg)
+
+![](../images/dnvimatis-clinical.svg)
+
+![](../images/dnvimatis-nursecall.svg)
+
+![](../images/dnvimatis-patient-identity.svg)
+
+![](../images/dnvimatis-tasks.svg)
+
 #### FSH aliases
 
 `input/fsh/aliases.fsh` declares aliases for exact URL values found in the source registry and definitions. Alias status comments distinguish registry entries from a URL encountered in a definition but absent from the registry. A FSH alias is only a shorthand for a URL; it is not a profile, terminology resource, or endorsement.

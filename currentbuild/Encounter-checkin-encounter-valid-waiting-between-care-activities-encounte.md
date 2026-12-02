@@ -14,7 +14,7 @@ Profile: [DNV Imatis Check-in Encounter profile](StructureDefinition-checkin-enc
 
 **class**: [ActCode: AMB](http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
 
-**subject**: [Patient/checkin-encounter-valid-waiting-between-care-activities-patient](https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-encounter-valid-waiting-between-care-activities-patient)
+**subject**: [Patient/checkin-encounter-valid-waiting-between-care-activities-patient](Patient/checkin-encounter-valid-waiting-between-care-activities-patient)
 
 **period**: 2026-11-16 10:00:00+0200 --> (ongoing)
 

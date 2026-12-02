@@ -6,7 +6,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-valid-score-with-components-observation-1> a fhir:Observation ;
+<http://dnvimatis.com/fhir/Observation/clinical-observation-valid-score-with-components-observation-1> a fhir:Observation ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "clinical-observation-valid-score-with-components-observation-1"] ;
   fhir:Resource.meta [
@@ -79,7 +79,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-valid-score-with-components-observation-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Observation/clinical-observation-valid-score-with-components-observation-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

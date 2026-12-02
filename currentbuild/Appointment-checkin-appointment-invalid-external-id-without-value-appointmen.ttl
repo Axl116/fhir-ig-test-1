@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-invalid-external-id-without-value-appointmen> a fhir:Appointment ;
+<http://dnvimatis.com/fhir/Appointment/checkin-appointment-invalid-external-id-without-value-appointmen> a fhir:Appointment ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "checkin-appointment-invalid-external-id-without-value-appointmen"] ;
   fhir:Resource.meta [
@@ -34,7 +34,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-invalid-external-id-without-value-appointmen.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Appointment/checkin-appointment-invalid-external-id-without-value-appointmen.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1> a fhir:Bundle ;
+<http://dnvimatis.com/fhir/Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1> a fhir:Bundle ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "checkin-encounter-valid-current-status-code-cases-bundle-1"] ;
   fhir:Bundle.type [ fhir:value "collection"] ;
@@ -38,7 +38,7 @@
   ] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "extensions" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_checkin-encounter-valid-current-status-code-cases-encounter-2\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-valid-current-status-code-cases-encounter-2</b></p><a name=\"checkin-encounter-valid-current-status-code-cases-encounter-2\"> </a><a name=\"hccheckin-encounter-valid-current-status-code-cases-encounter-2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-unknown\">DNV Imatis Check-in Visit Status code system: unknown</a> (Unknown)</p><p><b>status</b>: Planned</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&amp;canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-encounter-valid-current-status-code-cases-patient\">Patient/checkin-encounter-valid-current-status-code-cases-patient</a></p></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_checkin-encounter-valid-current-status-code-cases-encounter-2\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-valid-current-status-code-cases-encounter-2</b></p><a name=\"checkin-encounter-valid-current-status-code-cases-encounter-2\"> </a><a name=\"hccheckin-encounter-valid-current-status-code-cases-encounter-2\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-unknown\">DNV Imatis Check-in Visit Status code system: unknown</a> (Unknown)</p><p><b>status</b>: Planned</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"Patient/checkin-encounter-valid-current-status-code-cases-patient\">Patient/checkin-encounter-valid-current-status-code-cases-patient</a></p></div>"
   ] ;
   fhir:DomainResource.extension [
      fhir:index 0 ;
@@ -54,7 +54,7 @@
      fhir:Coding.code [ fhir:value "AMB" ]
   ] ;
   fhir:Encounter.subject [
-     fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/checkin-encounter-valid-current-status-code-cases-patient> ;
+     fhir:link <http://dnvimatis.com/fhir/Patient/checkin-encounter-valid-current-status-code-cases-patient> ;
      fhir:Reference.reference [ fhir:value "Patient/checkin-encounter-valid-current-status-code-cases-patient" ]
   ] .
 
@@ -69,7 +69,7 @@
   ] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "extensions" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_checkin-encounter-valid-current-status-code-cases-encounter-3\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-valid-current-status-code-cases-encounter-3</b></p><a name=\"checkin-encounter-valid-current-status-code-cases-encounter-3\"> </a><a name=\"hccheckin-encounter-valid-current-status-code-cases-encounter-3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-checkin-not-allowed\">DNV Imatis Check-in Visit Status code system: checkin-not-allowed</a> (Check-in not allowed)</p><p><b>status</b>: Planned</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&amp;canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-encounter-valid-current-status-code-cases-patient\">Patient/checkin-encounter-valid-current-status-code-cases-patient</a></p></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_checkin-encounter-valid-current-status-code-cases-encounter-3\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-valid-current-status-code-cases-encounter-3</b></p><a name=\"checkin-encounter-valid-current-status-code-cases-encounter-3\"> </a><a name=\"hccheckin-encounter-valid-current-status-code-cases-encounter-3\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-checkin-not-allowed\">DNV Imatis Check-in Visit Status code system: checkin-not-allowed</a> (Check-in not allowed)</p><p><b>status</b>: Planned</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"Patient/checkin-encounter-valid-current-status-code-cases-patient\">Patient/checkin-encounter-valid-current-status-code-cases-patient</a></p></div>"
   ] ;
   fhir:DomainResource.extension [
      fhir:index 0 ;
@@ -85,7 +85,7 @@
      fhir:Coding.code [ fhir:value "AMB" ]
   ] ;
   fhir:Encounter.subject [
-     fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/checkin-encounter-valid-current-status-code-cases-patient> ;
+     fhir:link <http://dnvimatis.com/fhir/Patient/checkin-encounter-valid-current-status-code-cases-patient> ;
      fhir:Reference.reference [ fhir:value "Patient/checkin-encounter-valid-current-status-code-cases-patient" ]
   ] .
 
@@ -100,7 +100,7 @@
   ] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "extensions" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_checkin-encounter-valid-current-status-code-cases-encounter-4\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-valid-current-status-code-cases-encounter-4</b></p><a name=\"checkin-encounter-valid-current-status-code-cases-encounter-4\"> </a><a name=\"hccheckin-encounter-valid-current-status-code-cases-encounter-4\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-checked-in\">DNV Imatis Check-in Visit Status code system: checked-in</a> (Checked in)</p><p><b>status</b>: Planned</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&amp;canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-encounter-valid-current-status-code-cases-patient\">Patient/checkin-encounter-valid-current-status-code-cases-patient</a></p></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_checkin-encounter-valid-current-status-code-cases-encounter-4\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-valid-current-status-code-cases-encounter-4</b></p><a name=\"checkin-encounter-valid-current-status-code-cases-encounter-4\"> </a><a name=\"hccheckin-encounter-valid-current-status-code-cases-encounter-4\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-checked-in\">DNV Imatis Check-in Visit Status code system: checked-in</a> (Checked in)</p><p><b>status</b>: Planned</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"Patient/checkin-encounter-valid-current-status-code-cases-patient\">Patient/checkin-encounter-valid-current-status-code-cases-patient</a></p></div>"
   ] ;
   fhir:DomainResource.extension [
      fhir:index 0 ;
@@ -116,7 +116,7 @@
      fhir:Coding.code [ fhir:value "AMB" ]
   ] ;
   fhir:Encounter.subject [
-     fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/checkin-encounter-valid-current-status-code-cases-patient> ;
+     fhir:link <http://dnvimatis.com/fhir/Patient/checkin-encounter-valid-current-status-code-cases-patient> ;
      fhir:Reference.reference [ fhir:value "Patient/checkin-encounter-valid-current-status-code-cases-patient" ]
   ] .
 
@@ -131,7 +131,7 @@
   ] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "extensions" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_checkin-encounter-valid-current-status-code-cases-encounter-5\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-valid-current-status-code-cases-encounter-5</b></p><a name=\"checkin-encounter-valid-current-status-code-cases-encounter-5\"> </a><a name=\"hccheckin-encounter-valid-current-status-code-cases-encounter-5\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-dismissed\">DNV Imatis Check-in Visit Status code system: dismissed</a> (Dismissed)</p><p><b>status</b>: Finished</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&amp;canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-encounter-valid-current-status-code-cases-patient\">Patient/checkin-encounter-valid-current-status-code-cases-patient</a></p></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"Encounter_checkin-encounter-valid-current-status-code-cases-encounter-5\"> </a><p class=\"res-header-id\"><b>Generated Narrative: Encounter checkin-encounter-valid-current-status-code-cases-encounter-5</b></p><a name=\"checkin-encounter-valid-current-status-code-cases-encounter-5\"> </a><a name=\"hccheckin-encounter-valid-current-status-code-cases-encounter-5\"> </a><div style=\"display: inline-block; background-color: #fbffeb; padding: 6px; margin: 4px; border: 1px solid #8da1b4; border-radius: 5px; line-height: 60%\"><p style=\"margin-bottom: 0px\"/><p style=\"margin-bottom: 0px\">Profile: <a href=\"StructureDefinition-checkin-encounter.html\">DNV Imatis Check-in Encounter profile</a></p></div><p><b>DNV Imatis Check-in Visit Status extension</b>: <a href=\"CodeSystem-checkin-visit-status.html#checkin-visit-status-dismissed\">DNV Imatis Check-in Visit Status code system: dismissed</a> (Dismissed)</p><p><b>status</b>: Finished</p><p><b>class</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB\">ActCode: AMB</a> (ambulatory)</p><p><b>subject</b>: <a href=\"Patient/checkin-encounter-valid-current-status-code-cases-patient\">Patient/checkin-encounter-valid-current-status-code-cases-patient</a></p></div>"
   ] ;
   fhir:DomainResource.extension [
      fhir:index 0 ;
@@ -147,13 +147,13 @@
      fhir:Coding.code [ fhir:value "AMB" ]
   ] ;
   fhir:Encounter.subject [
-     fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/checkin-encounter-valid-current-status-code-cases-patient> ;
+     fhir:link <http://dnvimatis.com/fhir/Patient/checkin-encounter-valid-current-status-code-cases-patient> ;
      fhir:Reference.reference [ fhir:value "Patient/checkin-encounter-valid-current-status-code-cases-patient" ]
   ] .
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

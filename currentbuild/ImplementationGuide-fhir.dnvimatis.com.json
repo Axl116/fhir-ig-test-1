@@ -3,14 +3,14 @@
   "id" : "fhir.dnvimatis.com",
   "text" : {
     "status" : "generated",
-    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide fhir.dnvimatis.com</b></p><a name=\"fhir.dnvimatis.com\"> </a><a name=\"hcfhir.dnvimatis.com\"> </a><h2>DNVImatis</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com</pre><div><p>FHIR R4 profiles, extensions, terminology, and examples for DNV Imatis solutions.</p>\n</div></div>"
+    "div" : "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide fhir.dnvimatis.com</b></p><a name=\"fhir.dnvimatis.com\"> </a><a name=\"hcfhir.dnvimatis.com\"> </a><h2>DNVImatis</h2><p>The official URL for this implementation guide is: </p><pre>http://dnvimatis.com/fhir/ImplementationGuide/fhir.dnvimatis.com</pre><div><p>FHIR R4 profiles, extensions, terminology, and examples for DNV Imatis solutions.</p>\n</div></div>"
   },
-  "url" : "http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com",
+  "url" : "http://dnvimatis.com/fhir/ImplementationGuide/fhir.dnvimatis.com",
   "version" : "0.1.0",
   "name" : "DNVImatis",
   "title" : "DNV Imatis Implementation Guide",
   "status" : "draft",
-  "date" : "2026-12-02T07:25:48+00:00",
+  "date" : "2026-12-02T07:59:40+00:00",
   "publisher" : "DNV Imatis",
   "contact" : [{
     "name" : "DNV Imatis",
@@ -39,12 +39,6 @@
     "uri" : "http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions",
     "packageId" : "hl7.fhir.uv.extensions.r4",
     "version" : "5.4.1"
-  },
-  {
-    "id" : "hl7_fhir_no_basis",
-    "uri" : "http://fhir.org/packages/hl7.fhir.no.basis/ImplementationGuide/hl7.fhir.no.basis",
-    "packageId" : "hl7.fhir.no.basis",
-    "version" : "2.2.2"
   },
   {
     "id" : "hl7_terminology_r4",
@@ -163,7 +157,7 @@
       },
       {
         "url" : "value",
-        "valueString" : "http://fhir.dnvimatis.com/fhir/ig/history.html"
+        "valueString" : "http://dnvimatis.com/fhir/history.html"
       }],
       "url" : "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter"
     },

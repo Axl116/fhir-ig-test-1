@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-wrong-input-type-task-1> a fhir:Task ;
+<http://dnvimatis.com/fhir/Task/tasks-task-invalid-wrong-input-type-task-1> a fhir:Task ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "tasks-task-invalid-wrong-input-type-task-1"] ;
   fhir:Resource.meta [
@@ -35,7 +35,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-wrong-input-type-task-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Task/tasks-task-invalid-wrong-input-type-task-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

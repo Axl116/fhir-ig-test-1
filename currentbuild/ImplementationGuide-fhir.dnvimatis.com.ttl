@@ -5,19 +5,19 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com> a fhir:ImplementationGuide ;
+<http://dnvimatis.com/fhir/ImplementationGuide/fhir.dnvimatis.com> a fhir:ImplementationGuide ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "fhir.dnvimatis.com"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide fhir.dnvimatis.com</b></p><a name=\"fhir.dnvimatis.com\"> </a><a name=\"hcfhir.dnvimatis.com\"> </a><h2>DNVImatis</h2><p>The official URL for this implementation guide is: </p><pre>http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com</pre><div><p>FHIR R4 profiles, extensions, terminology, and examples for DNV Imatis solutions.</p>\n</div></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><p class=\"res-header-id\"><b>Generated Narrative: ImplementationGuide fhir.dnvimatis.com</b></p><a name=\"fhir.dnvimatis.com\"> </a><a name=\"hcfhir.dnvimatis.com\"> </a><h2>DNVImatis</h2><p>The official URL for this implementation guide is: </p><pre>http://dnvimatis.com/fhir/ImplementationGuide/fhir.dnvimatis.com</pre><div><p>FHIR R4 profiles, extensions, terminology, and examples for DNV Imatis solutions.</p>\n</div></div>"
   ] ;
-  fhir:ImplementationGuide.url [ fhir:value "http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com"] ;
+  fhir:ImplementationGuide.url [ fhir:value "http://dnvimatis.com/fhir/ImplementationGuide/fhir.dnvimatis.com"] ;
   fhir:ImplementationGuide.version [ fhir:value "0.1.0"] ;
   fhir:ImplementationGuide.name [ fhir:value "DNVImatis"] ;
   fhir:ImplementationGuide.title [ fhir:value "DNV Imatis Implementation Guide"] ;
   fhir:ImplementationGuide.status [ fhir:value "draft"] ;
-  fhir:ImplementationGuide.date [ fhir:value "2026-12-02T07:25:48+00:00"^^xsd:dateTime] ;
+  fhir:ImplementationGuide.date [ fhir:value "2026-12-02T07:59:40+00:00"^^xsd:dateTime] ;
   fhir:ImplementationGuide.publisher [ fhir:value "DNV Imatis"] ;
   fhir:ImplementationGuide.contact [
      fhir:index 0 ;
@@ -60,15 +60,6 @@
      fhir:ImplementationGuide.dependsOn.version [ fhir:value "5.4.1" ]
   ], [
      fhir:index 1 ;
-     fhir:Element.id [ fhir:value "hl7_fhir_no_basis" ] ;
-     fhir:ImplementationGuide.dependsOn.uri [
-       fhir:value "http://fhir.org/packages/hl7.fhir.no.basis/ImplementationGuide/hl7.fhir.no.basis" ;
-       fhir:link <http://fhir.org/packages/hl7.fhir.no.basis/ImplementationGuide/hl7.fhir.no.basis>
-     ] ;
-     fhir:ImplementationGuide.dependsOn.packageId [ fhir:value "hl7.fhir.no.basis" ] ;
-     fhir:ImplementationGuide.dependsOn.version [ fhir:value "2.2.2" ]
-  ], [
-     fhir:index 2 ;
      fhir:Element.id [ fhir:value "hl7_terminology_r4" ] ;
      fhir:ImplementationGuide.dependsOn.uri [
        fhir:value "http://terminology.hl7.org/ImplementationGuide/hl7.terminology" ;
@@ -199,7 +190,7 @@
        ], [
          fhir:index 1 ;
          fhir:Extension.url [ fhir:value "value" ] ;
-         fhir:Extension.valueString [ fhir:value "http://fhir.dnvimatis.com/fhir/ig/history.html" ]
+         fhir:Extension.valueString [ fhir:value "http://dnvimatis.com/fhir/history.html" ]
        ] ;
        fhir:Extension.url [ fhir:value "http://hl7.org/fhir/tools/StructureDefinition/ig-parameter" ]
      ], [
@@ -391,7 +382,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-invalid-companion-as-boolean-encounter-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/admission-encounter-invalid-companion-as-boolean-encounter-1> ;
          fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-invalid-companion-as-boolean-encounter-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncounterinvalidcompanionasbooleanEncounter1" ] ;
@@ -407,7 +398,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-invalid-note-type-as-string-encounter-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/admission-encounter-invalid-note-type-as-string-encounter-1> ;
          fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-invalid-note-type-as-string-encounter-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncounterinvalidnotetypeasstringEncounter1" ] ;
@@ -423,7 +414,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-invalid-repeated-visit-description-encounter> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/admission-encounter-invalid-repeated-visit-description-encounter> ;
          fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-invalid-repeated-visit-description-encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncounterinvalidrepeatedvisitdescriptionEncounter1" ] ;
@@ -439,7 +430,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-invalid-visit-number-without-value-encounter> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/admission-encounter-invalid-visit-number-without-value-encounter> ;
          fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-invalid-visit-number-without-value-encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncounterinvalidvisitnumberwithoutvalueEncounter1" ] ;
@@ -455,7 +446,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-a01-admission-pilot-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/admission-encounter-valid-a01-admission-pilot-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-a01-admission-pilot-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalida01admissionpilotBundle1" ] ;
@@ -468,7 +459,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-admission-discharge-a03-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/admission-encounter-valid-admission-discharge-a03-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-admission-discharge-a03-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidadmissiondischargea03Bundle1" ] ;
@@ -481,7 +472,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidadmissiontransfera02Bundle1" ] ;
@@ -494,7 +485,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-admission-with-location-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/admission-encounter-valid-admission-with-location-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-admission-with-location-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidadmissionwithlocationBundle1" ] ;
@@ -507,7 +498,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-valid-discharge-encounter-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/admission-encounter-valid-discharge-encounter-1> ;
          fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-valid-discharge-encounter-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervaliddischargeEncounter1" ] ;
@@ -523,7 +514,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-lifecare-occupancy-snapshot-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/admission-encounter-valid-lifecare-occupancy-snapshot-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-lifecare-occupancy-snapshot-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidlifecareoccupancysnapshotBundle1" ] ;
@@ -536,7 +527,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/admission-encounter-valid-preadmission-encounter-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/admission-encounter-valid-preadmission-encounter-1> ;
          fhir:Reference.reference [ fhir:value "Encounter/admission-encounter-valid-preadmission-encounter-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidpreadmissionEncounter1" ] ;
@@ -552,7 +543,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-same-patient-multiple-encounters-bundl> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/admission-encounter-valid-same-patient-multiple-encounters-bundl> ;
          fhir:Reference.reference [ fhir:value "Bundle/admission-encounter-valid-same-patient-multiple-encounters-bundl" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionEncountervalidsamepatientmultipleencountersBundle1" ] ;
@@ -565,7 +556,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-linkage-valid-patient-merge-a40-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/admission-linkage-valid-patient-merge-a40-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/admission-linkage-valid-patient-merge-a40-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionLinkagevalidpatientmergea40Bundle1" ] ;
@@ -578,7 +569,7 @@
          fhir:Extension.valueString [ fhir:value "Location" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/admission-location-invalid-external-id-without-value-location-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Location/admission-location-invalid-external-id-without-value-location-1> ;
          fhir:Reference.reference [ fhir:value "Location/admission-location-invalid-external-id-without-value-location-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionLocationinvalidexternalidwithoutvalueLocation1" ] ;
@@ -594,7 +585,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-task-valid-cleaning-completed-location-task-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/admission-task-valid-cleaning-completed-location-task-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/admission-task-valid-cleaning-completed-location-task-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "AdmissionTaskvalidcleaningcompletedlocationtaskBundle1" ] ;
@@ -607,7 +598,7 @@
          fhir:Extension.valueString [ fhir:value "Appointment" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-invalid-duplicate-visit-status-appointment-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Appointment/checkin-appointment-invalid-duplicate-visit-status-appointment-1> ;
          fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-invalid-duplicate-visit-status-appointment-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentinvalidduplicatevisitstatusAppointment1" ] ;
@@ -623,7 +614,7 @@
          fhir:Extension.valueString [ fhir:value "Appointment" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-invalid-external-id-without-value-appointmen> ;
+         fhir:link <http://dnvimatis.com/fhir/Appointment/checkin-appointment-invalid-external-id-without-value-appointmen> ;
          fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-invalid-external-id-without-value-appointmen" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentinvalidexternalidwithoutvalueAppointment1" ] ;
@@ -639,7 +630,7 @@
          fhir:Extension.valueString [ fhir:value "Appointment" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-invalid-filler-id-without-value-appointment> ;
+         fhir:link <http://dnvimatis.com/fhir/Appointment/checkin-appointment-invalid-filler-id-without-value-appointment> ;
          fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-invalid-filler-id-without-value-appointment" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentinvalidfilleridwithoutvalueAppointment1" ] ;
@@ -655,7 +646,7 @@
          fhir:Extension.valueString [ fhir:value "Appointment" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-valid-appointment-only-with-visit-status-app> ;
+         fhir:link <http://dnvimatis.com/fhir/Appointment/checkin-appointment-valid-appointment-only-with-visit-status-app> ;
          fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-valid-appointment-only-with-visit-status-app" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentvalidappointmentonlywithvisitstatusAppointment1" ] ;
@@ -671,7 +662,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-appointment-valid-booking-with-service-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/checkin-appointment-valid-booking-with-service-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/checkin-appointment-valid-booking-with-service-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentvalidbookingwithserviceBundle1" ] ;
@@ -684,7 +675,7 @@
          fhir:Extension.valueString [ fhir:value "Appointment" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-valid-cancellation-status-only-appointment-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Appointment/checkin-appointment-valid-cancellation-status-only-appointment-1> ;
          fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-valid-cancellation-status-only-appointment-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentvalidcancellationstatusonlyAppointment1" ] ;
@@ -700,7 +691,7 @@
          fhir:Extension.valueString [ fhir:value "Appointment" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-valid-identifier-variants-appointment-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Appointment/checkin-appointment-valid-identifier-variants-appointment-1> ;
          fhir:Reference.reference [ fhir:value "Appointment/checkin-appointment-valid-identifier-variants-appointment-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInAppointmentvalididentifiervariantsAppointment1" ] ;
@@ -716,7 +707,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1> ;
          fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncounterinvalidduplicatevisitstatusEncounter1" ] ;
@@ -732,7 +723,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-encounter-inpatient-class-encounter-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/checkin-encounter-invalid-encounter-inpatient-class-encounter-1> ;
          fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-invalid-encounter-inpatient-class-encounter-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncounterinvalidencounterinpatientclassEncounter1" ] ;
@@ -748,7 +739,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-encounter-missing-subject-encounter-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/checkin-encounter-invalid-encounter-missing-subject-encounter-1> ;
          fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-invalid-encounter-missing-subject-encounter-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncounterinvalidencountermissingsubjectEncounter1" ] ;
@@ -764,7 +755,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en> ;
          fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncounterinvalidencounterunknownvisitstatuscodeEncounter1" ] ;
@@ -780,7 +771,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-invalid-encounter-visit-status-wrong-type-enco> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/checkin-encounter-invalid-encounter-visit-status-wrong-type-enco> ;
          fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-invalid-encounter-visit-status-wrong-type-enco" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncounterinvalidencountervisitstatuswrongtypeEncounter1" ] ;
@@ -796,7 +787,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/checkin-encounter-valid-current-status-code-cases-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidcurrentstatuscodecasesBundle1" ] ;
@@ -809,7 +800,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-encounter-linked-appointment-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/checkin-encounter-valid-encounter-linked-appointment-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/checkin-encounter-valid-encounter-linked-appointment-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidencounterlinkedappointmentBundle1" ] ;
@@ -822,7 +813,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-encounter-only-with-patient-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/checkin-encounter-valid-encounter-only-with-patient-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/checkin-encounter-valid-encounter-only-with-patient-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidencounteronlywithpatientBundle1" ] ;
@@ -835,7 +826,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/checkin-encounter-valid-encounter-with-context-resources-bundle> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/checkin-encounter-valid-encounter-with-context-resources-bundle> ;
          fhir:Reference.reference [ fhir:value "Bundle/checkin-encounter-valid-encounter-with-context-resources-bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidencounterwithcontextresourcesBundle1" ] ;
@@ -848,7 +839,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-valid-encounter-with-referenced-patient-encoun> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/checkin-encounter-valid-encounter-with-referenced-patient-encoun> ;
          fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-valid-encounter-with-referenced-patient-encoun" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidencounterwithreferencedpatientEncounter1" ] ;
@@ -864,7 +855,7 @@
          fhir:Extension.valueString [ fhir:value "Encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Encounter/checkin-encounter-valid-waiting-between-care-activities-encounte> ;
+         fhir:link <http://dnvimatis.com/fhir/Encounter/checkin-encounter-valid-waiting-between-care-activities-encounte> ;
          fhir:Reference.reference [ fhir:value "Encounter/checkin-encounter-valid-waiting-between-care-activities-encounte" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInEncountervalidwaitingbetweencareactivitiesEncounter1" ] ;
@@ -880,7 +871,7 @@
          fhir:Extension.valueString [ fhir:value "Location" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/checkin-location-invalid-external-id-without-value-location-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Location/checkin-location-invalid-external-id-without-value-location-1> ;
          fhir:Reference.reference [ fhir:value "Location/checkin-location-invalid-external-id-without-value-location-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInLocationinvalidexternalidwithoutvalueLocation1" ] ;
@@ -896,7 +887,7 @@
          fhir:Extension.valueString [ fhir:value "Location" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/checkin-location-invalid-point-of-care-without-value-location-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Location/checkin-location-invalid-point-of-care-without-value-location-1> ;
          fhir:Reference.reference [ fhir:value "Location/checkin-location-invalid-point-of-care-without-value-location-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInLocationinvalidpointofcarewithoutvalueLocation1" ] ;
@@ -912,7 +903,7 @@
          fhir:Extension.valueString [ fhir:value "Location" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/checkin-location-valid-clinic-location-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Location/checkin-location-valid-clinic-location-1> ;
          fhir:Reference.reference [ fhir:value "Location/checkin-location-valid-clinic-location-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInLocationvalidclinicLocation1" ] ;
@@ -929,7 +920,7 @@
          fhir:Extension.valueString [ fhir:value "ServiceRequest" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1> ;
+         fhir:link <http://dnvimatis.com/fhir/ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1> ;
          fhir:Reference.reference [ fhir:value "ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "CheckInServiceRequestvalidscheduledserviceServiceRequest1" ] ;
@@ -945,7 +936,7 @@
          fhir:Extension.valueString [ fhir:value "AllergyIntolerance" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al> ;
+         fhir:link <http://dnvimatis.com/fhir/AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al> ;
          fhir:Reference.reference [ fhir:value "AllergyIntolerance/clinical-allergyintolerance-invalid-fragment-id-without-value-al" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalAllergyIntoleranceinvalidfragmentidwithoutvalueAllergyIntolerance1" ] ;
@@ -961,7 +952,7 @@
          fhir:Extension.valueString [ fhir:value "AllergyIntolerance" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole> ;
+         fhir:link <http://dnvimatis.com/fhir/AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole> ;
          fhir:Reference.reference [ fhir:value "AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalAllergyIntolerancevalidadversereactionAllergyIntolerance1" ] ;
@@ -977,7 +968,7 @@
          fhir:Extension.valueString [ fhir:value "Communication" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Communication/clinical-communication-valid-lab-information-communication-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Communication/clinical-communication-valid-lab-information-communication-1> ;
          fhir:Reference.reference [ fhir:value "Communication/clinical-communication-valid-lab-information-communication-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalCommunicationvalidlabinformationCommunication1" ] ;
@@ -993,7 +984,7 @@
          fhir:Extension.valueString [ fhir:value "Condition" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-conditionhealthy-valid-patient-context-condition-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Condition/clinical-conditionhealthy-valid-patient-context-condition-1> ;
          fhir:Reference.reference [ fhir:value "Condition/clinical-conditionhealthy-valid-patient-context-condition-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditionHealthyvalidpatientcontextCondition1" ] ;
@@ -1009,7 +1000,7 @@
          fhir:Extension.valueString [ fhir:value "Condition" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-audit-id-as-integer-condition-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Condition/clinical-condition-invalid-audit-id-as-integer-condition-1> ;
          fhir:Reference.reference [ fhir:value "Condition/clinical-condition-invalid-audit-id-as-integer-condition-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditioninvalidauditidasintegerCondition1" ] ;
@@ -1025,7 +1016,7 @@
          fhir:Extension.valueString [ fhir:value "Condition" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-audit-name-as-string-condition-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Condition/clinical-condition-invalid-audit-name-as-string-condition-1> ;
          fhir:Reference.reference [ fhir:value "Condition/clinical-condition-invalid-audit-name-as-string-condition-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditioninvalidauditnameasstringCondition1" ] ;
@@ -1041,7 +1032,7 @@
          fhir:Extension.valueString [ fhir:value "Condition" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-audit-time-as-string-condition-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Condition/clinical-condition-invalid-audit-time-as-string-condition-1> ;
          fhir:Reference.reference [ fhir:value "Condition/clinical-condition-invalid-audit-time-as-string-condition-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditioninvalidaudittimeasstringCondition1" ] ;
@@ -1057,7 +1048,7 @@
          fhir:Extension.valueString [ fhir:value "Condition" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-critical-info-id-without-value-condit> ;
+         fhir:link <http://dnvimatis.com/fhir/Condition/clinical-condition-invalid-critical-info-id-without-value-condit> ;
          fhir:Reference.reference [ fhir:value "Condition/clinical-condition-invalid-critical-info-id-without-value-condit" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditioninvalidcriticalinfoidwithoutvalueCondition1" ] ;
@@ -1073,7 +1064,7 @@
          fhir:Extension.valueString [ fhir:value "Condition" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-invalid-warning-as-string-condition-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Condition/clinical-condition-invalid-warning-as-string-condition-1> ;
          fhir:Reference.reference [ fhir:value "Condition/clinical-condition-invalid-warning-as-string-condition-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditioninvalidwarningasstringCondition1" ] ;
@@ -1089,7 +1080,7 @@
          fhir:Extension.valueString [ fhir:value "Condition" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Condition/clinical-condition-valid-critical-information-condition-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Condition/clinical-condition-valid-critical-information-condition-1> ;
          fhir:Reference.reference [ fhir:value "Condition/clinical-condition-valid-critical-information-condition-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditionvalidcriticalinformationCondition1" ] ;
@@ -1105,7 +1096,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/clinical-condition-valid-single-patient-resource-collection-bund> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/clinical-condition-valid-single-patient-resource-collection-bund> ;
          fhir:Reference.reference [ fhir:value "Bundle/clinical-condition-valid-single-patient-resource-collection-bund" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalConditionvalidsinglepatientresourcecollectionBundle1" ] ;
@@ -1118,7 +1109,7 @@
          fhir:Extension.valueString [ fhir:value "Contract" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Contract/clinical-contract-invalid-critical-info-id-without-value-contrac> ;
+         fhir:link <http://dnvimatis.com/fhir/Contract/clinical-contract-invalid-critical-info-id-without-value-contrac> ;
          fhir:Reference.reference [ fhir:value "Contract/clinical-contract-invalid-critical-info-id-without-value-contrac" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalContractinvalidcriticalinfoidwithoutvalueContract1" ] ;
@@ -1134,7 +1125,7 @@
          fhir:Extension.valueString [ fhir:value "Contract" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Contract/clinical-contract-valid-advance-directive-contract-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Contract/clinical-contract-valid-advance-directive-contract-1> ;
          fhir:Reference.reference [ fhir:value "Contract/clinical-contract-valid-advance-directive-contract-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalContractvalidadvancedirectiveContract1" ] ;
@@ -1150,7 +1141,7 @@
          fhir:Extension.valueString [ fhir:value "Device" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/clinical-device-invalid-critical-info-id-without-value-device-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Device/clinical-device-invalid-critical-info-id-without-value-device-1> ;
          fhir:Reference.reference [ fhir:value "Device/clinical-device-invalid-critical-info-id-without-value-device-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalDeviceinvalidcriticalinfoidwithoutvalueDevice1" ] ;
@@ -1166,7 +1157,7 @@
          fhir:Extension.valueString [ fhir:value "Device" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/clinical-device-invalid-responsible-as-string-device-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Device/clinical-device-invalid-responsible-as-string-device-1> ;
          fhir:Reference.reference [ fhir:value "Device/clinical-device-invalid-responsible-as-string-device-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalDeviceinvalidresponsibleasstringDevice1" ] ;
@@ -1182,7 +1173,7 @@
          fhir:Extension.valueString [ fhir:value "Device" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/clinical-device-valid-implant-device-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Device/clinical-device-valid-implant-device-1> ;
          fhir:Reference.reference [ fhir:value "Device/clinical-device-valid-implant-device-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalDevicevalidimplantDevice1" ] ;
@@ -1198,7 +1189,7 @@
          fhir:Extension.valueString [ fhir:value "Observation" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-invalid-external-id-without-value-observati> ;
+         fhir:link <http://dnvimatis.com/fhir/Observation/clinical-observation-invalid-external-id-without-value-observati> ;
          fhir:Reference.reference [ fhir:value "Observation/clinical-observation-invalid-external-id-without-value-observati" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalObservationinvalidexternalidwithoutvalueObservation1" ] ;
@@ -1214,7 +1205,7 @@
          fhir:Extension.valueString [ fhir:value "Observation" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-valid-no-data-placeholder-observation-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Observation/clinical-observation-valid-no-data-placeholder-observation-1> ;
          fhir:Reference.reference [ fhir:value "Observation/clinical-observation-valid-no-data-placeholder-observation-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalObservationvalidnodataplaceholderObservation1" ] ;
@@ -1230,7 +1221,7 @@
          fhir:Extension.valueString [ fhir:value "Observation" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-valid-score-with-components-observation-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Observation/clinical-observation-valid-score-with-components-observation-1> ;
          fhir:Reference.reference [ fhir:value "Observation/clinical-observation-valid-score-with-components-observation-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalObservationvalidscorewithcomponentsObservation1" ] ;
@@ -1246,7 +1237,7 @@
          fhir:Extension.valueString [ fhir:value "Observation" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Observation/clinical-observation-valid-text-result-observation-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Observation/clinical-observation-valid-text-result-observation-1> ;
          fhir:Reference.reference [ fhir:value "Observation/clinical-observation-valid-text-result-observation-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalObservationvalidtextresultObservation1" ] ;
@@ -1262,7 +1253,7 @@
          fhir:Extension.valueString [ fhir:value "Procedure" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1> ;
          fhir:Reference.reference [ fhir:value "Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalProcedureinvalidseverityasbooleanProcedure1" ] ;
@@ -1278,7 +1269,7 @@
          fhir:Extension.valueString [ fhir:value "Procedure" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Procedure/clinical-procedure-valid-treatment-procedure-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Procedure/clinical-procedure-valid-treatment-procedure-1> ;
          fhir:Reference.reference [ fhir:value "Procedure/clinical-procedure-valid-treatment-procedure-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "ClinicalProcedurevalidtreatmentProcedure1" ] ;
@@ -1294,7 +1285,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/admission-encounter> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/admission-encounter> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/admission-encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Admission Encounter profile" ] ;
@@ -1308,7 +1299,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/admission-location> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/admission-location> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/admission-location" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Admission Location profile" ] ;
@@ -1322,7 +1313,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-appointment> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/checkin-appointment" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Appointment profile" ] ;
@@ -1336,7 +1327,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-encounter> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/checkin-encounter" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Encounter profile" ] ;
@@ -1350,7 +1341,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-location> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-location> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/checkin-location" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Location profile" ] ;
@@ -1364,7 +1355,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-service-request> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/checkin-service-request" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Service Request profile" ] ;
@@ -1378,7 +1369,7 @@
          fhir:Extension.valueString [ fhir:value "CodeSystem" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/CodeSystem/checkin-visit-status> ;
+         fhir:link <http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status> ;
          fhir:Reference.reference [ fhir:value "CodeSystem/checkin-visit-status" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Visit Status code system" ] ;
@@ -1392,7 +1383,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-visit-status> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/checkin-visit-status" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Visit Status extension" ] ;
@@ -1406,7 +1397,7 @@
          fhir:Extension.valueString [ fhir:value "ValueSet" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/ValueSet/checkin-visit-status> ;
+         fhir:link <http://dnvimatis.com/fhir/ValueSet/checkin-visit-status> ;
          fhir:Reference.reference [ fhir:value "ValueSet/checkin-visit-status" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Check-in Visit Status value set" ] ;
@@ -1420,7 +1411,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-allergy-intolerance> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-allergy-intolerance" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Allergy Intolerance profile" ] ;
@@ -1434,7 +1425,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-communication> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-communication> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-communication" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Communication profile" ] ;
@@ -1448,7 +1439,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-condition> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-condition> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-condition" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Condition profile" ] ;
@@ -1462,7 +1453,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-contract> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-contract> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-contract" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Contract profile" ] ;
@@ -1476,7 +1467,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-device> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-device> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-device" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Device profile" ] ;
@@ -1490,7 +1481,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-observation> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-observation> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-observation" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Observation profile" ] ;
@@ -1504,7 +1495,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-procedure> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/clinical-procedure" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Clinical Procedure profile" ] ;
@@ -1518,7 +1509,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-AlarmPriority> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmPriority> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/communication-AlarmPriority" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication Alarm Priority extension" ] ;
@@ -1532,7 +1523,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-AlarmValue> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmValue> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/communication-AlarmValue" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication Alarm Value extension" ] ;
@@ -1546,7 +1537,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmCode> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCode> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/communication-ExternalAlarmCode" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication External Alarm Code extension" ] ;
@@ -1560,7 +1551,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmCodeText> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCodeText> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/communication-ExternalAlarmCodeText" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication External Alarm Code Text extension" ] ;
@@ -1574,7 +1565,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmText> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmText> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/communication-ExternalAlarmText" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication External Alarm Text extension" ] ;
@@ -1588,7 +1579,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-InternalAlarmCode> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmCode> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/communication-InternalAlarmCode" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication Internal Alarm Code extension" ] ;
@@ -1602,7 +1593,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-InternalAlarmText> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmText> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/communication-InternalAlarmText" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Communication Internal Alarm Text extension" ] ;
@@ -1616,7 +1607,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/Condition-Healthy> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Condition-Healthy> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/Condition-Healthy" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Condition Healthy profile" ] ;
@@ -1630,7 +1621,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-DefaultLocationItemId> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/device-DefaultLocationItemId" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device Default Location Item Id extension" ] ;
@@ -1644,7 +1635,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-ExternalId> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/device-ExternalId> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/device-ExternalId" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device External Id extension" ] ;
@@ -1658,7 +1649,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalLocation> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocation> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/device-LogicalLocation" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device Logical Location extension" ] ;
@@ -1672,7 +1663,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalLocationPrevious> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocationPrevious> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/device-LogicalLocationPrevious" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device Logical Location Previous extension" ] ;
@@ -1686,7 +1677,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalZoneLocation> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocation> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/device-LogicalZoneLocation" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device Logical Zone Location extension" ] ;
@@ -1700,7 +1691,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalZoneLocationPrevious> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocationPrevious> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/device-LogicalZoneLocationPrevious" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Device Logical Zone Location Previous extension" ] ;
@@ -1714,7 +1705,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-intensiveCareTransferPlanned> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/encounter-intensiveCareTransferPlanned> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/encounter-intensiveCareTransferPlanned" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Encounter Intensive Care Transfer Planned extension" ] ;
@@ -1728,7 +1719,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-note> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/encounter-note> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/encounter-note" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Encounter Note extension" ] ;
@@ -1742,7 +1733,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-requiresCompanion> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/encounter-requiresCompanion> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/encounter-requiresCompanion" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Encounter Requires Companion extension" ] ;
@@ -1756,7 +1747,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-visitdescription> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/encounter-visitdescription> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/encounter-visitdescription" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Encounter Visitdescription extension" ] ;
@@ -1770,7 +1761,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-housekeepingtasktype> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/location-housekeepingtasktype> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/location-housekeepingtasktype" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Location Housekeepingtasktype extension" ] ;
@@ -1784,7 +1775,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-itemExternalId> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/location-itemExternalId> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/location-itemExternalId" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Location Item External Id extension" ] ;
@@ -1798,7 +1789,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-Source> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/location-Source> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/location-Source" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Location Source extension" ] ;
@@ -1812,7 +1803,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-source-lowercase> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/location-source-lowercase> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/location-source-lowercase" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Location Source Lowercase extension" ] ;
@@ -1826,7 +1817,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/media-CommunicationExternalId> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/media-CommunicationExternalId> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/media-CommunicationExternalId" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Media Communication External Id extension" ] ;
@@ -1840,7 +1831,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/media-VisualizationId> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/media-VisualizationId> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/media-VisualizationId" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Media Visualization Id extension" ] ;
@@ -1854,7 +1845,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-communication> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/nursecall-communication" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Nurse Call Communication profile" ] ;
@@ -1868,7 +1859,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-device> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-device> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/nursecall-device" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Nurse Call Device profile" ] ;
@@ -1882,7 +1873,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-location> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-location> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/nursecall-location" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Nurse Call Location profile" ] ;
@@ -1896,7 +1887,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-media> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/nursecall-media> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/nursecall-media" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Nurse Call Media profile" ] ;
@@ -1910,7 +1901,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/origin> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/origin> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/origin" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Origin extension" ] ;
@@ -1924,7 +1915,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/patient-identity> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/patient-identity> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/patient-identity" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Patient Identity profile" ] ;
@@ -1938,7 +1929,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/patient-note> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/patient-note> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/patient-note" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Patient Note extension" ] ;
@@ -1952,7 +1943,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-CategoryName> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/task-CategoryName> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/task-CategoryName" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Task Category Name extension" ] ;
@@ -1966,7 +1957,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-ExternalStatus> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/task-ExternalStatus" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Task External Status extension" ] ;
@@ -1980,7 +1971,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-InfectionStatus> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/task-InfectionStatus> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/task-InfectionStatus" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Task Infection Status extension" ] ;
@@ -1994,7 +1985,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:resource" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/Task> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/Task> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Task profile" ] ;
@@ -2008,7 +1999,7 @@
          fhir:Extension.valueString [ fhir:value "StructureDefinition:extension" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-TypeName> ;
+         fhir:link <http://dnvimatis.com/fhir/StructureDefinition/task-TypeName> ;
          fhir:Reference.reference [ fhir:value "StructureDefinition/task-TypeName" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "DNV Imatis Task Type Name extension" ] ;
@@ -2022,7 +2013,7 @@
          fhir:Extension.valueString [ fhir:value "Communication" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Communication/nursecall-communication-invalid-alarm-priority-wrong-type-commun> ;
+         fhir:link <http://dnvimatis.com/fhir/Communication/nursecall-communication-invalid-alarm-priority-wrong-type-commun> ;
          fhir:Reference.reference [ fhir:value "Communication/nursecall-communication-invalid-alarm-priority-wrong-type-commun" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallCommunicationinvalidalarmprioritywrongtypeCommunication1" ] ;
@@ -2038,7 +2029,7 @@
          fhir:Extension.valueString [ fhir:value "Communication" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Communication/nursecall-communication-invalid-external-code-wrong-type-communi> ;
+         fhir:link <http://dnvimatis.com/fhir/Communication/nursecall-communication-invalid-external-code-wrong-type-communi> ;
          fhir:Reference.reference [ fhir:value "Communication/nursecall-communication-invalid-external-code-wrong-type-communi" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallCommunicationinvalidexternalcodewrongtypeCommunication1" ] ;
@@ -2054,7 +2045,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-communication-valid-alert-with-media-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/nursecall-communication-valid-alert-with-media-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/nursecall-communication-valid-alert-with-media-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallCommunicationvalidalertwithmediaBundle1" ] ;
@@ -2067,7 +2058,7 @@
          fhir:Extension.valueString [ fhir:value "Communication" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Communication/nursecall-communication-valid-api-search-readback-communication> ;
+         fhir:link <http://dnvimatis.com/fhir/Communication/nursecall-communication-valid-api-search-readback-communication> ;
          fhir:Reference.reference [ fhir:value "Communication/nursecall-communication-valid-api-search-readback-communication" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallCommunicationvalidapisearchreadbackCommunication1" ] ;
@@ -2083,7 +2074,7 @@
          fhir:Extension.valueString [ fhir:value "Device" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/nursecall-device-invalid-duplicate-default-location-device-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Device/nursecall-device-invalid-duplicate-default-location-device-1> ;
          fhir:Reference.reference [ fhir:value "Device/nursecall-device-invalid-duplicate-default-location-device-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallDeviceinvalidduplicatedefaultlocationDevice1" ] ;
@@ -2099,7 +2090,7 @@
          fhir:Extension.valueString [ fhir:value "Device" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/nursecall-device-invalid-logical-location-wrong-type-device-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Device/nursecall-device-invalid-logical-location-wrong-type-device-1> ;
          fhir:Reference.reference [ fhir:value "Device/nursecall-device-invalid-logical-location-wrong-type-device-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallDeviceinvalidlogicallocationwrongtypeDevice1" ] ;
@@ -2115,7 +2106,7 @@
          fhir:Extension.valueString [ fhir:value "Device" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Device/nursecall-device-valid-centrak-sync-device-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Device/nursecall-device-valid-centrak-sync-device-1> ;
          fhir:Reference.reference [ fhir:value "Device/nursecall-device-valid-centrak-sync-device-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallDevicevalidcentraksyncDevice1" ] ;
@@ -2131,7 +2122,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/nursecall-device-valid-move-and-zone-changes-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallDevicevalidmoveandzonechangesBundle1" ] ;
@@ -2144,7 +2135,7 @@
          fhir:Extension.valueString [ fhir:value "Location" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/nursecall-location-invalid-external-id-without-value-location-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Location/nursecall-location-invalid-external-id-without-value-location-1> ;
          fhir:Reference.reference [ fhir:value "Location/nursecall-location-invalid-external-id-without-value-location-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallLocationinvalidexternalidwithoutvalueLocation1" ] ;
@@ -2160,7 +2151,7 @@
          fhir:Extension.valueString [ fhir:value "Location" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Location/nursecall-location-valid-api-location-location-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Location/nursecall-location-valid-api-location-location-1> ;
          fhir:Reference.reference [ fhir:value "Location/nursecall-location-valid-api-location-location-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallLocationvalidapilocationLocation1" ] ;
@@ -2177,7 +2168,7 @@
          fhir:Extension.valueString [ fhir:value "Media" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Media/nursecall-media-invalid-visualization-id-wrong-type-media-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Media/nursecall-media-invalid-visualization-id-wrong-type-media-1> ;
          fhir:Reference.reference [ fhir:value "Media/nursecall-media-invalid-visualization-id-wrong-type-media-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallMediainvalidvisualizationidwrongtypeMedia1" ] ;
@@ -2193,7 +2184,7 @@
          fhir:Extension.valueString [ fhir:value "Bundle" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Bundle/nursecall-media-valid-api-image-bundle-bundle-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Bundle/nursecall-media-valid-api-image-bundle-bundle-1> ;
          fhir:Reference.reference [ fhir:value "Bundle/nursecall-media-valid-api-image-bundle-bundle-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "NurseCallMediavalidapiimagebundleBundle1" ] ;
@@ -2206,7 +2197,7 @@
          fhir:Extension.valueString [ fhir:value "Patient" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-invalid-mrnumber-without-value-patient-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Patient/patientidentity-patient-invalid-mrnumber-without-value-patient-1> ;
          fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-invalid-mrnumber-without-value-patient-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientinvalidmrnumberwithoutvaluePatient1" ] ;
@@ -2222,7 +2213,7 @@
          fhir:Extension.valueString [ fhir:value "Patient" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-invalid-national-identity-without-value> ;
+         fhir:link <http://dnvimatis.com/fhir/Patient/patientidentity-patient-invalid-national-identity-without-value> ;
          fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-invalid-national-identity-without-value" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientinvalidnationalidentitywithoutvaluePatient1" ] ;
@@ -2238,7 +2229,7 @@
          fhir:Extension.valueString [ fhir:value "Patient" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-invalid-repeated-note-comment-patient-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Patient/patientidentity-patient-invalid-repeated-note-comment-patient-1> ;
          fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-invalid-repeated-note-comment-patient-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientinvalidrepeatednotecommentPatient1" ] ;
@@ -2254,7 +2245,7 @@
          fhir:Extension.valueString [ fhir:value "Patient" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-invalid-temporary-identity-without-value> ;
+         fhir:link <http://dnvimatis.com/fhir/Patient/patientidentity-patient-invalid-temporary-identity-without-value> ;
          fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-invalid-temporary-identity-without-value" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientinvalidtemporaryidentitywithoutvaluePatient1" ] ;
@@ -2270,7 +2261,7 @@
          fhir:Extension.valueString [ fhir:value "Patient" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-valid-critical-info-trigger-identifiers> ;
+         fhir:link <http://dnvimatis.com/fhir/Patient/patientidentity-patient-valid-critical-info-trigger-identifiers> ;
          fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-valid-critical-info-trigger-identifiers" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientvalidcriticalinfotriggeridentifiersPatient1" ] ;
@@ -2286,7 +2277,7 @@
          fhir:Extension.valueString [ fhir:value "Patient" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-valid-patient-notes-patient-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Patient/patientidentity-patient-valid-patient-notes-patient-1> ;
          fhir:Reference.reference [ fhir:value "Patient/patientidentity-patient-valid-patient-notes-patient-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "PatientIdentityPatientvalidpatientnotesPatient1" ] ;
@@ -2302,7 +2293,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-duplicate-category-name-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-invalid-duplicate-category-name-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-invalid-duplicate-category-name-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskinvalidduplicatecategorynameTask1" ] ;
@@ -2318,7 +2309,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-identifier-without-value-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-invalid-identifier-without-value-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-invalid-identifier-without-value-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskinvalididentifierwithoutvalueTask1" ] ;
@@ -2334,7 +2325,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-wrong-extension-type-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-invalid-wrong-extension-type-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-invalid-wrong-extension-type-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskinvalidwrongextensiontypeTask1" ] ;
@@ -2350,7 +2341,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-wrong-input-type-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-invalid-wrong-input-type-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-invalid-wrong-input-type-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskinvalidwronginputtypeTask1" ] ;
@@ -2366,7 +2357,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-invalid-wrong-type-name-value-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-invalid-wrong-type-name-value-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-invalid-wrong-type-name-value-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskinvalidwrongtypenamevalueTask1" ] ;
@@ -2382,7 +2373,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-complete-existing-task-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-valid-complete-existing-task-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-complete-existing-task-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidcompleteexistingtaskTask1" ] ;
@@ -2398,7 +2389,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-create-with-location-type-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-valid-create-with-location-type-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-create-with-location-type-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidcreatewithlocationtypeTask1" ] ;
@@ -2415,7 +2406,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-create-with-type-name-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-valid-create-with-type-name-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-create-with-type-name-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidcreatewithtypenameTask1" ] ;
@@ -2432,7 +2423,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-minimal-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-valid-minimal-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-minimal-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidminimalTask1" ] ;
@@ -2448,7 +2439,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-readback-with-all-inputs-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-valid-readback-with-all-inputs-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-readback-with-all-inputs-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidreadbackwithallinputsTask1" ] ;
@@ -2465,7 +2456,7 @@
          fhir:Extension.valueString [ fhir:value "Task" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.reference [
-         fhir:link <http://fhir.dnvimatis.com/fhir/ig/Task/tasks-task-valid-with-observed-extensions-task-1> ;
+         fhir:link <http://dnvimatis.com/fhir/Task/tasks-task-valid-with-observed-extensions-task-1> ;
          fhir:Reference.reference [ fhir:value "Task/tasks-task-valid-with-observed-extensions-task-1" ]
        ] ;
        fhir:ImplementationGuide.definition.resource.name [ fhir:value "TasksTaskvalidwithobservedextensionsTask1" ] ;
@@ -2570,7 +2561,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/ImplementationGuide/fhir.dnvimatis.com.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/ImplementationGuide/fhir.dnvimatis.com.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/ValueSet/checkin-visit-status> a fhir:ValueSet ;
+<http://dnvimatis.com/fhir/ValueSet/checkin-visit-status> a fhir:ValueSet ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "checkin-visit-status"] ;
   fhir:DomainResource.text [
@@ -18,7 +18,7 @@
   fhir:ValueSet.title [ fhir:value "DNV Imatis Check-in Visit Status value set"] ;
   fhir:ValueSet.status [ fhir:value "draft"] ;
   fhir:ValueSet.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:ValueSet.date [ fhir:value "2026-12-02T07:25:48+00:00"^^xsd:dateTime] ;
+  fhir:ValueSet.date [ fhir:value "2026-12-02T07:59:40+00:00"^^xsd:dateTime] ;
   fhir:ValueSet.publisher [ fhir:value "DNV Imatis"] ;
   fhir:ValueSet.contact [
      fhir:index 0 ;
@@ -48,7 +48,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/ValueSet/checkin-visit-status.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/ValueSet/checkin-visit-status.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

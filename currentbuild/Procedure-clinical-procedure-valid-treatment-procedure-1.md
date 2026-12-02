@@ -20,7 +20,7 @@ Profile: [DNV Imatis Clinical Procedure profile](StructureDefinition-clinical-pr
 
 **code**: Synthetic treatment representation; not a treatment decision
 
-**subject**: Identifier: FellesHjelpenummer/EXAMPLE-002
+**subject**: Identifier: `urn:oid:2.16.578.1.12.4.1.4.3`/EXAMPLE-002
 
 **performed**: 2026-01-15 10:00:00+0100 --> (ongoing)
 

@@ -12,7 +12,7 @@ Profile: [DNV Imatis Check-in Encounter profile](StructureDefinition-checkin-enc
 
 **class**: [ActCode: IMP](http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-IMP) (inpatient encounter)
 
-**subject**: [Patient/checkin-encounter-invalid-encounter-inpatient-class-patient](https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-encounter-invalid-encounter-inpatient-class-patient)
+**subject**: [Patient/checkin-encounter-invalid-encounter-inpatient-class-patient](Patient/checkin-encounter-invalid-encounter-inpatient-class-patient)
 
 
 

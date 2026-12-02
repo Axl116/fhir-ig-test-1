@@ -10,7 +10,7 @@ Profile: [DNV Imatis Condition Healthy profile](StructureDefinition-Condition-He
 
 **code**: No critical information returned by source; not a clinical statement of health
 
-**subject**: Identifier: FellesHjelpenummer/EXAMPLE-001
+**subject**: Identifier: `urn:oid:2.16.578.1.12.4.1.4.3`/EXAMPLE-001
 
 
 

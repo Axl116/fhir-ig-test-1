@@ -21,7 +21,7 @@ Profile: [DNV Imatis Check-in Appointment profile](StructureDefinition-checkin-a
 | | | |
 | :--- | :--- | :--- |
 | - | **Actor** | **Status** |
-| * | [Patient/checkin-appointment-valid-appointment-only-with-visit-status-pat](https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-appointment-valid-appointment-only-with-visit-status-pat) | Accepted |
+| * | [Patient/checkin-appointment-valid-appointment-only-with-visit-status-pat](Patient/checkin-appointment-valid-appointment-only-with-visit-status-pat) | Accepted |
 
 
 

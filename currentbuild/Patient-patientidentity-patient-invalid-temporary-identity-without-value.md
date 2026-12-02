@@ -8,7 +8,7 @@
 
 Profile: [DNV Imatis Patient Identity profile](StructureDefinition-patient-identity.md)
 
-Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.3#FellesHjelpenummer#(no value))
+Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.3#(no value))
 
 -------
 

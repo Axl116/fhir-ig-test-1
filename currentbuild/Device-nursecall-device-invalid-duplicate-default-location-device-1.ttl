@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Device/nursecall-device-invalid-duplicate-default-location-device-1> a fhir:Device ;
+<http://dnvimatis.com/fhir/Device/nursecall-device-invalid-duplicate-default-location-device-1> a fhir:Device ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "nursecall-device-invalid-duplicate-default-location-device-1"] ;
   fhir:Resource.meta [
@@ -31,7 +31,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Device/nursecall-device-invalid-duplicate-default-location-device-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Device/nursecall-device-invalid-duplicate-default-location-device-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

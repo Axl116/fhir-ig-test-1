@@ -51,7 +51,7 @@ Includes the codes defined by the associated DNV Imatis code system.
   "title" : "DNV Imatis Check-in Visit Status value set",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T07:25:48+00:00",
+  "date" : "2026-12-02T07:59:40+00:00",
   "publisher" : "DNV Imatis",
   "contact" : [{
     "name" : "DNV Imatis",

@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1> a fhir:Procedure ;
+<http://dnvimatis.com/fhir/Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1> a fhir:Procedure ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "clinical-procedure-invalid-severity-as-boolean-procedure-1"] ;
   fhir:Resource.meta [
@@ -31,7 +31,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Procedure/clinical-procedure-invalid-severity-as-boolean-procedure-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

@@ -1,16 +1,16 @@
 DNVImatis : Validation Results
 =========================================
 
-err = 228, warn = 248, info = 156, broken links = 1
+err = 136, warn = 258, info = 156, broken links = 20
 $--
-Generated $--. FHIR version $-- for fhir.dnvimatis.com#$-- (canonical = http://fhir.dnvimatis.com/fhir/ig)
- Build Errors : 1 / 96 / 0
+Generated $--. FHIR version $-- for fhir.dnvimatis.com#$-- (canonical = http://dnvimatis.com/fhir)
+ Build Errors : 20 / 96 / 0
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/AllergyIntolerance-clinical-allergyintolerance-invalid-fragment-id-without-value-al : 1 / 1 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/AllergyIntolerance-clinical-allergyintolerance-valid-adverse-reaction-allergyintole : 2 / 3 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Appointment-checkin-appointment-invalid-duplicate-visit-status-appointment-1 : 2 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/AllergyIntolerance-clinical-allergyintolerance-valid-adverse-reaction-allergyintole : 2 / 4 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Appointment-checkin-appointment-invalid-duplicate-visit-status-appointment-1 : 3 / 0 / 3
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Appointment-checkin-appointment-invalid-external-id-without-value-appointmen : 1 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Appointment-checkin-appointment-invalid-filler-id-without-value-appointment : 1 / 0 / 2
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Appointment-checkin-appointment-valid-appointment-only-with-visit-status-app : 1 / 0 / 2
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Appointment-checkin-appointment-valid-appointment-only-with-visit-status-app : 2 / 0 / 2
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Appointment-checkin-appointment-valid-cancellation-status-only-appointment-1 : 0 / 0 / 2
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Appointment-checkin-appointment-valid-identifier-variants-appointment-1 : 0 / 3 / 2
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Bundle-admission-encounter-valid-a01-admission-pilot-bundle-1 : 0 / 5 / 18
@@ -26,12 +26,12 @@ Generated $--. FHIR version $-- for fhir.dnvimatis.com#$-- (canonical = http://f
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Bundle-checkin-encounter-valid-encounter-linked-appointment-bundle-1 : 0 / 1 / 8
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Bundle-checkin-encounter-valid-encounter-only-with-patient-bundle-1 : 0 / 2 / 5
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Bundle-checkin-encounter-valid-encounter-with-context-resources-bundle : 0 / 1 / 10
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Bundle-clinical-condition-valid-single-patient-resource-collection-bund : 0 / 0 / 15
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Bundle-clinical-condition-valid-single-patient-resource-collection-bund : 0 / 1 / 15
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Bundle-nursecall-communication-valid-alert-with-media-bundle-1 : 0 / 5 / 9
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Bundle-nursecall-device-valid-move-and-zone-changes-bundle-1 : 0 / 6 / 11
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Bundle-nursecall-media-valid-api-image-bundle-bundle-1 : 0 / 1 / 5
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/CodeSystem-checkin-visit-status : 2 / 2 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Communication-clinical-communication-valid-lab-information-communication-1 : 2 / 3 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/CodeSystem-checkin-visit-status : 0 / 2 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Communication-clinical-communication-valid-lab-information-communication-1 : 2 / 4 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Communication-nursecall-communication-invalid-alarm-priority-wrong-type-commun : 1 / 0 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Communication-nursecall-communication-invalid-external-code-wrong-type-communi : 1 / 0 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Communication-nursecall-communication-valid-api-search-readback-communication : 0 / 1 / 1
@@ -40,13 +40,13 @@ Generated $--. FHIR version $-- for fhir.dnvimatis.com#$-- (canonical = http://f
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Condition-clinical-condition-invalid-audit-time-as-string-condition-1 : 1 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Condition-clinical-condition-invalid-critical-info-id-without-value-condit : 1 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Condition-clinical-condition-invalid-warning-as-string-condition-1 : 1 / 1 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Condition-clinical-condition-valid-critical-information-condition-1 : 15 / 16 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Condition-clinical-conditionhealthy-valid-patient-context-condition-1 : 0 / 0 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Condition-clinical-condition-valid-critical-information-condition-1 : 15 / 17 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Condition-clinical-conditionhealthy-valid-patient-context-condition-1 : 0 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Contract-clinical-contract-invalid-critical-info-id-without-value-contrac : 1 / 1 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Contract-clinical-contract-valid-advance-directive-contract-1 : 2 / 3 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Contract-clinical-contract-valid-advance-directive-contract-1 : 2 / 4 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Device-clinical-device-invalid-critical-info-id-without-value-device-1 : 1 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Device-clinical-device-invalid-responsible-as-string-device-1 : 1 / 1 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Device-clinical-device-valid-implant-device-1 : 3 / 4 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Device-clinical-device-valid-implant-device-1 : 3 / 5 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Device-nursecall-device-invalid-duplicate-default-location-device-1 : 1 / 0 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Device-nursecall-device-invalid-logical-location-wrong-type-device-1 : 1 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Device-nursecall-device-valid-centrak-sync-device-1 : 0 / 3 / 1
@@ -56,14 +56,14 @@ Generated $--. FHIR version $-- for fhir.dnvimatis.com#$-- (canonical = http://f
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-admission-encounter-invalid-visit-number-without-value-encounter : 1 / 1 / 2
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-admission-encounter-valid-discharge-encounter-1 : 0 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-admission-encounter-valid-preadmission-encounter-1 : 0 / 0 / 2
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-invalid-duplicate-visit-status-encounter-1 : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-invalid-encounter-inpatient-class-encounter-1 : 3 / 0 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-invalid-duplicate-visit-status-encounter-1 : 3 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-invalid-encounter-inpatient-class-encounter-1 : 4 / 0 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-invalid-encounter-missing-subject-encounter-1 : 1 / 0 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-invalid-encounter-unknown-visit-status-code-en : 4 / 0 / 2
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-invalid-encounter-visit-status-wrong-type-enco : 2 / 0 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-valid-encounter-with-referenced-patient-encoun : 1 / 1 / 2
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-valid-waiting-between-care-activities-encounte : 1 / 0 / 2
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/ImplementationGuide-fhir.dnvimatis.com : 0 / 3 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-invalid-encounter-unknown-visit-status-code-en : 5 / 0 / 2
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-invalid-encounter-visit-status-wrong-type-enco : 3 / 0 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-valid-encounter-with-referenced-patient-encoun : 2 / 1 / 2
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Encounter-checkin-encounter-valid-waiting-between-care-activities-encounte : 2 / 0 / 2
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/ImplementationGuide-fhir.dnvimatis.com : 0 / 1 / 3
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Location-admission-location-invalid-external-id-without-value-location-1 : 1 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Location-checkin-location-invalid-external-id-without-value-location-1 : 1 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Location-checkin-location-invalid-point-of-care-without-value-location-1 : 1 / 1 / 1
@@ -76,64 +76,64 @@ Generated $--. FHIR version $-- for fhir.dnvimatis.com#$-- (canonical = http://f
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Observation-clinical-observation-valid-score-with-components-observation-1 : 0 / 6 / 2
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Observation-clinical-observation-valid-text-result-observation-1 : 0 / 3 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Patient-patientidentity-patient-invalid-mrnumber-without-value-patient-1 : 1 / 1 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Patient-patientidentity-patient-invalid-national-identity-without-value : 1 / 0 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Patient-patientidentity-patient-invalid-national-identity-without-value : 1 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Patient-patientidentity-patient-invalid-repeated-note-comment-patient-1 : 1 / 0 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Patient-patientidentity-patient-invalid-temporary-identity-without-value : 1 / 0 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Patient-patientidentity-patient-valid-critical-info-trigger-identifiers : 0 / 0 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Patient-patientidentity-patient-invalid-temporary-identity-without-value : 1 / 1 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Patient-patientidentity-patient-valid-critical-info-trigger-identifiers : 0 / 2 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Patient-patientidentity-patient-valid-patient-notes-patient-1 : 0 / 3 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Procedure-clinical-procedure-invalid-severity-as-boolean-procedure-1 : 1 / 1 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Procedure-clinical-procedure-valid-treatment-procedure-1 : 2 / 3 / 1
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Procedure-clinical-procedure-valid-treatment-procedure-1 : 2 / 4 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/ServiceRequest-checkin-servicerequest-valid-scheduled-service-servicerequest-1 : 0 / 1 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-Condition-Healthy : 2 / 0 / 4
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-Task : 2 / 0 / 5
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-admission-encounter : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-admission-location : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-appointment : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-encounter : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-location : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-service-request : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-visit-status : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-allergy-intolerance : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-communication : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-condition : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-contract : 2 / 0 / 4
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-device : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-observation : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-procedure : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-AlarmPriority : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-AlarmValue : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmCode : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmCodeText : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmText : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-InternalAlarmCode : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-InternalAlarmText : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-DefaultLocationItemId : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-ExternalId : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalLocation : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalLocationPrevious : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalZoneLocation : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalZoneLocationPrevious : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-intensiveCareTransferPlanned : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-note : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-requiresCompanion : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-visitdescription : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-Source : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-housekeepingtasktype : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-itemExternalId : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-source-lowercase : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-media-CommunicationExternalId : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-media-VisualizationId : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-communication : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-device : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-location : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-media : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-origin : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-patient-identity : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-patient-note : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-CategoryName : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-ExternalStatus : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-InfectionStatus : 2 / 0 / 3
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-TypeName : 2 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-Condition-Healthy : 0 / 0 / 4
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-Task : 0 / 0 / 5
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-admission-encounter : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-admission-location : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-appointment : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-encounter : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-location : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-service-request : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-visit-status : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-allergy-intolerance : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-communication : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-condition : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-contract : 0 / 0 / 4
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-device : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-observation : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-procedure : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-AlarmPriority : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-AlarmValue : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmCode : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmCodeText : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmText : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-InternalAlarmCode : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-InternalAlarmText : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-DefaultLocationItemId : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-ExternalId : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalLocation : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalLocationPrevious : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalZoneLocation : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalZoneLocationPrevious : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-intensiveCareTransferPlanned : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-note : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-requiresCompanion : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-visitdescription : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-Source : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-housekeepingtasktype : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-itemExternalId : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-source-lowercase : 3 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-media-CommunicationExternalId : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-media-VisualizationId : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-communication : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-device : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-location : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-media : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-origin : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-patient-identity : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-patient-note : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-CategoryName : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-ExternalStatus : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-InfectionStatus : 0 / 0 / 3
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-TypeName : 0 / 0 / 3
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Task-tasks-task-invalid-duplicate-category-name-task-1 : 1 / 0 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Task-tasks-task-invalid-identifier-without-value-task-1 : 1 / 1 / 1
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Task-tasks-task-invalid-wrong-extension-type-task-1 : 1 / 0 / 1
@@ -143,9 +143,9 @@ Generated $--. FHIR version $-- for fhir.dnvimatis.com#$-- (canonical = http://f
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Task-tasks-task-valid-create-with-location-type-task-1 : 0 / 3 / 2
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Task-tasks-task-valid-create-with-type-name-task-1 : 0 / 3 / 2
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Task-tasks-task-valid-minimal-task-1 : 0 / 0 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Task-tasks-task-valid-readback-with-all-inputs-task-1 : 37 / 10 / 2
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Task-tasks-task-valid-readback-with-all-inputs-task-1 : 38 / 10 / 2
  /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/Task-tasks-task-valid-with-observed-extensions-task-1 : 0 / 0 / 1
- /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/ValueSet-checkin-visit-status : 2 / 1 / 2
+ /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/ValueSet-checkin-visit-status : 0 / 1 / 2
 </table>
 
 == n/a ==
@@ -233,8 +233,27 @@ WARNING: Unable to find ImplementationGuide.definition.resource.description for 
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Task/tasks-task-valid-complete-existing-task-task-1.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Task/tasks-task-valid-minimal-task-1.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
 WARNING: Unable to find ImplementationGuide.definition.resource.description for the resource Task/tasks-task-valid-with-observed-extensions-task-1.  Descriptions are strongly encouraged if they cannot be inferred from the resource to allow proper population of the artifact list.
+ERROR: Appointment-checkin-appointment-invalid-duplicate-visit-status-appointment-1.html#/html/body/div/div/div/div/div/div/table/tr/td/a at Line 206, column 1220: The link 'Patient/checkin-appointment-invalid-duplicate-visit-status-patient' for "Patient/checkin-appointment-invalid-duplicate-visit-status-patient" cannot be resolved
+ERROR: Appointment-checkin-appointment-valid-appointment-only-with-visit-status-app.html#/html/body/div/div/div/div/div/div/table/tr/td/a at Line 206, column 1019: The link 'Patient/checkin-appointment-valid-appointment-only-with-visit-status-pat' for "Patient/checkin-appointment-valid-appointment-only-with-visit-status-pat" cannot be resolved
+ERROR: Bundle-checkin-encounter-valid-current-status-code-cases-bundle-1.html#/html/body/div/div/div/div/div/div/blockquote/p/a at Line 206, column 1640: The link 'Patient/checkin-encounter-valid-current-status-code-cases-patient' for "Patient/checkin-encounter-valid-current-status-code-cases-patient" cannot be resolved
+ERROR: Bundle-checkin-encounter-valid-current-status-code-cases-bundle-1.html#/html/body/div/div/div/div/div/div/blockquote/p/a at Line 206, column 3181: The link 'Patient/checkin-encounter-valid-current-status-code-cases-patient' for "Patient/checkin-encounter-valid-current-status-code-cases-patient" cannot be resolved
+ERROR: Bundle-checkin-encounter-valid-current-status-code-cases-bundle-1.html#/html/body/div/div/div/div/div/div/blockquote/p/a at Line 206, column 4694: The link 'Patient/checkin-encounter-valid-current-status-code-cases-patient' for "Patient/checkin-encounter-valid-current-status-code-cases-patient" cannot be resolved
+ERROR: Bundle-checkin-encounter-valid-current-status-code-cases-bundle-1.html#/html/body/div/div/div/div/div/div/blockquote/p/a at Line 206, column 6206: The link 'Patient/checkin-encounter-valid-current-status-code-cases-patient' for "Patient/checkin-encounter-valid-current-status-code-cases-patient" cannot be resolved
+ERROR: Encounter-checkin-encounter-invalid-duplicate-visit-status-encounter-1.html#/html/body/div/div/div/div/div/div/p/a at Line 206, column 1110: The link 'Patient/checkin-encounter-invalid-duplicate-visit-status-patient' for "Patient/checkin-encounter-invalid-duplicate-visit-status-patient" cannot be resolved
+ERROR: Encounter-checkin-encounter-invalid-encounter-inpatient-class-encounter-1.html#/html/body/div/div/div/div/div/div/p/a at Line 206, column 726: The link 'Patient/checkin-encounter-invalid-encounter-inpatient-class-patient' for "Patient/checkin-encounter-invalid-encounter-inpatient-class-patient" cannot be resolved
 ERROR: Encounter-checkin-encounter-invalid-encounter-unknown-visit-status-code-en.html#/html/body/div/div/div/div/div/div/p/a at Line 206, column 590: The link 'CodeSystem-checkin-visit-status.html#checkin-visit-status-called-in' for "DNV Imatis Check-in Visit Status code system: called-in" cannot be resolved (valid targets: [checkin-visit-status-checkin-allowed, checkin-visit-status-dismissed, publish-box, segment-post-footer, hccheckin-visit-status, top, checkin-visit-status-waiting, root, codesystem-dnv-imatis-check-in-visit-status-code-system
 -experimental-, stripe, segment-footer, logo, segment-content, segment-header, bottom, hl7-logo, checkin-visit-status-checked-in, checkin-visit-status-in, checkin-visit-status-unknown, family-nav, ig-status, checkin-visit-status, checkin-visit-status-checkin-not-allowed, checkin-visit-status-called, hl7-nav, segment-navbar, segment-breadcrumb])
+ERROR: Encounter-checkin-encounter-invalid-encounter-unknown-visit-status-code-en.html#/html/body/div/div/div/div/div/div/p/a at Line 206, column 926: The link 'Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa' for "Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa" cannot be resolved
+ERROR: Encounter-checkin-encounter-invalid-encounter-visit-status-wrong-type-enco.html#/html/body/div/div/div/div/div/div/p/a at Line 206, column 783: The link 'Patient/checkin-encounter-invalid-encounter-visit-status-wrong-type-pati' for "Patient/checkin-encounter-invalid-encounter-visit-status-wrong-type-pati" cannot be resolved
+ERROR: Encounter-checkin-encounter-valid-encounter-with-referenced-patient-encoun.html#/html/body/div/div/div/div/div/div/p/a at Line 206, column 998: The link 'Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien' for "Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien" cannot be resolved
+ERROR: Encounter-checkin-encounter-valid-waiting-between-care-activities-encounte.html#/html/body/div/div/div/div/div/div/p/a at Line 206, column 924: The link 'Patient/checkin-encounter-valid-waiting-between-care-activities-patient' for "Patient/checkin-encounter-valid-waiting-between-care-activities-patient" cannot be resolved
+ERROR: Task-tasks-task-valid-readback-with-all-inputs-task-1.html#/html/body/div/div/div/div/div/div/p/a at Line 206, column 1060: The link 'CodeSystem/tasks-task-valid-readback-with-all-inputs-codesystem' for "SyntheticTaskProducer" cannot be resolved
+ERROR: profiles.html#/html/body/div/div/div/div/div/p/img at Line 259, column 5: The image source '../images/dnvimatis-admission.svg' cannot be resolved
+ERROR: profiles.html#/html/body/div/div/div/div/div/p/img at Line 261, column 5: The image source '../images/dnvimatis-checkin.svg' cannot be resolved
+ERROR: profiles.html#/html/body/div/div/div/div/div/p/img at Line 263, column 5: The image source '../images/dnvimatis-clinical.svg' cannot be resolved
+ERROR: profiles.html#/html/body/div/div/div/div/div/p/img at Line 265, column 5: The image source '../images/dnvimatis-nursecall.svg' cannot be resolved
+ERROR: profiles.html#/html/body/div/div/div/div/div/p/img at Line 267, column 5: The image source '../images/dnvimatis-patient-identity.svg' cannot be resolved
+ERROR: profiles.html#/html/body/div/div/div/div/div/p/img at Line 269, column 5: The image source '../images/dnvimatis-tasks.svg' cannot be resolved
 WARNING: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/output/searchform.html: The html source is not well formed: Found "</a>" expecting "</img>" at line 34 column 177
 WARNING: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 79 column 10
 WARNING: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/output/searchform.html: The html source is not well formed: Found "</div>" expecting "</body>" at line 80 column 9
@@ -260,6 +279,7 @@ WARNING: AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-a
 ERROR: AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole: AllergyIntolerance.extension[1]: The extension http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity could not be found so is not allowed here
 WARNING: AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole: AllergyIntolerance.extension[1].url: No definition could be found for URL value 'http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Severity'
 WARNING: AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole: AllergyIntolerance.identifier[0].system: No definition could be found for URL value 'http://dips.no/fhir/namingsystem/dips-fragmentid'
+WARNING: AllergyIntolerance/clinical-allergyintolerance-valid-adverse-reaction-allergyintole: AllergyIntolerance.patient.identifier.system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.3'
 
 
 == fsh-generated/resources/Appointment-checkin-appointment-invalid-duplicate-visit-status-appointment-1.json ==
@@ -267,6 +287,7 @@ ERROR: Appointment/checkin-appointment-invalid-duplicate-visit-status-appointmen
 INFORMATION: Appointment/checkin-appointment-invalid-duplicate-visit-status-appointment-1: Appointment.extension[0].value.ofType(Coding): Reference to experimental CodeSystem http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status|0.1.0
 INFORMATION: Appointment/checkin-appointment-invalid-duplicate-visit-status-appointment-1: Appointment.extension[1].value.ofType(Coding): Reference to experimental CodeSystem http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status|0.1.0
 ERROR: Appointment/checkin-appointment-invalid-duplicate-visit-status-appointment-1: Appointment.participant[0].actor: Unable to resolve resource with reference 'Patient/checkin-appointment-invalid-duplicate-visit-status-patient'
+ERROR: Appointment.text.div: Hyperlink 'Patient/checkin-appointment-invalid-duplicate-visit-status-patient' at 'div/table/tr/td/a' for 'Patient/checkin-appointment-invalid-duplicate-visit-status-patient' does not resolve
 
 
 == fsh-generated/resources/Appointment-checkin-appointment-invalid-external-id-without-value-appointmen.json ==
@@ -282,6 +303,7 @@ ERROR: Appointment/checkin-appointment-invalid-filler-id-without-value-appointme
 == fsh-generated/resources/Appointment-checkin-appointment-valid-appointment-only-with-visit-status-app.json ==
 INFORMATION: Appointment/checkin-appointment-valid-appointment-only-with-visit-status-app: Appointment.extension[0].value.ofType(Coding): Reference to experimental CodeSystem http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status|0.1.0
 ERROR: Appointment/checkin-appointment-valid-appointment-only-with-visit-status-app: Appointment.participant[0].actor: Unable to resolve resource with reference 'Patient/checkin-appointment-valid-appointment-only-with-visit-status-pat'
+ERROR: Appointment.text.div: Hyperlink 'Patient/checkin-appointment-valid-appointment-only-with-visit-status-pat' at 'div/table/tr/td/a' for 'Patient/checkin-appointment-valid-appointment-only-with-visit-status-pat' does not resolve
 
 
 == fsh-generated/resources/Appointment-checkin-appointment-valid-cancellation-status-only-appointment-1.json ==
@@ -401,6 +423,7 @@ INFORMATION: Bundle/checkin-encounter-valid-encounter-with-context-resources-bun
 
 
 == fsh-generated/resources/Bundle-clinical-condition-valid-single-patient-resource-collection-bund.json ==
+WARNING: Bundle/clinical-condition-valid-single-patient-resource-collection-bund: Bundle.entry[0].resource/*Patient/clinical-condition-valid-single-patient-resource-collection-pati*/.identifier[0].system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.1'
 
 
 == fsh-generated/resources/Bundle-nursecall-communication-valid-alert-with-media-bundle-1.json ==
@@ -425,12 +448,10 @@ WARNING: Bundle/nursecall-media-valid-api-image-bundle-bundle-1: Bundle.entry[0]
 
 
 == fsh-generated/resources/CodeSystem-checkin-visit-status.json ==
-ERROR: CodeSystem.where(url = 'http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/CodeSystem-checkin-visit-status.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/CodeSystem/checkin-visit-status) does not match the URL (http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status). Use the special-url parameter if you really mean for it not to match
 INFORMATION: CodeSystem/checkin-visit-status: CodeSystem.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 WARNING: CodeSystem/checkin-visit-status: CodeSystem.property[0].uri: No definition could be found for URL value 'http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status/property/legacy-status-id'
 INFORMATION: CodeSystem/checkin-visit-status: CodeSystem.property[0]: The property uri 'http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status/property/legacy-status-id' is not known, so the property values can not be validated fully
 WARNING: Resource: The resource CodeSystem/checkin-visit-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/CodeSystem-checkin-visit-status: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/CodeSystem/checkin-visit-status vs http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status
 
 
 == fsh-generated/resources/Communication-clinical-communication-valid-lab-information-communication-1.json ==
@@ -439,6 +460,7 @@ WARNING: Communication/clinical-communication-valid-lab-information-communicatio
 ERROR: Communication/clinical-communication-valid-lab-information-communication-1: Communication.extension[1]: The extension http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate could not be found so is not allowed here
 WARNING: Communication/clinical-communication-valid-lab-information-communication-1: Communication.extension[1].url: No definition could be found for URL value 'http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate'
 WARNING: Communication/clinical-communication-valid-lab-information-communication-1: Communication.identifier[0].system: No definition could be found for URL value 'http://dips.no/fhir/namingsystem/dips-criticalinfoid'
+WARNING: Communication/clinical-communication-valid-lab-information-communication-1: Communication.subject.identifier.system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.3'
 
 
 == fsh-generated/resources/Communication-nursecall-communication-invalid-alarm-priority-wrong-type-commun.json ==
@@ -510,9 +532,11 @@ WARNING: Condition/clinical-condition-valid-critical-information-condition-1: Co
 ERROR: Condition/clinical-condition-valid-critical-information-condition-1: Condition.extension[14]: The extension http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible could not be found so is not allowed here
 WARNING: Condition/clinical-condition-valid-critical-information-condition-1: Condition.extension[14].url: No definition could be found for URL value 'http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible'
 WARNING: Condition/clinical-condition-valid-critical-information-condition-1: Condition.identifier[0].system: No definition could be found for URL value 'http://dips.no/fhir/namingsystem/dips-criticalinfoid'
+WARNING: Condition/clinical-condition-valid-critical-information-condition-1: Condition.subject.identifier.system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.3'
 
 
 == fsh-generated/resources/Condition-clinical-conditionhealthy-valid-patient-context-condition-1.json ==
+WARNING: Condition/clinical-conditionhealthy-valid-patient-context-condition-1: Condition.subject.identifier.system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.3'
 
 
 == fsh-generated/resources/Contract-clinical-contract-invalid-critical-info-id-without-value-contrac.json ==
@@ -526,6 +550,7 @@ WARNING: Contract/clinical-contract-valid-advance-directive-contract-1: Contract
 ERROR: Contract/clinical-contract-valid-advance-directive-contract-1: Contract.extension[1]: The extension http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate could not be found so is not allowed here
 WARNING: Contract/clinical-contract-valid-advance-directive-contract-1: Contract.extension[1].url: No definition could be found for URL value 'http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate'
 WARNING: Contract/clinical-contract-valid-advance-directive-contract-1: Contract.identifier[0].system: No definition could be found for URL value 'http://dips.no/fhir/namingsystem/dips-criticalinfoid'
+WARNING: Contract/clinical-contract-valid-advance-directive-contract-1: Contract.subject[0].identifier.system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.3'
 
 
 == fsh-generated/resources/Device-clinical-device-invalid-critical-info-id-without-value-device-1.json ==
@@ -546,6 +571,7 @@ WARNING: Device/clinical-device-valid-implant-device-1: Device.extension[1].url:
 ERROR: Device/clinical-device-valid-implant-device-1: Device.extension[2]: The extension http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible could not be found so is not allowed here
 WARNING: Device/clinical-device-valid-implant-device-1: Device.extension[2].url: No definition could be found for URL value 'http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-Responsible'
 WARNING: Device/clinical-device-valid-implant-device-1: Device.identifier[0].system: No definition could be found for URL value 'http://dips.no/fhir/namingsystem/dips-criticalinfoid'
+WARNING: Device/clinical-device-valid-implant-device-1: Device.patient.identifier.system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.3'
 
 
 == fsh-generated/resources/Device-nursecall-device-invalid-duplicate-default-location-device-1.json ==
@@ -594,12 +620,14 @@ ERROR: Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1: E
 INFORMATION: Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1: Encounter.extension[0].value.ofType(Coding): Reference to experimental CodeSystem http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status|0.1.0
 INFORMATION: Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1: Encounter.extension[1].value.ofType(Coding): Reference to experimental CodeSystem http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status|0.1.0
 ERROR: Encounter/checkin-encounter-invalid-duplicate-visit-status-encounter-1: Encounter.subject: Unable to resolve resource with reference 'Patient/checkin-encounter-invalid-duplicate-visit-status-patient'
+ERROR: Encounter.text.div: Hyperlink 'Patient/checkin-encounter-invalid-duplicate-visit-status-patient' at 'div/p/a' for 'Patient/checkin-encounter-invalid-duplicate-visit-status-patient' does not resolve
 
 
 == fsh-generated/resources/Encounter-checkin-encounter-invalid-encounter-inpatient-class-encounter-1.json ==
 ERROR: Encounter/checkin-encounter-invalid-encounter-inpatient-class-encounter-1: Encounter.class.code: Value is 'IMP' but is fixed to 'AMB' in the profile http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter|0.1.0#Encounter
 ERROR: Encounter/checkin-encounter-invalid-encounter-inpatient-class-encounter-1: Encounter.class.code: Value is 'IMP' but is fixed to 'AMB' in the profile http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter|0.1.0#Encounter.class
 ERROR: Encounter/checkin-encounter-invalid-encounter-inpatient-class-encounter-1: Encounter.subject: Unable to resolve resource with reference 'Patient/checkin-encounter-invalid-encounter-inpatient-class-patient'
+ERROR: Encounter.text.div: Hyperlink 'Patient/checkin-encounter-invalid-encounter-inpatient-class-patient' at 'div/p/a' for 'Patient/checkin-encounter-invalid-encounter-inpatient-class-patient' does not resolve
 
 
 == fsh-generated/resources/Encounter-checkin-encounter-invalid-encounter-missing-subject-encounter-1.json ==
@@ -612,29 +640,31 @@ ERROR: Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-e
 INFORMATION: Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en: Encounter.extension[0].value.ofType(Coding): Reference to experimental CodeSystem http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status|0.1.0
 ERROR: Encounter/checkin-encounter-invalid-encounter-unknown-visit-status-code-en: Encounter.subject: Unable to resolve resource with reference 'Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa'
 ERROR: Encounter.text.div: Hyperlink 'CodeSystem-checkin-visit-status.html#checkin-visit-status-called-in' at 'div/p/a' for 'DNV Imatis Check-in Visit Status code system: called-in' does not resolve
+ERROR: Encounter.text.div: Hyperlink 'Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa' at 'div/p/a' for 'Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa' does not resolve
 
 
 == fsh-generated/resources/Encounter-checkin-encounter-invalid-encounter-visit-status-wrong-type-enco.json ==
 ERROR: Encounter/checkin-encounter-invalid-encounter-visit-status-wrong-type-enco: Encounter.extension[0]: The Extension 'http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status' definition allows for the types [Coding] but found type string
 ERROR: Encounter/checkin-encounter-invalid-encounter-visit-status-wrong-type-enco: Encounter.subject: Unable to resolve resource with reference 'Patient/checkin-encounter-invalid-encounter-visit-status-wrong-type-pati'
+ERROR: Encounter.text.div: Hyperlink 'Patient/checkin-encounter-invalid-encounter-visit-status-wrong-type-pati' at 'div/p/a' for 'Patient/checkin-encounter-invalid-encounter-visit-status-wrong-type-pati' does not resolve
 
 
 == fsh-generated/resources/Encounter-checkin-encounter-valid-encounter-with-referenced-patient-encoun.json ==
 INFORMATION: Encounter/checkin-encounter-valid-encounter-with-referenced-patient-encoun: Encounter.extension[0].value.ofType(Coding): Reference to experimental CodeSystem http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status|0.1.0
 WARNING: Encounter/checkin-encounter-valid-encounter-with-referenced-patient-encoun: Encounter.identifier[0].system: No definition could be found for URL value 'https://lifecare.example/visit'
 ERROR: Encounter/checkin-encounter-valid-encounter-with-referenced-patient-encoun: Encounter.subject: Unable to resolve resource with reference 'Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien'
+ERROR: Encounter.text.div: Hyperlink 'Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien' at 'div/p/a' for 'Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien' does not resolve
 
 
 == fsh-generated/resources/Encounter-checkin-encounter-valid-waiting-between-care-activities-encounte.json ==
 INFORMATION: Encounter/checkin-encounter-valid-waiting-between-care-activities-encounte: Encounter.extension[0].value.ofType(Coding): Reference to experimental CodeSystem http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status|0.1.0
 ERROR: Encounter/checkin-encounter-valid-waiting-between-care-activities-encounte: Encounter.subject: Unable to resolve resource with reference 'Patient/checkin-encounter-valid-waiting-between-care-activities-patient'
+ERROR: Encounter.text.div: Hyperlink 'Patient/checkin-encounter-valid-waiting-between-care-activities-patient' at 'div/p/a' for 'Patient/checkin-encounter-valid-waiting-between-care-activities-patient' does not resolve
 
 
 == fsh-generated/resources/ImplementationGuide-fhir.dnvimatis.com.json ==
 INFORMATION: ImplementationGuide/fhir.dnvimatis.com: ImplementationGuide.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
-WARNING: ImplementationGuide/fhir.dnvimatis.com: ImplementationGuide.dependsOn[1].uri: A definition could not be found for Canonical URL 'http://fhir.org/packages/hl7.fhir.no.basis/ImplementationGuide/hl7.fhir.no.basis'
-WARNING: ImplementationGuide/fhir.dnvimatis.com: ImplementationGuide.dependsOn[1]: The canonical URL http://fhir.org/packages/hl7.fhir.no.basis/ImplementationGuide/hl7.fhir.no.basis doesn't point to an actual ImplementationGuide resource
-WARNING: ImplementationGuide/fhir.dnvimatis.com: ImplementationGuide.dependsOn[2]: The ImplementationGuide uses package hl7.terminology.r4#6.2.0 released on 2025-01-22, but the most recent appropriate version is 7.5.0. This reference is getting old and the more recent version should be considered
+WARNING: ImplementationGuide/fhir.dnvimatis.com: ImplementationGuide.dependsOn[1]: The ImplementationGuide uses package hl7.terminology.r4#6.2.0 released on 2025-01-22, but the most recent appropriate version is 7.5.0. This reference is getting old and the more recent version should be considered
 INFORMATION: Resource: The resource ImplementationGuide/fhir.dnvimatis.com could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
 
 
@@ -709,6 +739,7 @@ ERROR: Patient/patientidentity-patient-invalid-mrnumber-without-value-patient-1:
 
 
 == fsh-generated/resources/Patient-patientidentity-patient-invalid-national-identity-without-value.json ==
+WARNING: Patient/patientidentity-patient-invalid-national-identity-without-value: Patient.identifier[0].system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.1'
 ERROR: Patient/patientidentity-patient-invalid-national-identity-without-value: Patient.identifier[0]: Patient.identifier:nationalIdentity.value: minimum required = 1, but only found 0 (from http://dnvimatis.com/fhir/StructureDefinition/patient-identity|0.1.0)
 
 
@@ -717,10 +748,13 @@ ERROR: Patient/patientidentity-patient-invalid-repeated-note-comment-patient-1: 
 
 
 == fsh-generated/resources/Patient-patientidentity-patient-invalid-temporary-identity-without-value.json ==
+WARNING: Patient/patientidentity-patient-invalid-temporary-identity-without-value: Patient.identifier[0].system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.3'
 ERROR: Patient/patientidentity-patient-invalid-temporary-identity-without-value: Patient.identifier[0]: Patient.identifier:temporaryIdentity.value: minimum required = 1, but only found 0 (from http://dnvimatis.com/fhir/StructureDefinition/patient-identity|0.1.0)
 
 
 == fsh-generated/resources/Patient-patientidentity-patient-valid-critical-info-trigger-identifiers.json ==
+WARNING: Patient/patientidentity-patient-valid-critical-info-trigger-identifiers: Patient.identifier[0].system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.1'
+WARNING: Patient/patientidentity-patient-valid-critical-info-trigger-identifiers: Patient.identifier[1].system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.3'
 
 
 == fsh-generated/resources/Patient-patientidentity-patient-valid-patient-notes-patient-1.json ==
@@ -740,6 +774,7 @@ WARNING: Procedure/clinical-procedure-valid-treatment-procedure-1: Procedure.ext
 ERROR: Procedure/clinical-procedure-valid-treatment-procedure-1: Procedure.extension[1]: The extension http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate could not be found so is not allowed here
 WARNING: Procedure/clinical-procedure-valid-treatment-procedure-1: Procedure.extension[1].url: No definition could be found for URL value 'http://dips.no/fhir/StructureDefinition/DIPS-CriticalInformation-StartDate'
 WARNING: Procedure/clinical-procedure-valid-treatment-procedure-1: Procedure.identifier[0].system: No definition could be found for URL value 'http://dips.no/fhir/namingsystem/dips-criticalinfoid'
+WARNING: Procedure/clinical-procedure-valid-treatment-procedure-1: Procedure.subject.identifier.system: No definition could be found for URL value 'urn:oid:2.16.578.1.12.4.1.4.3'
 
 
 == fsh-generated/resources/ServiceRequest-checkin-servicerequest-valid-scheduled-service-servicerequest-1.json ==
@@ -747,357 +782,260 @@ WARNING: ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicere
 
 
 == fsh-generated/resources/StructureDefinition-Condition-Healthy.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/Condition-Healthy'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-Condition-Healthy.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/Condition-Healthy) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/Condition-Healthy). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/Condition-Healthy: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: StructureDefinition/Condition-Healthy: StructureDefinition.snapshot.element[4].binding.extension[0]: The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
 INFORMATION: Resource: The resource StructureDefinition/Condition-Healthy could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-Condition-Healthy: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/Condition-Healthy vs http://dnvimatis.com/fhir/StructureDefinition/Condition-Healthy
 
 
 == fsh-generated/resources/StructureDefinition-Task.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/Task'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-Task.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/Task) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/Task). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/Task: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: StructureDefinition/Task: StructureDefinition.differential.element[15].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: StructureDefinition/Task: StructureDefinition.snapshot.element[74].slicing.discriminator[0]: The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing)
 INFORMATION: Resource: The resource StructureDefinition/Task could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-Task: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/Task vs http://dnvimatis.com/fhir/StructureDefinition/Task
 
 
 == fsh-generated/resources/StructureDefinition-admission-encounter.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/admission-encounter'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-admission-encounter.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/admission-encounter) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/admission-encounter). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/admission-encounter: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/admission-encounter could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-admission-encounter: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/admission-encounter vs http://dnvimatis.com/fhir/StructureDefinition/admission-encounter
 
 
 == fsh-generated/resources/StructureDefinition-admission-location.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/admission-location'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-admission-location.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/admission-location) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/admission-location). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/admission-location: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/admission-location could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-admission-location: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/admission-location vs http://dnvimatis.com/fhir/StructureDefinition/admission-location
 
 
 == fsh-generated/resources/StructureDefinition-checkin-appointment.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-appointment.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-appointment) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/checkin-appointment: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/checkin-appointment could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-appointment: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-appointment vs http://dnvimatis.com/fhir/StructureDefinition/checkin-appointment
 
 
 == fsh-generated/resources/StructureDefinition-checkin-encounter.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-encounter.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-encounter) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/checkin-encounter: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/checkin-encounter could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-encounter: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-encounter vs http://dnvimatis.com/fhir/StructureDefinition/checkin-encounter
 
 
 == fsh-generated/resources/StructureDefinition-checkin-location.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/checkin-location'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-location.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-location) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/checkin-location). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/checkin-location: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/checkin-location could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-location: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-location vs http://dnvimatis.com/fhir/StructureDefinition/checkin-location
 
 
 == fsh-generated/resources/StructureDefinition-checkin-service-request.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-service-request.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-service-request) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/checkin-service-request: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/checkin-service-request could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-service-request: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-service-request vs http://dnvimatis.com/fhir/StructureDefinition/checkin-service-request
 
 
 == fsh-generated/resources/StructureDefinition-checkin-visit-status.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-visit-status.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-visit-status) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/checkin-visit-status: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/checkin-visit-status could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-checkin-visit-status: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/checkin-visit-status vs http://dnvimatis.com/fhir/StructureDefinition/checkin-visit-status
 
 
 == fsh-generated/resources/StructureDefinition-clinical-allergy-intolerance.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-allergy-intolerance.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-allergy-intolerance) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/clinical-allergy-intolerance: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/clinical-allergy-intolerance could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-allergy-intolerance: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-allergy-intolerance vs http://dnvimatis.com/fhir/StructureDefinition/clinical-allergy-intolerance
 
 
 == fsh-generated/resources/StructureDefinition-clinical-communication.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/clinical-communication'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-communication.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-communication) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/clinical-communication). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/clinical-communication: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/clinical-communication could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-communication: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-communication vs http://dnvimatis.com/fhir/StructureDefinition/clinical-communication
 
 
 == fsh-generated/resources/StructureDefinition-clinical-condition.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/clinical-condition'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-condition.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-condition) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/clinical-condition). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/clinical-condition: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/clinical-condition could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-condition: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-condition vs http://dnvimatis.com/fhir/StructureDefinition/clinical-condition
 
 
 == fsh-generated/resources/StructureDefinition-clinical-contract.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/clinical-contract'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-contract.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-contract) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/clinical-contract). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/clinical-contract: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: StructureDefinition/clinical-contract: StructureDefinition.snapshot.element[190].mapping[1].map: The string value contains text that looks like embedded HTML tags. If this content is rendered to HTML without appropriate post-processing, it may be a security risk
 INFORMATION: Resource: The resource StructureDefinition/clinical-contract could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-contract: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-contract vs http://dnvimatis.com/fhir/StructureDefinition/clinical-contract
 
 
 == fsh-generated/resources/StructureDefinition-clinical-device.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/clinical-device'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-device.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-device) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/clinical-device). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/clinical-device: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/clinical-device could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-device: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-device vs http://dnvimatis.com/fhir/StructureDefinition/clinical-device
 
 
 == fsh-generated/resources/StructureDefinition-clinical-observation.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/clinical-observation'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-observation.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-observation) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/clinical-observation). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/clinical-observation: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/clinical-observation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-observation: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-observation vs http://dnvimatis.com/fhir/StructureDefinition/clinical-observation
 
 
 == fsh-generated/resources/StructureDefinition-clinical-procedure.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-procedure.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-procedure) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/clinical-procedure: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/clinical-procedure could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-clinical-procedure: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/clinical-procedure vs http://dnvimatis.com/fhir/StructureDefinition/clinical-procedure
 
 
 == fsh-generated/resources/StructureDefinition-communication-AlarmPriority.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmPriority'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-AlarmPriority.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-AlarmPriority) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmPriority). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/communication-AlarmPriority: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/communication-AlarmPriority could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-AlarmPriority: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-AlarmPriority vs http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmPriority
 
 
 == fsh-generated/resources/StructureDefinition-communication-AlarmValue.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmValue'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-AlarmValue.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-AlarmValue) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmValue). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/communication-AlarmValue: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/communication-AlarmValue could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-AlarmValue: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-AlarmValue vs http://dnvimatis.com/fhir/StructureDefinition/communication-AlarmValue
 
 
 == fsh-generated/resources/StructureDefinition-communication-ExternalAlarmCode.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCode'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmCode.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmCode) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCode). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/communication-ExternalAlarmCode: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/communication-ExternalAlarmCode could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmCode: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmCode vs http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCode
 
 
 == fsh-generated/resources/StructureDefinition-communication-ExternalAlarmCodeText.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCodeText'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmCodeText.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmCodeText) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCodeText). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/communication-ExternalAlarmCodeText: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/communication-ExternalAlarmCodeText could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmCodeText: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmCodeText vs http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmCodeText
 
 
 == fsh-generated/resources/StructureDefinition-communication-ExternalAlarmText.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmText'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmText.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmText) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmText). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/communication-ExternalAlarmText: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/communication-ExternalAlarmText could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-ExternalAlarmText: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-ExternalAlarmText vs http://dnvimatis.com/fhir/StructureDefinition/communication-ExternalAlarmText
 
 
 == fsh-generated/resources/StructureDefinition-communication-InternalAlarmCode.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmCode'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-InternalAlarmCode.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-InternalAlarmCode) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmCode). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/communication-InternalAlarmCode: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/communication-InternalAlarmCode could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-InternalAlarmCode: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-InternalAlarmCode vs http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmCode
 
 
 == fsh-generated/resources/StructureDefinition-communication-InternalAlarmText.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmText'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-InternalAlarmText.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-InternalAlarmText) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmText). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/communication-InternalAlarmText: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/communication-InternalAlarmText could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-communication-InternalAlarmText: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/communication-InternalAlarmText vs http://dnvimatis.com/fhir/StructureDefinition/communication-InternalAlarmText
 
 
 == fsh-generated/resources/StructureDefinition-device-DefaultLocationItemId.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-DefaultLocationItemId.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-DefaultLocationItemId) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/device-DefaultLocationItemId: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/device-DefaultLocationItemId could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-DefaultLocationItemId: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-DefaultLocationItemId vs http://dnvimatis.com/fhir/StructureDefinition/device-DefaultLocationItemId
 
 
 == fsh-generated/resources/StructureDefinition-device-ExternalId.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/device-ExternalId'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-ExternalId.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-ExternalId) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/device-ExternalId). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/device-ExternalId: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/device-ExternalId could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-ExternalId: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-ExternalId vs http://dnvimatis.com/fhir/StructureDefinition/device-ExternalId
 
 
 == fsh-generated/resources/StructureDefinition-device-LogicalLocation.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocation'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalLocation.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalLocation) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocation). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/device-LogicalLocation: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/device-LogicalLocation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalLocation: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalLocation vs http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocation
 
 
 == fsh-generated/resources/StructureDefinition-device-LogicalLocationPrevious.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocationPrevious'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalLocationPrevious.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalLocationPrevious) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocationPrevious). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/device-LogicalLocationPrevious: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/device-LogicalLocationPrevious could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalLocationPrevious: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalLocationPrevious vs http://dnvimatis.com/fhir/StructureDefinition/device-LogicalLocationPrevious
 
 
 == fsh-generated/resources/StructureDefinition-device-LogicalZoneLocation.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocation'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalZoneLocation.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalZoneLocation) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocation). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/device-LogicalZoneLocation: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/device-LogicalZoneLocation could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalZoneLocation: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalZoneLocation vs http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocation
 
 
 == fsh-generated/resources/StructureDefinition-device-LogicalZoneLocationPrevious.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocationPrevious'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalZoneLocationPrevious.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalZoneLocationPrevious) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocationPrevious). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/device-LogicalZoneLocationPrevious: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/device-LogicalZoneLocationPrevious could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-device-LogicalZoneLocationPrevious: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/device-LogicalZoneLocationPrevious vs http://dnvimatis.com/fhir/StructureDefinition/device-LogicalZoneLocationPrevious
 
 
 == fsh-generated/resources/StructureDefinition-encounter-intensiveCareTransferPlanned.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/encounter-intensiveCareTransferPlanned'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-intensiveCareTransferPlanned.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-intensiveCareTransferPlanned) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/encounter-intensiveCareTransferPlanned). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/encounter-intensiveCareTransferPlanned: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/encounter-intensiveCareTransferPlanned could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-intensiveCareTransferPlanned: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-intensiveCareTransferPlanned vs http://dnvimatis.com/fhir/StructureDefinition/encounter-intensiveCareTransferPlanned
 
 
 == fsh-generated/resources/StructureDefinition-encounter-note.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/encounter-note'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-note.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-note) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/encounter-note). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/encounter-note: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/encounter-note could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-note: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-note vs http://dnvimatis.com/fhir/StructureDefinition/encounter-note
 
 
 == fsh-generated/resources/StructureDefinition-encounter-requiresCompanion.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/encounter-requiresCompanion'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-requiresCompanion.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-requiresCompanion) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/encounter-requiresCompanion). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/encounter-requiresCompanion: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/encounter-requiresCompanion could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-requiresCompanion: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-requiresCompanion vs http://dnvimatis.com/fhir/StructureDefinition/encounter-requiresCompanion
 
 
 == fsh-generated/resources/StructureDefinition-encounter-visitdescription.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/encounter-visitdescription'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-visitdescription.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-visitdescription) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/encounter-visitdescription). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/encounter-visitdescription: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/encounter-visitdescription could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-encounter-visitdescription: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-visitdescription vs http://dnvimatis.com/fhir/StructureDefinition/encounter-visitdescription
 
 
 == fsh-generated/resources/StructureDefinition-location-Source.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/location-Source'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-Source.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-Source) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/location-Source). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/location-Source: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/location-Source could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-Source: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-Source vs http://dnvimatis.com/fhir/StructureDefinition/location-Source
 
 
 == fsh-generated/resources/StructureDefinition-location-housekeepingtasktype.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/location-housekeepingtasktype'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-housekeepingtasktype.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-housekeepingtasktype) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/location-housekeepingtasktype). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/location-housekeepingtasktype: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/location-housekeepingtasktype could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-housekeepingtasktype: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-housekeepingtasktype vs http://dnvimatis.com/fhir/StructureDefinition/location-housekeepingtasktype
 
 
 == fsh-generated/resources/StructureDefinition-location-itemExternalId.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/location-itemExternalId'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-itemExternalId.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-itemExternalId) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/location-itemExternalId). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/location-itemExternalId: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/location-itemExternalId could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-itemExternalId: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-itemExternalId vs http://dnvimatis.com/fhir/StructureDefinition/location-itemExternalId
 
 
 == fsh-generated/resources/StructureDefinition-location-source-lowercase.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/location-source'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-source-lowercase.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-source-lowercase) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/location-source). Use the special-url parameter if you really mean for it not to match
+ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/location-source'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-source-lowercase.json - the canonical URL (http://dnvimatis.com/fhir/StructureDefinition/location-source-lowercase) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/location-source). Use the special-url parameter if you really mean for it not to match
+ERROR: StructureDefinition.url: Resource id/url mismatch: location-source-lowercase/http://dnvimatis.com/fhir/StructureDefinition/location-source
 INFORMATION: StructureDefinition/location-source-lowercase: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/location-source-lowercase could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-source-lowercase: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/location-source-lowercase vs http://dnvimatis.com/fhir/StructureDefinition/location-source
+ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-location-source-lowercase: URL Mismatch http://dnvimatis.com/fhir/StructureDefinition/location-source-lowercase vs http://dnvimatis.com/fhir/StructureDefinition/location-source
 
 
 == fsh-generated/resources/StructureDefinition-media-CommunicationExternalId.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/media-CommunicationExternalId'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-media-CommunicationExternalId.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/media-CommunicationExternalId) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/media-CommunicationExternalId). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/media-CommunicationExternalId: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/media-CommunicationExternalId could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-media-CommunicationExternalId: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/media-CommunicationExternalId vs http://dnvimatis.com/fhir/StructureDefinition/media-CommunicationExternalId
 
 
 == fsh-generated/resources/StructureDefinition-media-VisualizationId.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/media-VisualizationId'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-media-VisualizationId.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/media-VisualizationId) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/media-VisualizationId). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/media-VisualizationId: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/media-VisualizationId could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-media-VisualizationId: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/media-VisualizationId vs http://dnvimatis.com/fhir/StructureDefinition/media-VisualizationId
 
 
 == fsh-generated/resources/StructureDefinition-nursecall-communication.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-communication.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-communication) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/nursecall-communication: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/nursecall-communication could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-communication: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-communication vs http://dnvimatis.com/fhir/StructureDefinition/nursecall-communication
 
 
 == fsh-generated/resources/StructureDefinition-nursecall-device.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/nursecall-device'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-device.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-device) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/nursecall-device). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/nursecall-device: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/nursecall-device could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-device: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-device vs http://dnvimatis.com/fhir/StructureDefinition/nursecall-device
 
 
 == fsh-generated/resources/StructureDefinition-nursecall-location.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/nursecall-location'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-location.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-location) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/nursecall-location). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/nursecall-location: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/nursecall-location could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-location: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-location vs http://dnvimatis.com/fhir/StructureDefinition/nursecall-location
 
 
 == fsh-generated/resources/StructureDefinition-nursecall-media.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/nursecall-media'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-media.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-media) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/nursecall-media). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/nursecall-media: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/nursecall-media could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-nursecall-media: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/nursecall-media vs http://dnvimatis.com/fhir/StructureDefinition/nursecall-media
 
 
 == fsh-generated/resources/StructureDefinition-origin.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/origin'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-origin.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/origin) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/origin). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/origin: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/origin could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-origin: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/origin vs http://dnvimatis.com/fhir/StructureDefinition/origin
 
 
 == fsh-generated/resources/StructureDefinition-patient-identity.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/patient-identity'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-patient-identity.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/patient-identity) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/patient-identity). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/patient-identity: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/patient-identity could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-patient-identity: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/patient-identity vs http://dnvimatis.com/fhir/StructureDefinition/patient-identity
 
 
 == fsh-generated/resources/StructureDefinition-patient-note.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/patient-note'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-patient-note.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/patient-note) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/patient-note). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/patient-note: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/patient-note could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-patient-note: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/patient-note vs http://dnvimatis.com/fhir/StructureDefinition/patient-note
 
 
 == fsh-generated/resources/StructureDefinition-task-CategoryName.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/task-CategoryName'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-CategoryName.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-CategoryName) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/task-CategoryName). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/task-CategoryName: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/task-CategoryName could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-CategoryName: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-CategoryName vs http://dnvimatis.com/fhir/StructureDefinition/task-CategoryName
 
 
 == fsh-generated/resources/StructureDefinition-task-ExternalStatus.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-ExternalStatus.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-ExternalStatus) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/task-ExternalStatus: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/task-ExternalStatus could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-ExternalStatus: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-ExternalStatus vs http://dnvimatis.com/fhir/StructureDefinition/task-ExternalStatus
 
 
 == fsh-generated/resources/StructureDefinition-task-InfectionStatus.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/task-InfectionStatus'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-InfectionStatus.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-InfectionStatus) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/task-InfectionStatus). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/task-InfectionStatus: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/task-InfectionStatus could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-InfectionStatus: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-InfectionStatus vs http://dnvimatis.com/fhir/StructureDefinition/task-InfectionStatus
 
 
 == fsh-generated/resources/StructureDefinition-task-TypeName.json ==
-ERROR: StructureDefinition.where(url = 'http://dnvimatis.com/fhir/StructureDefinition/task-TypeName'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-TypeName.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-TypeName) does not match the URL (http://dnvimatis.com/fhir/StructureDefinition/task-TypeName). Use the special-url parameter if you really mean for it not to match
 INFORMATION: StructureDefinition/task-TypeName: StructureDefinition.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 INFORMATION: Resource: The resource StructureDefinition/task-TypeName could usefully have an OID assigned (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/StructureDefinition-task-TypeName: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/task-TypeName vs http://dnvimatis.com/fhir/StructureDefinition/task-TypeName
 
 
 == fsh-generated/resources/Task-tasks-task-invalid-duplicate-category-name-task-1.json ==
@@ -1196,15 +1134,14 @@ WARNING: Task/tasks-task-valid-readback-with-all-inputs-task-1: Task.input[2].ty
 WARNING: Task/tasks-task-valid-readback-with-all-inputs-task-1: Task.input[3].type.coding[0].system: A definition for CodeSystem 'http://dnvimatis.com/fhir/CodeSystem/task-tolocationitemnodeid' could not be found, so the code cannot be validated
 WARNING: Task/tasks-task-valid-readback-with-all-inputs-task-1: Task.input[4].type.coding[0].system: A definition for CodeSystem 'http://dnvimatis.com/fhir/CodeSystem/task-isInfection' could not be found, so the code cannot be validated
 WARNING: Task/tasks-task-valid-readback-with-all-inputs-task-1: Task.input[5].type.coding[0].system: A definition for CodeSystem 'http://dnvimatis.com/fhir/CodeSystem/task-infectionStatus' could not be found, so the code cannot be validated
+ERROR: Task.text.div: Hyperlink 'CodeSystem/tasks-task-valid-readback-with-all-inputs-codesystem' at 'div/p/a' for 'SyntheticTaskProducer' does not resolve
 
 
 == fsh-generated/resources/Task-tasks-task-valid-with-observed-extensions-task-1.json ==
 
 
 == fsh-generated/resources/ValueSet-checkin-visit-status.json ==
-ERROR: ValueSet.where(url = 'http://dnvimatis.com/fhir/ValueSet/checkin-visit-status'): Conformance resource /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/ValueSet-checkin-visit-status.json - the canonical URL (http://fhir.dnvimatis.com/fhir/ig/ValueSet/checkin-visit-status) does not match the URL (http://dnvimatis.com/fhir/ValueSet/checkin-visit-status). Use the special-url parameter if you really mean for it not to match
 INFORMATION: ValueSet/checkin-visit-status: ValueSet.jurisdiction[0].coding[0].display: There are no valid display names found for the code urn:iso:std:iso:3166#NO for language(s) 'no-NO'. The display is 'Norway' which is a valid display for the default language
 WARNING: Resource: The resource ValueSet/checkin-visit-status should have an OID assigned to cater for possible use with OID based terminology systems e.g. CDA usage (OIDs are easy to assign - see https://build.fhir.org/ig/FHIR/ig-guidance/oids.html)
-ERROR: /__w/fhir-ig-test-1/fhir-ig-test-1/dnvimatis-ig/fsh-generated/resources/ValueSet-checkin-visit-status: URL Mismatch http://fhir.dnvimatis.com/fhir/ig/ValueSet/checkin-visit-status vs http://dnvimatis.com/fhir/ValueSet/checkin-visit-status
 
 

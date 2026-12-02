@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Device/clinical-device-invalid-critical-info-id-without-value-device-1> a fhir:Device ;
+<http://dnvimatis.com/fhir/Device/clinical-device-invalid-critical-info-id-without-value-device-1> a fhir:Device ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "clinical-device-invalid-critical-info-id-without-value-device-1"] ;
   fhir:Resource.meta [
@@ -26,7 +26,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Device/clinical-device-invalid-critical-info-id-without-value-device-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Device/clinical-device-invalid-critical-info-id-without-value-device-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

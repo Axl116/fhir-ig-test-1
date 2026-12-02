@@ -22,7 +22,7 @@ Profile: [DNV Imatis Clinical Allergy Intolerance profile](StructureDefinition-c
 
 **code**: Synthetic substance
 
-**patient**: Identifier: FellesHjelpenummer/EXAMPLE-002
+**patient**: Identifier: `urn:oid:2.16.578.1.12.4.1.4.3`/EXAMPLE-002
 
 **note**: 
 

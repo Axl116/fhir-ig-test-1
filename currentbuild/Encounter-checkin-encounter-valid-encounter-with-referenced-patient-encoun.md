@@ -16,7 +16,7 @@ Profile: [DNV Imatis Check-in Encounter profile](StructureDefinition-checkin-enc
 
 **class**: [ActCode: AMB](http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
 
-**subject**: [Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien](https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien)
+**subject**: [Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien](Patient/checkin-encounter-valid-encounter-with-referenced-patient-patien)
 
 **period**: 2026-11-16 09:05:00+0200 --> (ongoing)
 

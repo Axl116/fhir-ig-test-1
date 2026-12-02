@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1> a fhir:ServiceRequest ;
+<http://dnvimatis.com/fhir/ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1> a fhir:ServiceRequest ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "checkin-servicerequest-valid-scheduled-service-servicerequest-1"] ;
   fhir:Resource.meta [
@@ -43,7 +43,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/ServiceRequest/checkin-servicerequest-valid-scheduled-service-servicerequest-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

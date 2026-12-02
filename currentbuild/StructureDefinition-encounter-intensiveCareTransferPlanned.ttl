@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-intensiveCareTransferPlanned> a fhir:StructureDefinition ;
+<http://dnvimatis.com/fhir/StructureDefinition/encounter-intensiveCareTransferPlanned> a fhir:StructureDefinition ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "encounter-intensiveCareTransferPlanned"] ;
   fhir:DomainResource.text [
@@ -18,7 +18,7 @@
   fhir:StructureDefinition.title [ fhir:value "DNV Imatis Encounter Intensive Care Transfer Planned extension"] ;
   fhir:StructureDefinition.status [ fhir:value "draft"] ;
   fhir:StructureDefinition.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:StructureDefinition.date [ fhir:value "2026-12-02T07:25:48+00:00"^^xsd:dateTime] ;
+  fhir:StructureDefinition.date [ fhir:value "2026-12-02T07:59:40+00:00"^^xsd:dateTime] ;
   fhir:StructureDefinition.publisher [ fhir:value "DNV Imatis"] ;
   fhir:StructureDefinition.contact [
      fhir:index 0 ;
@@ -294,7 +294,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/StructureDefinition/encounter-intensiveCareTransferPlanned.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/StructureDefinition/encounter-intensiveCareTransferPlanned.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

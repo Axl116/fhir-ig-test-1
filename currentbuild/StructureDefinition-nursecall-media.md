@@ -42,7 +42,7 @@ Other representations of profile: [CSV](StructureDefinition-nursecall-media.csv)
   "title" : "DNV Imatis Nurse Call Media profile",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T07:25:48+00:00",
+  "date" : "2026-12-02T07:59:40+00:00",
   "publisher" : "DNV Imatis",
   "contact" : [{
     "name" : "DNV Imatis",

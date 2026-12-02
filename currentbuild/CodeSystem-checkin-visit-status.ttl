@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/CodeSystem/checkin-visit-status> a fhir:CodeSystem ;
+<http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status> a fhir:CodeSystem ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "checkin-visit-status"] ;
   fhir:DomainResource.text [
@@ -18,7 +18,7 @@
   fhir:CodeSystem.title [ fhir:value "DNV Imatis Check-in Visit Status code system"] ;
   fhir:CodeSystem.status [ fhir:value "draft"] ;
   fhir:CodeSystem.experimental [ fhir:value "true"^^xsd:boolean] ;
-  fhir:CodeSystem.date [ fhir:value "2026-12-02T07:25:48+00:00"^^xsd:dateTime] ;
+  fhir:CodeSystem.date [ fhir:value "2026-12-02T07:59:40+00:00"^^xsd:dateTime] ;
   fhir:CodeSystem.publisher [ fhir:value "DNV Imatis"] ;
   fhir:CodeSystem.contact [
      fhir:index 0 ;
@@ -133,7 +133,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/CodeSystem/checkin-visit-status.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/CodeSystem/checkin-visit-status.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

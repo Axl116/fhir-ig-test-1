@@ -18,7 +18,7 @@ Profile: [DNV Imatis Clinical Communication profile](StructureDefinition-clinica
 
 **category**: Synthetic lab category
 
-**subject**: Identifier: FellesHjelpenummer/EXAMPLE-002
+**subject**: Identifier: `urn:oid:2.16.578.1.12.4.1.4.3`/EXAMPLE-002
 
 **topic**: Synthetic clinical topic
 

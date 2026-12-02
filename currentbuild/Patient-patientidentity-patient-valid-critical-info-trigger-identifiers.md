@@ -8,13 +8,13 @@
 
 Profile: [DNV Imatis Patient Identity profile](StructureDefinition-patient-identity.md)
 
-Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.1#Foedselsnummer#EXAMPLE-001)
+Anonymous Patient (no stated gender), DoB Unknown ( urn:oid:2.16.578.1.12.4.1.4.1#EXAMPLE-001)
 
 -------
 
 | | |
 | :--- | :--- |
-| Other Id: | FellesHjelpenummer/EXAMPLE-002 |
+| Other Id: | `urn:oid:2.16.578.1.12.4.1.4.3`/EXAMPLE-002 |
 
 
 

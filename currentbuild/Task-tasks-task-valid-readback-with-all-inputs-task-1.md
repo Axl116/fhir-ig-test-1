@@ -26,7 +26,7 @@ Profile: [DNV Imatis Task profile](StructureDefinition-Task.md)
 
 **lastModified**: 2026-10-22 09:00:00+0200
 
-**requester**: [SyntheticTaskProducer](https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&canonical=http://fhir.org/packages/hl7.fhir.no.basis/CodeSystem/tasks-task-valid-readback-with-all-inputs-codesystem)
+**requester**: [SyntheticTaskProducer](CodeSystem/tasks-task-valid-readback-with-all-inputs-codesystem)
 
 **location**: Identifier: `http://dnvimatis.com/fhir/CodeSystem/location-itemnodeid`/EXAMPLE-003
 

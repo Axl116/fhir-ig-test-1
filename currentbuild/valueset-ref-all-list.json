@@ -164,11 +164,11 @@
     "uses" : {
     },
     "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
-    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
-    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
     "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
     "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
-    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile",
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/c80-practice-codes",
@@ -196,8 +196,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.232"],
     "uses" : {
     },
-    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
     "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
     "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile"
   },
   {
@@ -288,8 +288,8 @@
     "uses" : {
     },
     "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
-    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
-    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile"
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/condition-severity",
@@ -744,9 +744,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.512"],
     "uses" : {
     },
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
     "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
-    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
-    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile"
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/device-action",
@@ -788,8 +788,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1083"],
     "uses" : {
     },
-    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
-    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile"
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/device-status",
@@ -803,8 +803,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.209"],
     "uses" : {
     },
-    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
-    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile"
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/device-status-reason",
@@ -818,8 +818,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1081"],
     "uses" : {
     },
-    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
-    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile"
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/device-type",
@@ -833,8 +833,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.1376"],
     "uses" : {
     },
-    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
-    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile"
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/diagnosis-role",
@@ -1018,9 +1018,9 @@
     "uses" : {
     },
     "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
     "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
-    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
-    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile"
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-type",
@@ -1034,24 +1034,24 @@
     "sources" : ["2.16.840.1.113883.4.642.3.45"],
     "uses" : {
     },
-    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
+    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile",
     "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile",
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile",
     "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
     "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile",
     "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
     "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
-    "StructureDefinition-Task.html" : "DNV Imatis Task profile",
-    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile",
-    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile",
-    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
-    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
-    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
-    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
-    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
-    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
-    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
-    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
-    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/identifier-use",
@@ -1065,24 +1065,24 @@
     "sources" : ["2.16.840.1.113883.4.642.3.57"],
     "uses" : {
     },
-    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
+    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile",
     "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
+    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile",
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile",
     "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
     "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile",
     "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
     "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
-    "StructureDefinition-Task.html" : "DNV Imatis Task profile",
-    "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile",
-    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile",
-    "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
-    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
-    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
-    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
-    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
-    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
-    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
-    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
-    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/languages",
@@ -1096,26 +1096,26 @@
     "sources" : ["2.16.840.1.113883.4.642.3.20"],
     "uses" : {
     },
-    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
-    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
-    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
-    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
-    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile",
-    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
-    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
-    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile",
-    "StructureDefinition-Task.html" : "DNV Imatis Task profile",
     "StructureDefinition-patient-identity.html" : "DNV Imatis Patient Identity profile",
-    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile",
+    "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
+    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
+    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
     "StructureDefinition-clinical-condition.html" : "DNV Imatis Clinical Condition profile",
     "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
-    "StructureDefinition-clinical-observation.html" : "DNV Imatis Clinical Observation profile",
-    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-clinical-contract.html" : "DNV Imatis Clinical Contract profile",
+    "StructureDefinition-Task.html" : "DNV Imatis Task profile",
     "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile",
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
     "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
-    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
-    "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
-    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+    "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
+    "StructureDefinition-checkin-appointment.html" : "DNV Imatis Check-in Appointment profile",
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
+    "StructureDefinition-Condition-Healthy.html" : "DNV Imatis Condition Healthy profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile",
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
+    "StructureDefinition-clinical-allergy-intolerance.html" : "DNV Imatis Clinical Allergy Intolerance profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/link-type",
@@ -1143,9 +1143,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.330"],
     "uses" : {
     },
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
     "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
-    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
-    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile"
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/location-physical-type",
@@ -1159,11 +1159,11 @@
     "sources" : ["2.16.840.1.113883.4.642.3.328"],
     "uses" : {
     },
-    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
     "StructureDefinition-admission-encounter.html" : "DNV Imatis Admission Encounter profile",
-    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
+    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile",
     "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
-    "StructureDefinition-checkin-encounter.html" : "DNV Imatis Check-in Encounter profile"
+    "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/location-status",
@@ -1177,9 +1177,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.332"],
     "uses" : {
     },
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
     "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
-    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
-    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile"
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/manifestation-or-symptom",
@@ -1491,9 +1491,9 @@
     "sources" : ["2.16.840.1.113883.4.642.3.432"],
     "uses" : {
     },
-    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile",
     "StructureDefinition-clinical-procedure.html" : "DNV Imatis Clinical Procedure profile",
-    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile",
+    "StructureDefinition-nursecall-media.html" : "DNV Imatis Nurse Call Media profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/provenance-agent-role",
@@ -1593,9 +1593,9 @@
     "uses" : {
     },
     "StructureDefinition-nursecall-communication.html" : "DNV Imatis Nurse Call Communication profile",
-    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile",
     "StructureDefinition-Task.html" : "DNV Imatis Task profile",
-    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
+    "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile",
+    "StructureDefinition-clinical-communication.html" : "DNV Imatis Clinical Communication profile"
   },
   {
     "url" : "http://hl7.org/fhir/ValueSet/request-status",
@@ -1752,8 +1752,8 @@
     "sources" : ["2.16.840.1.113883.4.642.3.211"],
     "uses" : {
     },
-    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile",
-    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile"
+    "StructureDefinition-nursecall-device.html" : "DNV Imatis Nurse Call Device profile",
+    "StructureDefinition-clinical-device.html" : "DNV Imatis Clinical Device profile"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/v2-0092",
@@ -1782,9 +1782,9 @@
     "sources" : ["2.16.840.1.113883.21.51"],
     "uses" : {
     },
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
     "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
-    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
-    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile"
+    "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile"
   },
   {
     "url" : "http://terminology.hl7.org/ValueSet/v2-0276",
@@ -1885,9 +1885,9 @@
     "sources" : ["2.16.840.1.113883.1.11.17660"],
     "uses" : {
     },
+    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
     "StructureDefinition-admission-location.html" : "DNV Imatis Admission Location profile",
     "StructureDefinition-checkin-location.html" : "DNV Imatis Check-in Location profile",
-    "StructureDefinition-nursecall-location.html" : "DNV Imatis Nurse Call Location profile",
     "StructureDefinition-checkin-service-request.html" : "DNV Imatis Check-in Service Request profile"
   }]
 }

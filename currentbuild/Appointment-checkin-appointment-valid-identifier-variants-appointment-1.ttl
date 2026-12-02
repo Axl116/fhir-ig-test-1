@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-valid-identifier-variants-appointment-1> a fhir:Appointment ;
+<http://dnvimatis.com/fhir/Appointment/checkin-appointment-valid-identifier-variants-appointment-1> a fhir:Appointment ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "checkin-appointment-valid-identifier-variants-appointment-1"] ;
   fhir:Resource.meta [
@@ -57,7 +57,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Appointment/checkin-appointment-valid-identifier-variants-appointment-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Appointment/checkin-appointment-valid-identifier-variants-appointment-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

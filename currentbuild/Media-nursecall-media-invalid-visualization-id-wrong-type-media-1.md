@@ -17,7 +17,7 @@ Profile: [DNV Imatis Nurse Call Media profile](StructureDefinition-nursecall-med
 | | | |
 | :--- | :--- | :--- |
 | - | **ContentType** | **Url** |
-| * | image/png | [https://images.example.invalid/synthetic.png](https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&canonical=https://images.example.invalid/synthetic.png) |
+| * | image/png | [https://images.example.invalid/synthetic.png](https://images.example.invalid/synthetic.png) |
 
 
 

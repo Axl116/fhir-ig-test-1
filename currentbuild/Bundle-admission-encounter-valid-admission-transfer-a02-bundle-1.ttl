@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1> a fhir:Bundle ;
+<http://dnvimatis.com/fhir/Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1> a fhir:Bundle ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "admission-encounter-valid-admission-transfer-a02-bundle-1"] ;
   fhir:Bundle.identifier [
@@ -36,7 +36,7 @@
   fhir:Resource.id [ fhir:value "admission-encounter-valid-admission-transfer-a02-messageheader-2"] ;
   fhir:DomainResource.text [
      fhir:Narrative.status [ fhir:value "generated" ] ;
-     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"MessageHeader_admission-encounter-valid-admission-transfer-a02-messageheader-2\"> </a><p class=\"res-header-id\"><b>Generated Narrative: MessageHeader admission-encounter-valid-admission-transfer-a02-messageheader-2</b></p><a name=\"admission-encounter-valid-admission-transfer-a02-messageheader-2\"> </a><a name=\"hcadmission-encounter-valid-admission-transfer-a02-messageheader-2\"> </a><p><b>event</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v2-0003.html#v2-0003-A02\">eventType: A02</a> (ADT/ACK - Transfer a patient)</p><h3>Sources</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Name</b></td><td><b>Endpoint</b></td></tr><tr><td style=\"display: none\">*</td><td>Synthetic example</td><td><a href=\"https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&amp;canonical=urn:example:source-system\">urn:example:source-system</a></td></tr></table><p><b>focus</b>: <a href=\"Bundle-admission-encounter-valid-admission-transfer-a02-bundle-1.html#urn-uuid-a341a1d8-2339-57fd-8eb5-88f86e8f0903\">Encounter: identifier = Visit number: EXAMPLE-003; status = in-progress; class = inpatient encounter (ActCode#IMP)</a></p></div>"
+     fhir:Narrative.div "<div xmlns=\"http://www.w3.org/1999/xhtml\"><a name=\"MessageHeader_admission-encounter-valid-admission-transfer-a02-messageheader-2\"> </a><p class=\"res-header-id\"><b>Generated Narrative: MessageHeader admission-encounter-valid-admission-transfer-a02-messageheader-2</b></p><a name=\"admission-encounter-valid-admission-transfer-a02-messageheader-2\"> </a><a name=\"hcadmission-encounter-valid-admission-transfer-a02-messageheader-2\"> </a><p><b>event</b>: <a href=\"http://terminology.hl7.org/6.2.0/CodeSystem-v2-0003.html#v2-0003-A02\">eventType: A02</a> (ADT/ACK - Transfer a patient)</p><h3>Sources</h3><table class=\"grid\"><tr><td style=\"display: none\">-</td><td><b>Name</b></td><td><b>Endpoint</b></td></tr><tr><td style=\"display: none\">*</td><td>Synthetic example</td><td>urn:example:source-system</td></tr></table><p><b>focus</b>: <a href=\"Bundle-admission-encounter-valid-admission-transfer-a02-bundle-1.html#urn-uuid-a341a1d8-2339-57fd-8eb5-88f86e8f0903\">Encounter: identifier = Visit number: EXAMPLE-003; status = in-progress; class = inpatient encounter (ActCode#IMP)</a></p></div>"
   ] ;
   fhir:MessageHeader.eventCoding [
      fhir:Coding.system [ fhir:value "http://terminology.hl7.org/CodeSystem/v2-0003" ] ;
@@ -153,7 +153,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Bundle/admission-encounter-valid-admission-transfer-a02-bundle-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

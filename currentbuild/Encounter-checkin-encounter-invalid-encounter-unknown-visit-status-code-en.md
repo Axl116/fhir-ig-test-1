@@ -14,7 +14,7 @@ Profile: [DNV Imatis Check-in Encounter profile](StructureDefinition-checkin-enc
 
 **class**: [ActCode: AMB](http://terminology.hl7.org/6.2.0/CodeSystem-v3-ActCode.html#v3-ActCode-AMB) (ambulatory)
 
-**subject**: [Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa](https://simplifier.net/resolve?scope=hl7.fhir.no.basis@2.2.2&canonical=http://fhir.org/packages/hl7.fhir.no.basis/Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa)
+**subject**: [Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa](Patient/checkin-encounter-invalid-encounter-unknown-visit-status-code-pa)
 
 
 

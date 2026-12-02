@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Communication/nursecall-communication-valid-api-search-readback-communication> a fhir:Communication ;
+<http://dnvimatis.com/fhir/Communication/nursecall-communication-valid-api-search-readback-communication> a fhir:Communication ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "nursecall-communication-valid-api-search-readback-communication"] ;
   fhir:Resource.meta [
@@ -37,7 +37,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Communication/nursecall-communication-valid-api-search-readback-communication.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Communication/nursecall-communication-valid-api-search-readback-communication.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------

@@ -42,7 +42,7 @@ Other representations of profile: [CSV](StructureDefinition-Condition-Healthy.cs
   "title" : "DNV Imatis Condition Healthy profile",
   "status" : "draft",
   "experimental" : true,
-  "date" : "2026-12-02T07:25:48+00:00",
+  "date" : "2026-12-02T07:59:40+00:00",
   "publisher" : "DNV Imatis",
   "contact" : [{
     "name" : "DNV Imatis",

@@ -20,7 +20,7 @@ Profile: [DNV Imatis Clinical Contract profile](StructureDefinition-clinical-con
 
 **applies**: 2026-01-15 --> (ongoing)
 
-**subject**: Identifier: FellesHjelpenummer/EXAMPLE-002
+**subject**: Identifier: `urn:oid:2.16.578.1.12.4.1.4.3`/EXAMPLE-002
 
 **author**: Synthetic author
 

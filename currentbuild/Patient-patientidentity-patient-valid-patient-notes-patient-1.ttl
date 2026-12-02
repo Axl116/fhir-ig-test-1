@@ -5,7 +5,7 @@
 
 # - resource -------------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-valid-patient-notes-patient-1> a fhir:Patient ;
+<http://dnvimatis.com/fhir/Patient/patientidentity-patient-valid-patient-notes-patient-1> a fhir:Patient ;
   fhir:nodeRole fhir:treeRoot ;
   fhir:Resource.id [ fhir:value "patientidentity-patient-valid-patient-notes-patient-1"] ;
   fhir:Resource.meta [
@@ -55,7 +55,7 @@
 
 # - ontology header ------------------------------------------------------------
 
-<http://fhir.dnvimatis.com/fhir/ig/Patient/patientidentity-patient-valid-patient-notes-patient-1.ttl> a owl:Ontology ;
+<http://dnvimatis.com/fhir/Patient/patientidentity-patient-valid-patient-notes-patient-1.ttl> a owl:Ontology ;
   owl:imports fhir:fhir.ttl .
 
 # -------------------------------------------------------------------------------------
