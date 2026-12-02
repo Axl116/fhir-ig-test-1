@@ -3,6 +3,7 @@ on:
   push:
     branches:
       - main
+      - feature/akp/dnvi-1
 
 jobs:
   generate_plantuml:
