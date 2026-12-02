@@ -1,0 +1,30 @@
+@startuml
+title DNV Imatis - Admission artifacts
+left to right direction
+skinparam packageStyle rectangle
+skinparam classAttributeIconSize 0
+hide empty members
+
+package "Admission" {
+  class "FHIR Encounter" as FhirEncounter <<FHIR R4>>
+  class "FHIR Location" as FhirLocation <<FHIR R4>>
+  class "admission-encounter" as AdmissionEncounter <<Profile>>
+  class "admission-location" as AdmissionLocation <<Profile>>
+
+  class "encounter-intensiveCareTransferPlanned" as IntensiveCareTransferPlanned <<Extension>>
+  class "encounter-note" as EncounterNote <<Extension>>
+  class "encounter-requiresCompanion" as RequiresCompanion <<Extension>>
+  class "encounter-visitdescription" as VisitDescription <<Extension>>
+
+  FhirEncounter <|-- AdmissionEncounter
+  FhirLocation <|-- AdmissionLocation
+  AdmissionEncounter ..> IntensiveCareTransferPlanned : constrains
+  AdmissionEncounter ..> EncounterNote : constrains
+  AdmissionEncounter ..> RequiresCompanion : constrains
+  AdmissionEncounter ..> VisitDescription : constrains
+  FhirEncounter <-- IntensiveCareTransferPlanned : context
+  FhirEncounter <-- EncounterNote : context
+  FhirEncounter <-- RequiresCompanion : context
+  FhirEncounter <-- VisitDescription : context
+}
+@enduml

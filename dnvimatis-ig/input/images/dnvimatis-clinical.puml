@@ -1,0 +1,35 @@
+@startuml
+title DNV Imatis - Clinical profiles
+left to right direction
+skinparam packageStyle rectangle
+skinparam classAttributeIconSize 0
+hide empty members
+
+package "Clinical" {
+  class "FHIR AllergyIntolerance" as FhirAllergyIntolerance <<FHIR R4>>
+  class "FHIR Communication" as FhirCommunication <<FHIR R4>>
+  class "FHIR Condition" as FhirCondition <<FHIR R4>>
+  class "FHIR Contract" as FhirContract <<FHIR R4>>
+  class "FHIR Device" as FhirDevice <<FHIR R4>>
+  class "FHIR Observation" as FhirObservation <<FHIR R4>>
+  class "FHIR Procedure" as FhirProcedure <<FHIR R4>>
+
+  class "clinical-allergy-intolerance" as ClinicalAllergyIntolerance <<Profile>>
+  class "clinical-communication" as ClinicalCommunication <<Profile>>
+  class "clinical-condition" as ClinicalCondition <<Profile>>
+  class "Condition-Healthy" as ConditionHealthy <<Profile>>
+  class "clinical-contract" as ClinicalContract <<Profile>>
+  class "clinical-device" as ClinicalDevice <<Profile>>
+  class "clinical-observation" as ClinicalObservation <<Profile>>
+  class "clinical-procedure" as ClinicalProcedure <<Profile>>
+
+  FhirAllergyIntolerance <|-- ClinicalAllergyIntolerance
+  FhirCommunication <|-- ClinicalCommunication
+  FhirCondition <|-- ClinicalCondition
+  FhirCondition <|-- ConditionHealthy
+  FhirContract <|-- ClinicalContract
+  FhirDevice <|-- ClinicalDevice
+  FhirObservation <|-- ClinicalObservation
+  FhirProcedure <|-- ClinicalProcedure
+}
+@enduml

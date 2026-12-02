@@ -1,0 +1,31 @@
+@startuml
+title DNV Imatis - Task artifacts
+left to right direction
+skinparam packageStyle rectangle
+skinparam classAttributeIconSize 0
+hide empty members
+
+package "Tasks" {
+  class "FHIR Task" as FhirTask <<FHIR R4>>
+  class "FHIR Location" as FhirLocation <<FHIR R4>>
+  class "Task" as TaskProfile <<Profile>>
+
+  class "task-CategoryName" as TaskCategoryName <<Extension>>
+  class "task-ExternalStatus" as TaskExternalStatus <<Extension>>
+  class "task-InfectionStatus" as TaskInfectionStatus <<Extension>>
+  class "task-TypeName" as TaskTypeName <<Extension>>
+  class "location-housekeepingtasktype" as HousekeepingTaskType <<Extension>>
+
+  FhirTask <|-- TaskProfile
+  TaskProfile ..> TaskCategoryName : constrains
+  TaskProfile ..> TaskExternalStatus : constrains
+  TaskProfile ..> TaskInfectionStatus : constrains
+  TaskProfile ..> TaskTypeName : constrains
+
+  FhirTask <-- TaskCategoryName : context
+  FhirTask <-- TaskExternalStatus : context
+  FhirTask <-- TaskInfectionStatus : context
+  FhirTask <-- TaskTypeName : context
+  FhirLocation <-- HousekeepingTaskType : context
+}
+@enduml

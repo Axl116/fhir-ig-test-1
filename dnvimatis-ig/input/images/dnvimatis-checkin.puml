@@ -1,0 +1,33 @@
+@startuml
+title DNV Imatis - Check-in artifacts
+left to right direction
+skinparam packageStyle rectangle
+skinparam classAttributeIconSize 0
+hide empty members
+
+package "Check-in" {
+  class "FHIR Appointment" as FhirAppointment <<FHIR R4>>
+  class "FHIR Encounter" as FhirEncounter <<FHIR R4>>
+  class "FHIR Location" as FhirLocation <<FHIR R4>>
+  class "FHIR ServiceRequest" as FhirServiceRequest <<FHIR R4>>
+
+  class "checkin-appointment" as CheckinAppointment <<Profile>>
+  class "checkin-encounter" as CheckinEncounter <<Profile>>
+  class "checkin-location" as CheckinLocation <<Profile>>
+  class "checkin-service-request" as CheckinServiceRequest <<Profile>>
+  class "checkin-visit-status" as CheckinVisitStatus <<Extension>>
+  class "checkin-visit-status" as CheckinVisitStatusCodeSystem <<CodeSystem>>
+  class "checkin-visit-status" as CheckinVisitStatusValueSet <<ValueSet>>
+
+  FhirAppointment <|-- CheckinAppointment
+  FhirEncounter <|-- CheckinEncounter
+  FhirLocation <|-- CheckinLocation
+  FhirServiceRequest <|-- CheckinServiceRequest
+  CheckinAppointment ..> CheckinVisitStatus : constrains
+  CheckinEncounter ..> CheckinVisitStatus : constrains
+  FhirAppointment <-- CheckinVisitStatus : context
+  FhirEncounter <-- CheckinVisitStatus : context
+  CheckinVisitStatus ..> CheckinVisitStatusValueSet : required binding
+  CheckinVisitStatusValueSet ..> CheckinVisitStatusCodeSystem : includes codes from
+}
+@enduml

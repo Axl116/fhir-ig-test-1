@@ -3,7 +3,7 @@
 # │  supported properties, see: https://fshschool.org/docs/sushi/configuration/                    │
 # ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
 id: fhir.dnvimatis.com
-canonical: http://fhir.dnvimatis.com/fhir/ig
+canonical: http://dnvimatis.com/fhir
 name: DNVImatis
 title: "DNV Imatis Implementation Guide"
 description: FHIR R4 profiles, extensions, terminology, and examples for DNV Imatis solutions.
@@ -17,7 +17,6 @@ publisher:
   name: DNV Imatis
   url: https://www.dnvimatis.com
 dependencies:
-  hl7.fhir.no.basis: 2.2.2
   hl7.terminology.r4: 6.2.0
 
 menu:

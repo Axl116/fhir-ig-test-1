@@ -44,10 +44,6 @@ jobs:
       - name: Install FHIR packages
         run: |
           npm --registry https://packages.simplifier.net install hl7.fhir.r4.core@4.0.1
-          curl -L -o hl7.fhir.no.basis-2.2.2-snapshots.tgz https://raw.githubusercontent.com/HL7Norway/resources/main/snapshots/hl7.fhir.no.basis-2.2.2-snapshots.tgz
-          npm install hl7.fhir.no.basis-2.2.2-snapshots.tgz
-          mkdir -p "$HOME/.fhir/packages/hl7.fhir.no.basis#2.2.2/package"
-          cp -r ./node_modules/hl7.fhir.no.basis/* "$HOME/.fhir/packages/hl7.fhir.no.basis#2.2.2/package"
 
       - name: Run SUSHI build
         id: sushi_build
